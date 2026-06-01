@@ -1,0 +1,211 @@
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lctax:Abpatella
+	a lhs:Taxon ;
+	rdfs:label "Abpatella"^^xsd:string ;
+	lhs:parent lctax:Subpelvia ;
+	lhs:rank lcrank:Kingdom ;
+	.
+
+lctax:Abtruncusa
+	a lhs:Taxon ;
+	rdfs:label "Abtruncusa"^^xsd:string ;
+	lhs:parent lctax:Vestimentia ;
+	lhs:rank lcrank:Kingdom ;
+	.
+
+lctax:Amicula
+	a lhs:Taxon ;
+	rdfs:label "Amicula"^^xsd:string ;
+	lhs:parent lctax:Panoforia ;
+	lhs:rank lcrank:Phylum ;
+	.
+
+lctax:Blazeria
+	a lhs:Taxon ;
+	rdfs:label "Blazeria"^^xsd:string ;
+	lhs:parent lctax:Amicula ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Camibotonia
+	a lhs:Taxon ;
+	rdfs:label "Camibotonia"^^xsd:string ;
+	lhs:parent lctax:Occlumanubrium ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Camipolia
+	a lhs:Taxon ;
+	rdfs:label "Camipolia"^^xsd:string ;
+	lhs:parent lctax:Camibotonia ;
+	lhs:rank lcrank:Subclass ;
+	.
+
+lctax:Camisola
+	a lhs:Taxon ;
+	rdfs:label "Camisola"^^xsd:string ;
+	lhs:parent lctax:Scapamanica ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Camistoliformes
+	a lhs:Taxon ;
+	rdfs:label "Camistoliformes"^^xsd:string ;
+	lhs:parent lctax:Camibotonia ;
+	lhs:rank lcrank:Order ;
+	.
+
+lctax:Castula
+	a lhs:Taxon ;
+	rdfs:label "Castula"^^xsd:string ;
+	lhs:parent lctax:Suprapatella ;
+	lhs:rank lcrank:Phylum ;
+	.
+
+lctax:Helistola
+	a lhs:Taxon ;
+	rdfs:label "Helistola"^^xsd:string ;
+	lhs:parent lctax:Scapamanica ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Isotrapezia
+	a lhs:Taxon ;
+	rdfs:label "Isotrapezia"^^xsd:string ;
+	lhs:parent lctax:Manubristenta ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Kampylilaimosida
+	a lhs:Taxon ;
+	rdfs:label "Kampylilaimosida"^^xsd:string ;
+	lhs:parent lctax:Quaracomorpha ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Manubristenta
+	a lhs:Taxon ;
+	rdfs:label "Manubristenta"^^xsd:string ;
+	lhs:parent lctax:Abtruncusa ;
+	lhs:rank lcrank:Phylum ;
+	.
+
+lctax:Occlumanubrium
+	a lhs:Taxon ;
+	rdfs:label "Occlumanubrium"^^xsd:string ;
+	lhs:parent lctax:Abtruncusa ;
+	lhs:rank lcrank:Phylum ;
+	.
+
+lctax:Panoforia
+	a lhs:Taxon ;
+	rdfs:label "Panoforia"^^xsd:string ;
+	lhs:parent lctax:Abtruncusa ;
+	lhs:rank lcrank:Subkingdom ;
+	.
+
+lctax:Quadracolla
+	a lhs:Taxon ;
+	rdfs:label "Quadracolla"^^xsd:string ;
+	lhs:parent lctax:Quaracomorpha ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Quaracomorpha
+	a lhs:Taxon ;
+	rdfs:label "Quaracomorpha"^^xsd:string ;
+	lhs:parent lctax:Manubristenta ;
+	lhs:rank lcrank:Subphylum ;
+	.
+
+lctax:Scapamanica
+	a lhs:Taxon ;
+	rdfs:label "Scapamanica"^^xsd:string ;
+	lhs:parent lctax:Scapunatoria ;
+	lhs:rank lcrank:Subphylum ;
+	.
+
+lctax:Scapunatoria
+	a lhs:Taxon ;
+	rdfs:label "Scapunatoria"^^xsd:string ;
+	lhs:parent lctax:Abtruncusa ;
+	lhs:rank lcrank:Phylum ;
+	.
+
+lctax:Solenes
+	a lhs:Taxon ;
+	rdfs:label "Solenes"^^xsd:string ;
+	lhs:parent lctax:Scapunatoria ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Subligacula
+	a lhs:Taxon ;
+	rdfs:label "Subligacula"^^xsd:string ;
+	lhs:parent lctax:Castula ;
+	lhs:rank lcrank:UnrankedClade ;
+	.
+
+lctax:Subpelvia
+	a lhs:Taxon ;
+	rdfs:label "Subpelvia"^^xsd:string ;
+	lhs:parent lctax:Vestimentia ;
+	lhs:rank lcrank:UnrankedClade ;
+	.
+
+lctax:Suprapatella
+	a lhs:Taxon ;
+	rdfs:label "Suprapatella"^^xsd:string ;
+	lhs:parent lctax:Subpelvia ;
+	lhs:rank lcrank:Kingdom ;
+	.
+
+lctax:Testudicolla
+	a lhs:Taxon ;
+	rdfs:label "Testudicolla"^^xsd:string ;
+	lhs:parent lctax:Occlumanubrium ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Umerostentida
+	a lhs:Taxon ;
+	rdfs:label "Umerostentida"^^xsd:string ;
+	lhs:parent lctax:Scapunatoria ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Vecobotonia
+	a lhs:Taxon ;
+	rdfs:label "Vecobotonia"^^xsd:string ;
+	lhs:parent lctax:Manubristenta ;
+	lhs:rank lcrank:Order ;
+	.
+
+lctax:Vecostola
+	a lhs:Taxon ;
+	rdfs:label "Vecostola"^^xsd:string ;
+	lhs:parent lctax:Manubristenta ;
+	lhs:rank lcrank:Class ;
+	.
+
+lctax:Vestimentia
+	a lhs:Taxon ;
+	rdfs:label "Vestimentia"^^xsd:string ;
+	lhs:isRootTaxon "true"^^xsd:boolean ;
+	lhs:rank lcrank:Domain ;
+	.
+
