@@ -1,0 +1,144 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:e0febcc122ea1a15e62688185349138d92611d3d6f31b701b89f00b85042aff5
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:f60e952e8f3452560d3404186a9b146d25154ae9a26ac79a4bfd782aa42cf1b6
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_307ddfc4e892c2e328e49277d4966da82af5686c9b1302ef3f0cea52bfa308de
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Gunnelaurentia_johnsonia ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:s2_wear_a219ce9b2146fdc1e4d50ae92881a80c948a759eab89bab03bb341487230aafe
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Gunnelaurentia_johnsonia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_bb81de9c264a61069ae4fed8c9a8d6eb33d7943446640bd8b7c0425d882f2d97
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Gunnelaurentia_johnsonia ;
+	lhs:wearerPose lhs:RightLateral ;
+	.
+
+lcwearev:s2_wear_dea1aa42428ed557e5e09c5dd4627292be315a13c865fc23c885efea0a2082e9
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Gunnelaurentia_johnsonia ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lhimg:s2_09f7b22a2b8bac9f1897c583c71aadb703eeeb1f91315dca67dc97734e647a40
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260321042052/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/653494546_18101328101309090_2174774494879510443_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&ig_cache_key=MzQyMjIwMDAyOTMzNzYyNzAxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=IsDP2eheHW4Q7kNvwHthC-R&_nc_oc=AdpTbg3nW4oMZ2gWLNdnezFb-CSVWwAt2Xs0ldkOcN4BUK2W8TYwM2TxJfajKFqxIMo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ygvt3bpUuQkEQ-7H8a9-9w&_nc_ss=7a30f&oh=00_AfwbWjWOJOCDG88k7r4Ka4_aEb_cEf_o6K7_CK3DVe3-CA&oe=69C3D75B"^^xsd:string ;
+	lhs:imgFor lhtype:Lauren_SGS9015.2024.10443GJ ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6fc86966e4b857765cd0176d054211cc1853716d11bdab15b377623f6671d31b
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/652569734_17966462997038540_7045808589481671406_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ig_cache_key=MzQyMjIwMDAyOTQwNDk1ODI1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=q9Bqsm3SMBYQ7kNvwFnvfru&_nc_oc=Adqw3zbDIClyv3wI10pfYUTJa9qj9ZSWAXaFlLY7r_LIt1I4kJcv1DpEXYKaSkX4S6M&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ygvt3bpUuQkEQ-7H8a9-9w&_nc_ss=7a30f&oh=00_AfzvGokdcogWRhaZb_RX-RaBFBYF3Kzhq15-oJaoaj-s5g&oe=69C3DCEA"^^xsd:string ;
+	lhs:imgFor lhtype:Lauren_SGS9015.2024.71406GJ ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_a76b5f5a356436b409fbde137b8910921512c25deee7098e27501bbf09b5fcbf
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260321042050/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/654423755_17965299591046636_7451981050951527800_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=MzQyMjIwMDAyOTI3MDc1NTMwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=BRd4VlDnv8UQ7kNvwGlUyo9&_nc_oc=Adrm6e7vcTgV-bdLKEFAQ6tL-ABeAXpZzEqSFpJVWBEuDUMLQ_R5Q7vxQPicU2xYS1A&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ygvt3bpUuQkEQ-7H8a9-9w&_nc_ss=7a30f&oh=00_AfyIFZi8lLctFQshCiaWpTtzeGl0KzXmmpuiV_upHB2wTA&oe=69C3E26B"^^xsd:string ;
+	lhs:imgFor lhtype:Lauren_SGS9015.2024.27800GJ ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_e684f1351af3e31f666240df20fb23861e21c14f4bae1a40b7c85bc641a17e83
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.29350-15/453105881_486014757734109_2880783926021212171_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&ig_cache_key=MzQyMjIwMDAyOTUxMzk4MTkzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuZGVmYXVsdF9pbWFnZS5DMyJ9&_nc_ohc=8Pxq_w3qBZMQ7kNvwG48vBD&_nc_oc=AdpJ8do5socZM0CybS1gLXhtBxuwg6_e17OAsroE-RJvqIG8R7V2JZD0r1igVNAOX0k&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ygvt3bpUuQkEQ-7H8a9-9w&_nc_ss=7a30f&oh=00_Afwiu65lrI9q9fjF6bmZabZZTPsjtDeMYKuSCJFASBA2xA&oe=69C40824"^^xsd:string ;
+	lhs:imgFor lhtype:Lauren_SGS9015.2024.12171GJ ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lctax:Gunnelaurentia
+	a lhs:Taxon ;
+	rdfs:label "Gunnelaurentia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:e0febcc122ea1a15e62688185349138d92611d3d6f31b701b89f00b85042aff5 ;
+	lhs:parent lctax:null ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Gunnelaurentia_johnsonia
+	a lhs:Taxon ;
+	rdfs:label "Gunnelaurentia johnsonia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:f60e952e8f3452560d3404186a9b146d25154ae9a26ac79a4bfd782aa42cf1b6 ;
+	lhs:holotype lhtype:Lauren_SGS9015.2024.10443GJ ;
+	lhs:parent lctax:Gunnelaurentia ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Lauren_SGS9015.2024.10443GJ
+	a lhs:ImageType ;
+	rdfs:label "Lauren SGS9015.2024.10443GJ"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_a219ce9b2146fdc1e4d50ae92881a80c948a759eab89bab03bb341487230aafe ;
+	lhs:imgHeight "1800"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:a75de00edd89d900aeac4c6d42c394d0ca5ec34d7f103774191da157b3e75e9a"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_09f7b22a2b8bac9f1897c583c71aadb703eeeb1f91315dca67dc97734e647a40 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Lauren_SGS9015.2024.12171GJ
+	a lhs:ImageType ;
+	rdfs:label "Lauren SGS9015.2024.12171GJ"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_bb81de9c264a61069ae4fed8c9a8d6eb33d7943446640bd8b7c0425d882f2d97 ;
+	lhs:imgHeight "1800"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:38be6f88915c045035abb4ab83874558acc2978dc6d74cab056c88fffe84d1da"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_e684f1351af3e31f666240df20fb23861e21c14f4bae1a40b7c85bc641a17e83 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Lauren_SGS9015.2024.27800GJ
+	a lhs:ImageType ;
+	rdfs:label "Lauren SGS9015.2024.27800GJ"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_dea1aa42428ed557e5e09c5dd4627292be315a13c865fc23c885efea0a2082e9 ;
+	lhs:imgHeight "1800"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:95ec340577d446fee8ac8e6c1f64114bcf3ae6eb450125dcfd6bac15517cb62a"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_a76b5f5a356436b409fbde137b8910921512c25deee7098e27501bbf09b5fcbf ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Lauren_SGS9015.2024.71406GJ
+	a lhs:ImageType ;
+	rdfs:label "Lauren SGS9015.2024.71406GJ"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_307ddfc4e892c2e328e49277d4966da82af5686c9b1302ef3f0cea52bfa308de ;
+	lhs:imgHeight "1795"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:b7cb82741cb08935adcd61393cab3d2e37a3642de169c9034359cd2b76e4e47d"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_6fc86966e4b857765cd0176d054211cc1853716d11bdab15b377623f6671d31b ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
