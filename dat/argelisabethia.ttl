@@ -1,0 +1,300 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:Argelisabethia_Lemuria_2026_descev_10c85de1cf95
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:descriptionYear "2026"^^xsd:string ;
+	lhs:textDescription """Ventral medial button row of six buttons on bodice. Buttons circular, two thread holes, thread line mostly at 0&ndash;45-degree angles. Buttons on left side of fabric.
+Bilateral zippers on lateral surfaces; not visible in imagery.
+Single round collar with ruffle fabric trim and bilateral curved edges, with its inferiormost points roughly parallel to the second button. First button shadowed by collar.
+Straight skirt gathered by belt with medial ribbon-like tie, adjustable. Skirt terminates inferior to knee. Skirt roughly shorter than 80 cm (31 in), figure given by Silversaga for garment's waist-to-hem length.
+Sleeve gathered across entire length, terminating superior to elbow in an elastic channel at distal end with gathered fabric trim. Width of elastic channel roughly equivalent to diameter of one button.
+**Fabric**. Lightweight rayon crêpe from Italy. Likely exclusive to Silversaga."""@en ;
+	.
+
+lcdescev:Silversaga_2021.497.12_lemuria_2026_descev
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:descriptionYear "2026"^^xsd:string ;
+	lhs:textDescription "EXIF metadata stripped. Ventral view. Studio lighting against white background. Subject's arms mostly adducted, facing right. Hair tied dorsally. Ribbon on belt worn ventrally. *Argelisabethia burgundia* wb. unknown, 2021. &copy; Jessica Silversaga or unknown photographer, 2021, all rights reserved."@en ;
+	.
+
+lcdescev:Silversaga_2021.497.32_lemuria_2026_descev
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:descriptionYear "2026"^^xsd:string ;
+	lhs:textDescription "EXIF metadata stripped. Ventral view. Studio lighting against white background. Subject's left arm positioned dorsally with right arm on chest, obscuring button row. Waist belt not visible; likely detached or placed behind garment. *Argelisabethia burgundia* wb. unknown, 2021. &copy; Jessica Silversaga or unknown photographer, 2021, all rights reserved."@en ;
+	.
+
+lcdescev:Silversaga_2021.497.37_lemuria_2026_descev
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:descriptionYear "2026"^^xsd:string ;
+	lhs:textDescription "EXIF metadata stripped. Dorsal view. Studio lighting against white background. Subject's arms adducted. Hair tied ventrally. Waist belt worn with ribbon positioned at dorsal medial point. *Argelisabethia burgundia* wb. unknown, 2021. &copy; Jessica Silversaga or unknown photographer, 2021, all rights reserved."@en ;
+	.
+
+lcdescev:Silversaga_2021.497.41_lemuria_2026_descev
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:describerYear "2026"^^xsd:string ;
+	lhs:textDescription "EXIF metadata stripped. Ventral view. Studio lighting against white background. Subject's right arm holding skirt out. Left arm unseen. Hair tied ventrally; subject facing to her left, or to the right from camera perspective. Waist belt not worn. *Argelisabethia burgundia* wb. unknown, 2021. &copy; Jessica Silversaga or unknown photographer, 2021, all rights reserved."@en ;
+	.
+
+lcdescev:Silversaga_2021.497.85_lemuria_2026_descev
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:describerYear "2026"^^xsd:string ;
+	lhs:textDescription "EXIF metadata stripped. Ventral view. Studio lighting against white background. Truncated ventral view. Subject's left arm on chin and neck. Lateral surface seams <!-- SEAMS. NOT A TYPO! --> visible, though zipper is not. Hair entirely out of frame. Waist belt worn, with ribbon at ventral medial point. *Argelisabethia burgundia* wb. unknown, 2021. &copy; Jessica Silversaga or unknown photographer, 2021, all rights reserved."@en ;
+	.
+
+lcdescev:lemuria2026_Argelisabethia_burgundia_c01f039d39519
+	a lhs:DescriptionEvent ;
+	rdfs:label "lemuria2026_Argelisabethia_burgundia_c01f039d39519"^^xsd:string ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:describerYear "2026"^^xsd:string ;
+	.
+
+lcdescev:lemuria2026_Argelisabethia_c01f039d39519
+	a lhs:DescriptionEvent ;
+	rdfs:label "lemuria2026_Argelisabethia_c01f039d39519"^^xsd:string ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	lhs:describerYear "2026"^^xsd:string ;
+	.
+
+lcwearev:Silversaga_2021.497.12_argelisabethiaburgundia_wear_51850
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argelisabethia_burgundia ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lhs:Unknown ;
+	.
+
+lcwearev:Silversaga_2021.497.32_argelisabethiaburgundia_wear_51850
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argelisabethia_burgundia ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lhs:Unknown ;
+	.
+
+lcwearev:Silversaga_2021.497.37_argelisabethiaburgundia_wear_51850
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argelisabethia_burgundia ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lhs:Unknown ;
+	.
+
+lcwearev:Silversaga_2021.497.41_argelisabethiaburgundia_wear_51850
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argelisabethia_burgundia ;
+	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy lhs:Unknown ;
+	.
+
+lcwearev:Silversaga_2021.497.85_argelisabethiaburgundia_wear_51850
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argelisabethia_burgundia ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lhs:Unknown ;
+	.
+
+lhimg:Silversaga_2021.497.12_358712035100
+	a lhs:Image ;
+	lhs:href "https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021.jpg?v=1641480593"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.12 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.12_358712722098
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260409165940/https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021.jpg?v=1641480593"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.12 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.32_ia_20232582035712300
+	a lhs:Image ;
+	lhs:href <https://web.archive.org/web/20260409170000/https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_4.jpg?v=1641480597> ;
+	lhs:imgFor lhtype:Silversaga_2021.497.32 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.32_orig_358205923715123512
+	a lhs:Image ;
+	lhs:href "https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_4.jpg?v=1641480597"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.32 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.37_ia_20232582035712300
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260409170003/https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_2-1.jpg?v=1641480595"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.37 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.37_orig_358205923715123512
+	a lhs:Image ;
+	lhs:href "https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_2-1.jpg?v=1641480595"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.37 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.41_ia_3521350
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260409170034/https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_6.jpg?v=1641480599"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.41 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.41_orig_125912385
+	a lhs:Image ;
+	lhs:href "https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_6.jpg?v=1641480599"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.41 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.85_ia_3521350
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260409170036/https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_3.jpg?v=1641480591"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.85 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:Silversaga_2021.497.85_orig_125912385
+	a lhs:Image ;
+	lhs:href "https://silversaga.se/cdn/shop/products/Jessica_Silversaga_FALL2021_3.jpg?v=1641480591"^^xsd:string ;
+	lhs:imgFor lhtype:Silversaga_2021.497.85 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lcperson:Jessica_Silversaga
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Jessica Silversaga"^^xsd:string ;
+	lhs:personAbbreviation "J.Silversaga"^^xsd:string ;
+	foaf:name "Jessica Silversaga"^^xsd:string ;
+	.
+
+lctax:Argelisabethia
+	a lhs:Taxon ;
+	rdfs:label "Argelisabethia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:lemuria2026_Argelisabethia_c01f039d39519 ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Argelisabethia_burgundia
+	a lhs:Taxon ;
+	rdfs:label "Argelisabethia burgundia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:lemuria2026_Argelisabethia_burgundia_c01f039d39519 ;
+	lhs:holotype lhtype:Silversaga_2021.497.12 ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Silversaga_2021.497.12
+	a lhs:ImageType ;
+	rdfs:label "Silversaga 2021.497.12"^^xsd:string ;
+	dc:contributor lcperson:Jessica_Silversaga ;
+	dc:format "image/jpeg"^^xsd:string ;
+	dc:license <http://rightsstatements.org/vocab/InC/1.0/> ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:Silversaga_2021.497.12_argelisabethiaburgundia_wear_51850 ;
+	lhs:descriptionEvent lcdescev:Silversaga_2021.497.12_lemuria_2026_descev ;
+	lhs:imgFor lctax:Argelisabethia_burgundia ;
+	lhs:imgHeight "800"^^xsd:string ;
+	lhs:imgIntegrity "sha256:4ae55551fe55e11fdf495e1851428f615f3fea30d98e4c31e872ce1694b6e0b6"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:Silversaga_2021.497.12_358712035100 ,
+		lhimg:Silversaga_2021.497.12_358712722098
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	.
+
+lhtype:Silversaga_2021.497.32
+	a lhs:ImageType ;
+	rdfs:label "Silversaga 2021.497.32"^^xsd:string ;
+	dc:contributor lcperson:Jessica_Silversaga ;
+	dc:format "image/jpeg"^^xsd:string ;
+	dc:license <http://rightsstatements.org/vocab/InC/1.0/> ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:Silversaga_2021.497.32_argelisabethiaburgundia_wear_51850 ;
+	lhs:descriptionEvent lcdescev:Silversaga_2021.497.32_lemuria_2026_descev ;
+	lhs:imgFor lctax:Argelisabethia_burgundia ;
+	lhs:imgHeight "800"^^xsd:string ;
+	lhs:imgIntegrity "sha256:3b592ca86a316064735ff9877d09c8e864e8aab4ee8ec97d249e0bc1e796689e"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:Silversaga_2021.497.32_ia_20232582035712300 ,
+		lhimg:Silversaga_2021.497.32_orig_358205923715123512
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	.
+
+lhtype:Silversaga_2021.497.37
+	a lhs:ImageType ;
+	rdfs:label "Silversaga 2021.497.37"^^xsd:string ;
+	dc:contributor lcperson:Jessica_Silversaga ;
+	dc:format "image/jpeg"^^xsd:string ;
+	dc:license <http://rightsstatements.org/vocab/InC/1.0/> ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:Silversaga_2021.497.37_argelisabethiaburgundia_wear_51850 ;
+	lhs:descriptionEvent lcdescev:Silversaga_2021.497.37_lemuria_2026_descev ;
+	lhs:imgHeight "800"^^xsd:string ;
+	lhs:imgIntegrity "sha256:98413f1c50c34647fced776240f664e26d900d4a4c8dd11090f21cf8f164df0a"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:Silversaga_2021.497.37_ia_20232582035712300 ,
+		lhimg:Silversaga_2021.497.37_orig_358205923715123512
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	.
+
+lhtype:Silversaga_2021.497.41
+	a lhs:ImageType ;
+	rdfs:label "Silversaga 2021.497.41"^^xsd:string ;
+	dc:contributor lcperson:Jessica_Silversaga ;
+	dc:format "image/jpeg"^^xsd:string ;
+	dc:license <http://rightsstatements.org/vocab/InC/1.0/> ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:Silversaga_2021.497.41_argelisabethiaburgundia_wear_51850 ;
+	lhs:descriptionEvent lcdescev:Silversaga_2021.497.41_lemuria_2026_descev ;
+	lhs:imgHeight "800"^^xsd:string ;
+	lhs:imgIntegrity "sha256:8d017e332b7e4fa64f7356c2664d6aa4e4fd7fcc04590f0606c3391bb42e8294"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:Silversaga_2021.497.41_ia_3521350 ,
+		lhimg:Silversaga_2021.497.41_orig_125912385
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	.
+
+lhtype:Silversaga_2021.497.85
+	a lhs:ImageType ;
+	rdfs:label "Silversaga 2021.497.85"^^xsd:string ;
+	dc:contributor lcperson:Jessica_Silversaga ;
+	dc:format "image/jpeg"^^xsd:string ;
+	dc:license <http://rightsstatements.org/vocab/InC/1.0/> ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:Silversaga_2021.497.85_argelisabethiaburgundia_wear_51850 ;
+	lhs:descriptionEvent lcdescev:Silversaga_2021.497.85_lemuria_2026_descev ;
+	lhs:imgHeight "800"^^xsd:string ;
+	lhs:imgIntegrity "sha256:600f646f5b8b2db20dbfe037672adc48c71b7a5f3516092cf7b19a530ba8b937"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:Silversaga_2021.497.85_ia_3521350 ,
+		lhimg:Silversaga_2021.497.85_orig_125912385
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	.
+
