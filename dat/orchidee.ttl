@@ -1,0 +1,1154 @@
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:1f6120841561a24a0102279e56e4cdc42dbfb314028b613153dd08775b290787
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:3a5b115b0b840f1041be10a06b035c9ce9f7a8f68ef0bbf346f80af85f59a7da
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:57552485849d7bc05f565d8cd4a411512d328e746770a4ccb171754155c365e4
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:9ca2e449adb346cd46a9ca5d435dab87aea7963aaa647178f02321b44a038100
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:9d3a41e12f39f7e9b19ea2259648794078589aa2fd8a78ddca464d764ecb3913
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:a49a67b96af242b6b3c105ab8914a5871574ec265cd474a2229913dc042961b2
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:c70449aa92d2db4b72827927fd560ddf78564e08398a3518ecac5b6e2b5ba06d
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:c8a4c1e32f64791d8ac8524923916193d89fbebfd7b13d39d46ccd57bf105800
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:fb0c72d04f5edace7103a647a625dd5a59e78821b6fdfad8f9652eb878d1e1d6
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:fromut_6e86925a_3b1693cb-647f-48d5-851b-77d4018b97e9
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_fromutia ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Fromut_6e86925a ;
+	.
+
+lcwearev:s2_wear_2367eba038866be8b0fbbd3baee46c4927444e5263ae8acd29bb760abd5cfc7c
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_2788629881b2669262c1ba16ce69b6771e5bee1b3829782a311a8a8eae0ece9e
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_shakespearantia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_2d156fdf5913ca3fce6f97ff90f48a1b0d120c98cc862875054191ed3a637bde
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_virginensis ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_425a8396b180911476476a770182133dc3a51cb1397bc2a4988999bc1eace37e
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_laurentia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_49035523e0b08dbb8af41697a4253f26a84441d9906dfb608f87151cf29be1f2
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_laurentia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_4d0a100b79b51ac173a45a8210755ab9840f3c2e6a162f6d2cb704b6c4429c46
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_4d7dfb643a983f175869698c6d1c30ec29085bdf5669e9562a8546cfae2f47ed
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:s2_wear_51066dbd302d3fadbf350a2fd4214e0f2b25bd320c4622c05951af8702f41198
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_5ea02eb4ea303a8feec61b67fd7cd031a7d7b43759c25dc7f085e19ab4e17e3d
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:s2_wear_62d13ac071e9ab07fe699c2ab7821bf67b889fa245e686f10cb00b5355c04af5
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Trunorchis_vulpes ;
+	.
+
+lcwearev:s2_wear_6341d7cee7254d705673f940a858044948256329698fc55c2be84a28c25387ba
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_63b8e3341104f66359110ed234c3e41ce5e0d09f2c24c89362e3daebb65eebc2
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_laurentia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_66ec6cf810d97b5c3d34db7466c02c28595a381d84d1abb85651936979095439
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_73f69e0c425f902f94d86db3d03b35ad427804e09a877bd40b3f60ef9ec6e1ba
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_laurentia ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:s2_wear_84e7ea206d2b25dfc371f231d24d8ad14c886188256a83d8f3f3ec126e8e095c
+	a lhs:UnderConstructionEvent ;
+	lhs:visibleTaxon lctax:Trunorchis_vulpes ;
+	.
+
+lcwearev:s2_wear_91fe6ada78c80c9fb85a47fc1f1c465e78423adb751e0809f226ec4a9622ed5f
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_laurentia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_9b112f1d88b1bf1839ff067eb334da12ae1ac16cd9ef2e7f492ed2843ed563da
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_moira ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_a74b0965c262dee7fe1b24a31baf38a3c3dbaafad30014b6f60acf9bfdfc5ddd
+	a lhs:WearEvent ;
+	lhs:taxonWorn <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_a83863049f4ba46c0d4b157049911967e5f3f88a0018c532ad6f70f87758573a
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_shakespearantia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_a8ecb57f1e844f0f6f8854e2c20836631e778a10759dcc78148eaa31913439c2
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_ad4d46be641fb428fae111e9ae5355374d600c5aa300e6368caa5724bd417ee8
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_ba37e0248726b8377de017b9e46d4356ccfa6be84baa755d9fe94523a5da885b
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Orchistola_laurentia ;
+	.
+
+lcwearev:s2_wear_bf8d66f941000cf9c3e3d81af568bc667ac0dca9e7819a89fdb493ab0be530c4
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:RightLateral ;
+	.
+
+lcwearev:s2_wear_c48ead74d0829493dafca1124551a11c6889a1ec46799f339ed7e14c44ef521c
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose <https://lct01.lemuria.ph/rdf/lct01/lhs#> ;
+	.
+
+lcwearev:s2_wear_c802fbd9988c18c943defc3be8a0f60e3b26ca66429f5f6b05fda56e042cfdbc
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_celestia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_d47248987c89489c763d75d1dfbc0325ca2fe1c6c9d56bf357fa963b5a8a574a
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_shakespearantia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_f66c1f07edbc49252d738ecb84c5d7275d1174711dd0b50aefa4522692827bc6
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_shakespearantia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_f873dc63302855cb377436721ac77f59e71f4093e6abaa29d86e031da5bc948c
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Trunorchis_vulpes ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:wear_c1dd3280-eb32-4872-830f-2e7867ee8a3a
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Orchistola_fromutia ;
+	lhs:wornBy lcperson:Fromut_6e86925a ;
+	.
+
+lhimg:3dfb4f41-d410-45a1-a077-0044552d8c95
+	a lhs:Image ;
+	lhs:href "https://judgeme.imgix.net/closet-core-patterns/1716595693__6996d1f1-443a-4be0-82b1-abd99c30c67b__original.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:Fromut_23.44810 ;
+	lhs:imgProvider "Original"^^xsd:string ;
+	.
+
+lhimg:5411dc6a-4724-4e3d-a558-9c3be3729284
+	a lhs:Image ;
+	lhs:href "https://stash.wiki.lem/w/images/lem_stashwiki/2/2f/Orchistola_fromutia_%28ventral%29.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Fromut_23.44810 ;
+	lhs:imgProvider "Lemuria Wiki"^^xsd:string ;
+	.
+
+lhimg:b1a2c3ed-253c-47db-ac7a-555110365eb9
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260530022733/https://judgeme.imgix.net/closet-core-patterns/1716595693__6996d1f1-443a-4be0-82b1-abd99c30c67b__original.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:Fromut_23.44810 ;
+	lhs:imgProvider "Internet Archive"^^xsd:string ;
+	.
+
+lhimg:s2_00150fc770a843ae0ae37fdbf98a5dca40f5016fc40ba40a1a510ab7694803b3
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/DwKSgkJgYpiihVwiKafwYXno3ftl_H4-aRR8XtzLPcg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY4LCJwdXIiOiJibG9iX2lkIn19--a2380c220834b67f8357904d1ac546a9d05ad317/0E48F66B-1FBA-4FA1-A342-2C23649101C9.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.178 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_04454289f72bd603b03163b97a9fb05647185261f91ca596724d3863c54bfd4c
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/aFFVjDo1Mrldt7xdTJ1qGya0FKnCcYcz6tBeVQKPVBM/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ2LCJwdXIiOiJibG9iX2lkIn19--41225ae5d7a4a9712a511b7d7b0e95e10ea3d66c/IMG_6346.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.657 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_08a58c9a081a1c4ae48f0ddee165707d4f3a2bce4d08799d1aeec6dd823f3564
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603003332/https://img.threadloop.app/xY2BpYEy8Jffesyw1LAaAEPQ3b3JrUXKEWlKSR9FyWk/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2NCwicHVyIjoiYmxvYl9pZCJ9fQ==--033cf8b49c0285125180a9df0adf0d548c7cd814/orchidee-top-deer-and-doe-16.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.7420 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_0c009f4a1a69d8ea839e896c098aef4000fe2ddab96a464c82467d15c8ae7913
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/OAdk4NaBKAleX-dtacdX7zq35ThuMZbsloHAXYmAzSk/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MSwicHVyIjoiYmxvYl9pZCJ9fQ==--f73e1b9d5c049190e004ae58b21bf870915559a9/orchidee-top-deer-and-doe-09.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.1448 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_0c7a3c4b0b56fcb60e21e5058283f7471873eef30af8edc430d64ca1d48a1d3d
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602015630/https://img.threadloop.app/TsZVwsai0PdlH4aBkzeovmfrPJtMZWpWMDfJpoTdpos/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcyLCJwdXIiOiJibG9iX2lkIn19--53d078511a0fdfbb7e18a06af113fa11b39b0f22/IMG_7171.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.450 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_123257d5124cd133593802572b5dcc49026fa5c2217fcd99448cbbaad68cc2d7
+	a lhs:ImageType ;
+	lhs:href "https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3NCwicHVyIjoiYmxvYl9pZCJ9fQ==--62a40af55bb6a1875da5c3e4e13841f7a79f5d0a/20260303_225441(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.309 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_16198dbdd965381af587a72f282ec1a8b3c1468c8681ab3a65277cd03e96ba14
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260531232959/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3NCwicHVyIjoiYmxvYl9pZCJ9fQ==--62a40af55bb6a1875da5c3e4e13841f7a79f5d0a/20260303_225441(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.309 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_195f10588aa23fd32e346ae5a4653a166f0b822da1314eb096b71985823e13b1
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603003305/https://img.threadloop.app/OAdk4NaBKAleX-dtacdX7zq35ThuMZbsloHAXYmAzSk/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MSwicHVyIjoiYmxvYl9pZCJ9fQ==--f73e1b9d5c049190e004ae58b21bf870915559a9/orchidee-top-deer-and-doe-09.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.1448 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_1cb3206f43e714eff36a28bcf678b625773858a30ac5ecf39efecd9e2b0c4e7b
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/Qhjs4Ff9qKZWHUhT7yeTyhdUZbo0js1_cBOEbc4Szik/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjU0LCJwdXIiOiJibG9iX2lkIn19--23aa9fb8fd19a645a3af286aac331572293051bb/IMG_6347.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.540 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_20047c3994782d48f5f315bc64a56fea08a0db87e227a57dcc9b411b578a0483
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602004408/https://img.threadloop.app/G_oUt39LrbCIuBwzWcOSN4kSGrPn0p2WZCxsYN6roJw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY5LCJwdXIiOiJibG9iX2lkIn19--32244a85f6a4f09f87f4b7619d5b9b044055eb76/B176AE47-D41F-441B-ADD2-3CB101A39EA4.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.204 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_206fb7601c134e8cb14d500c70c29e8f643dddcfe727fc35cbdd72981386a8c5
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/qmfmzFfxolOG1tunRhJUAl8msexCBGKHZjz4RpvFD_A/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUzLCJwdXIiOiJibG9iX2lkIn19--71c66a74d0c6183808d60cc52ad4de93b76da349/IMG_6414.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.210 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_20acd09f8b32ac1fa0c70e66f221fa0eba4c7f5db32cd196004adf75b57f1065
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/-VfGPvbvQGppx9YQaZK2_ZVUUxdSUWBZcmV7HaPbzfg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUyLCJwdXIiOiJibG9iX2lkIn19--a2e6fd1495800298b22750b382c305534500d60f/IMG_6394.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.178 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_210dda0903c398188a87eb85fc1be35b38abc83f6820c379fad59c64dc2033c3
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603002922/https://img.threadloop.app/nDCDJdYgYNIApiF9nCdniSKcUr8jbjXWBTxfgWxLZkw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg1OSwicHVyIjoiYmxvYl9pZCJ9fQ==--b7fec7852daea25cc8bc651a004d1cf774e909b0/orchidee-top-deer-and-doe-01.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2098 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_263d4b76568af519256686eb5b8676da55a64904c59685bf26a3670158d22e61
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603000522/https://img.threadloop.app/mEXaIfYhXZ9vpQzg0JWN2ZEGlEyCsS8pdWJwfdV80qc/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MCwicHVyIjoiYmxvYl9pZCJ9fQ==--ab665c6f40e79a9fdb6c8bb88e9d6e7306034dd5/orchidee-top-deer-and-doe-03.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2663 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_31158dc5e0bda6880b3cff162d23a4b3ae454eeacb147f13671ac5d23eba5452
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603003214/https://img.threadloop.app/avowwmUx42T9xtWgVxPglcZZg9n9FO-7fBGZZxzd4nU/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MiwicHVyIjoiYmxvYl9pZCJ9fQ==--68bfcb445a30e4a0d9177a534e2323486b4e63ce/orchidee-top-deer-and-doe-10.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.1855 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_3592c5491a61cb584655f0ed9d2ac627debd049af13258d5d6b7c6bd90310116
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/zUOBgsOaOuxL-annFUsvg5xWAOp_G-ZtSgJ4P_wLNhQ/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUyNTczNSwicHVyIjoiYmxvYl9pZCJ9fQ==--a1d9ec288109c33200b13ae9ddc88544b618148e/1000012447.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Hannah_2025.40.1187 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_392445d074624d10243ed93d677c629017ba7a18c93d38b1b15965f72f23897d
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/lROEt3YjPltFg-08b5VAjFh_dotMMt9vHplgbY-xxWw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2NSwicHVyIjoiYmxvYl9pZCJ9fQ==--6d71d0d0dcbb890787b3df8a03a39d5dfb422a3a/orchidee-top-deer-and-doe-22.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.7338 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_39f5a2fa1e3f0c2e6f11b911887dd8dc7b40f52bf6188c698fe1cbc90dd814a4
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/9hZSe7R1I-R0-d9EmE4rkKF5Yk2wS2JGK0N7Xb857KY/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY3LCJwdXIiOiJibG9iX2lkIn19--b0dc1bb2eb9380c7d8dca6b7a0b58d6a96dadda1/C7EFC765-8B62-4D2A-8FB3-1CBB7719D9F1.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.109 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_3f0ba4cb455b3022eb55d9d97d6879d20994b7b9c753852079afa25ee3f79f3f
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260531232826/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--bf3cb5d7ac489b3371b0ba6f1a460c0765d5737d/20260303_225459(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.365 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_47662fd26c70b20d437da244e5ce83dabce7eefe66099561ffac458993950151
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/RIOhb53eCyNfaDrQW0BG4s5T5lONGWVG-ww7vKmOGuk/s:1200:1200/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTMzODU3NCwicHVyIjoiYmxvYl9pZCJ9fQ==--2828bfb46735eaef13a7b5b2643432a522b90b26/IMG_3468.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:Moira_2024.17.409 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_4ada948d73121780e71e3431624034d9c0de6f48c1bf5119727745b00b216f47
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260601191159/https://img.threadloop.app/cjElY-0FRIPLUZdJURYDsJ0n7s_V2ZAWFQQNUOGRH2o/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MywicHVyIjoiYmxvYl9pZCJ9fQ==--464070413ff64e50255b622e601e59e6428a5055/orchidee-top-deer-and-doe-15.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2409 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_4b4578a25150db4796a0dc53cdfa9d61f0ed25c6a13b3f5e35392cefad72c3c6
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/avowwmUx42T9xtWgVxPglcZZg9n9FO-7fBGZZxzd4nU/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MiwicHVyIjoiYmxvYl9pZCJ9fQ==--68bfcb445a30e4a0d9177a534e2323486b4e63ce/orchidee-top-deer-and-doe-10.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.1855 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_4b9d9c72e3e4411d788b6ded7c5d31985ed27c6d967d379c6e84a5bf575ba5fd
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602004405/https://img.threadloop.app/DwKSgkJgYpiihVwiKafwYXno3ftl_H4-aRR8XtzLPcg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY4LCJwdXIiOiJibG9iX2lkIn19--a2380c220834b67f8357904d1ac546a9d05ad317/0E48F66B-1FBA-4FA1-A342-2C23649101C9.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.178 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_4c991eb0ea22e86ebbc9c3479c8557908f1fac2d9aa99b7106d477493222e01d
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/G_oUt39LrbCIuBwzWcOSN4kSGrPn0p2WZCxsYN6roJw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY5LCJwdXIiOiJibG9iX2lkIn19--32244a85f6a4f09f87f4b7619d5b9b044055eb76/B176AE47-D41F-441B-ADD2-3CB101A39EA4.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.204 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_53616e8a57777a08b12fa2121a273bda47d90c7c26c2c7ce2e169b46880c5b4f
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/EsX4xVXk2YPU1rQcUi-v1GyUYtEhqaPiIGD2FDtxlJ0/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ4LCJwdXIiOiJibG9iX2lkIn19--736928fcae58a91bd20405472752e79c61d254d2/IMG_6397.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.164 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_54702e8d44158b61d63beff604d9038207b55f6f30b80df7d1a658245512c2dd
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/mEXaIfYhXZ9vpQzg0JWN2ZEGlEyCsS8pdWJwfdV80qc/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MCwicHVyIjoiYmxvYl9pZCJ9fQ==--ab665c6f40e79a9fdb6c8bb88e9d6e7306034dd5/orchidee-top-deer-and-doe-03.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2663 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_5a0175086e0130e3d24a32a2235ce5737ddf96c76418ef665b2d173f09f415c0
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260531232827/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--2328b47e8d8ff06281c3ade9f38dc1df2d5f9242/20260303_225401(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.370 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6157550b641a48116efa60faf0b752f4e5da03b0784fb48e26ae9fab0b6642b6
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115311/https://img.threadloop.app/EsX4xVXk2YPU1rQcUi-v1GyUYtEhqaPiIGD2FDtxlJ0/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ4LCJwdXIiOiJibG9iX2lkIn19--736928fcae58a91bd20405472752e79c61d254d2/IMG_6397.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.164 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6a17fddd8e859364b55eabe7138a44051897f894fdb151fbf30dce15a0ed8e6b
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602004403/https://img.threadloop.app/9hZSe7R1I-R0-d9EmE4rkKF5Yk2wS2JGK0N7Xb857KY/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjY3LCJwdXIiOiJibG9iX2lkIn19--b0dc1bb2eb9380c7d8dca6b7a0b58d6a96dadda1/C7EFC765-8B62-4D2A-8FB3-1CBB7719D9F1.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.109 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6d656fc5507b7e9b54ff04a150963676dc18b804f279e321eec909cf501c2c52
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602235752/https://img.threadloop.app/RIOhb53eCyNfaDrQW0BG4s5T5lONGWVG-ww7vKmOGuk/s:1200:1200/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTMzODU3NCwicHVyIjoiYmxvYl9pZCJ9fQ==--2828bfb46735eaef13a7b5b2643432a522b90b26/IMG_3468.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:Moira_2024.17.409 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_766c7591e52af2a991a9fefeafcbc65e8e7a6bde8c4f05478ab4e6f9e4ee477c
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/PqRRCgXFfq4mvBVLiZAeFDRjbKPx5FWpKEAftuUUl30/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUwLCJwdXIiOiJibG9iX2lkIn19--4239c990c354e1a2a0b7f6280717e8352fb49051/IMG_6396.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.130 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_769b09a0816143c6fd99235b24871bc304b2c17ea0250a8fb41e66d123a6048a
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602030857/https://img.threadloop.app/2xPyYy2krN3HsCYNzQ1E1MxvtycFGou2Z_Rb1trJdXo/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcxLCJwdXIiOiJibG9iX2lkIn19--d0ebed7ac4ee7107495676cc9a5440616dd9f08c/71592096987__2AA0A980-3BE1-4670-81AB-0136166E9619.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.471 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_7ae8bf480e7eae3189389893c5d8e77ecdd9875052a0058b46f0eef4ef373013
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/2xPyYy2krN3HsCYNzQ1E1MxvtycFGou2Z_Rb1trJdXo/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcxLCJwdXIiOiJibG9iX2lkIn19--d0ebed7ac4ee7107495676cc9a5440616dd9f08c/71592096987__2AA0A980-3BE1-4670-81AB-0136166E9619.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.471 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_7cf520cebe808713d635441b46c7e5f4b0ebce6cc926b67e9a7518a073a3e768
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115237/https://img.threadloop.app/PqRRCgXFfq4mvBVLiZAeFDRjbKPx5FWpKEAftuUUl30/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUwLCJwdXIiOiJibG9iX2lkIn19--4239c990c354e1a2a0b7f6280717e8352fb49051/IMG_6396.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.130 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_805103c636238fca7f9d5c39aabcf7b9aaab9c647bf9d1baa7980de05a8d76b4
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115519/https://img.threadloop.app/J-7AUYliEBSkql46nlOHR0ITC3xiv2-cocX2APxmwZA/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ5LCJwdXIiOiJibG9iX2lkIn19--cbe1e6a67abd5dc178a1b407aceae7b296b7cd3f/IMG_6330.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.573 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_83bf54b9233bec65529e4e9b93c2b84a9e3ed2a223c4389339fd774b85b2e51a
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260603003329/https://img.threadloop.app/lROEt3YjPltFg-08b5VAjFh_dotMMt9vHplgbY-xxWw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2NSwicHVyIjoiYmxvYl9pZCJ9fQ==--6d71d0d0dcbb890787b3df8a03a39d5dfb422a3a/orchidee-top-deer-and-doe-22.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.7338 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_86cd898cc3bc37e60e01ccb04ff18d80042862841266c17cfb3e921ae5a15cb8
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/J-7AUYliEBSkql46nlOHR0ITC3xiv2-cocX2APxmwZA/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ5LCJwdXIiOiJibG9iX2lkIn19--cbe1e6a67abd5dc178a1b407aceae7b296b7cd3f/IMG_6330.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.573 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_8ec0fdabbfdb251d8a395ebed6a04ea1469c33440ed904f0c259e9c2d98ffce9
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602212426/https://img.threadloop.app/zUOBgsOaOuxL-annFUsvg5xWAOp_G-ZtSgJ4P_wLNhQ/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUyNTczNSwicHVyIjoiYmxvYl9pZCJ9fQ==--a1d9ec288109c33200b13ae9ddc88544b618148e/1000012447.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Hannah_2025.40.1187 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_a321c4d5b183461f98a06f0d33b6c1be6b2537282f17efac36bfb7585ce6b6c7
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/kNGyOeUiC1tY3rkstW1Eu41_0AL5ePTyAhHc89tVZdg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUxLCJwdXIiOiJibG9iX2lkIn19--0180ddbfa6d8fb965d8674030643c76b4f07000c/IMG_6399.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.159 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_b8c6c05b1b4975a615d606bcada80d5ae7c09089e23238c6fc4a08ec3ad600b2
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/cjElY-0FRIPLUZdJURYDsJ0n7s_V2ZAWFQQNUOGRH2o/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2MywicHVyIjoiYmxvYl9pZCJ9fQ==--464070413ff64e50255b622e601e59e6428a5055/orchidee-top-deer-and-doe-15.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2409 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_c563f53956fe6ad2675166d182674160dd9907a0c74968059af83ad3811e40a4
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115359/https://img.threadloop.app/-VfGPvbvQGppx9YQaZK2_ZVUUxdSUWBZcmV7HaPbzfg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUyLCJwdXIiOiJibG9iX2lkIn19--a2e6fd1495800298b22750b382c305534500d60f/IMG_6394.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.178 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_cca7da2becf44b58cb30f0736fd67f4fb925e51daef4180e827efaa5d1679d8f
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/nDCDJdYgYNIApiF9nCdniSKcUr8jbjXWBTxfgWxLZkw/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg1OSwicHVyIjoiYmxvYl9pZCJ9fQ==--b7fec7852daea25cc8bc651a004d1cf774e909b0/orchidee-top-deer-and-doe-01.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.2098 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_cd0a71f2be1f13b0e7ed2464aa4ade395b9f1f766ea12dcd31f770290b0e4d53
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/-CDYO-COO0hFECesyvAbiXaSwcPTfAugMMWmrsPs148/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ1LCJwdXIiOiJibG9iX2lkIn19--4e6682f5fbe2849c235fd4fb40c93df80dc3c363/IMG_6407.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.104 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_d10d44bec1363cc91e80902158edd99b4c34b364bed3b11c55352e9cdbde67e5
+	a lhs:ImageType ;
+	lhs:href "https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3MywicHVyIjoiYmxvYl9pZCJ9fQ==--f916770bdfed56001dc4c8e7c6735af350607067/20260303_225548(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.385 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_d229fbfe00fe29be90861614f9fc66155fabbc8c6bdb65293fabd62bc5baaff9
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115403/https://img.threadloop.app/aFFVjDo1Mrldt7xdTJ1qGya0FKnCcYcz6tBeVQKPVBM/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ2LCJwdXIiOiJibG9iX2lkIn19--41225ae5d7a4a9712a511b7d7b0e95e10ea3d66c/IMG_6346.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.657 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_d85f10f958788518c12d0ac3cfe9a9d4256db2fb98742778236d426512dc2822
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/ovDpgs2dvqEfgycsaMWEa_FFY6KX9hJuLylka_MMPOY/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcwLCJwdXIiOiJibG9iX2lkIn19--19690d25ed8cadd1f7ebe922f8521b38d6463506/85D35DEA-5E2E-4213-AB3E-3A7317762A3D.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.339 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_dbcffc45723d84a3d8946d653835c68a8d65adb1d7fe9168e51766c8dc3177ef
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602004535/https://img.threadloop.app/ovDpgs2dvqEfgycsaMWEa_FFY6KX9hJuLylka_MMPOY/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcwLCJwdXIiOiJibG9iX2lkIn19--19690d25ed8cadd1f7ebe922f8521b38d6463506/85D35DEA-5E2E-4213-AB3E-3A7317762A3D.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.339 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_e01065ddc422d8b3ac4c00e355a2a7e1db47bf13f265a5640991e885e7337ffa
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/TsZVwsai0PdlH4aBkzeovmfrPJtMZWpWMDfJpoTdpos/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwNjcyLCJwdXIiOiJibG9iX2lkIn19--53d078511a0fdfbb7e18a06af113fa11b39b0f22/IMG_7171.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.50.450 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_e09931bd5d86e0b29482bbb43265c7b931d7fe46fd5f9770ca3787e3fddd74a5
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115235/https://img.threadloop.app/-CDYO-COO0hFECesyvAbiXaSwcPTfAugMMWmrsPs148/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjQ1LCJwdXIiOiJibG9iX2lkIn19--4e6682f5fbe2849c235fd4fb40c93df80dc3c363/IMG_6407.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.104 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_e22b4e139193cccb804a9706c973d349a45d1f3f4df43e4fefca93054156ed44
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115517/https://img.threadloop.app/Qhjs4Ff9qKZWHUhT7yeTyhdUZbo0js1_cBOEbc4Szik/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjU0LCJwdXIiOiJibG9iX2lkIn19--23aa9fb8fd19a645a3af286aac331572293051bb/IMG_6347.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.540 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_e98961e4c0032e0a061aecdff4e015d575afbf183a444f9bdb9f9c2a37850c28
+	a lhs:ImageType ;
+	lhs:href "https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--2328b47e8d8ff06281c3ade9f38dc1df2d5f9242/20260303_225401(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.370 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_efd3b9d6217ebc96dfeb1ae8dd6caca99686a2bec0f072607c2e143f380f51f6
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115309/https://img.threadloop.app/kNGyOeUiC1tY3rkstW1Eu41_0AL5ePTyAhHc89tVZdg/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUxLCJwdXIiOiJibG9iX2lkIn19--0180ddbfa6d8fb965d8674030643c76b4f07000c/IMG_6399.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.159 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_f0be3fdb37e927c41b3a4f4b6f0575da04949371da165bd0d1599affe8c2f8d5
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260602115401/https://img.threadloop.app/qmfmzFfxolOG1tunRhJUAl8msexCBGKHZjz4RpvFD_A/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNjUzLCJwdXIiOiJibG9iX2lkIn19--71c66a74d0c6183808d60cc52ad4de93b76da349/IMG_6414.jpeg"^^xsd:string ;
+	lhs:imgFor lhtype:GingerKelly_2023.41.210 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_f54387d7bd6692e8e710b9945665e8743ada82f7a4fc3a9f41c3c41d2775f92f
+	a lhs:ImageType ;
+	lhs:href "https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--bf3cb5d7ac489b3371b0ba6f1a460c0765d5737d/20260303_225459(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.365 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_fbab2bfe65ee2f14931faa848c44902dded2af7f8cdd09e550b10f6bb7569dea
+	a lhs:ImageType ;
+	lhs:href "https://img.threadloop.app/xY2BpYEy8Jffesyw1LAaAEPQ3b3JrUXKEWlKSR9FyWk/s:2000:2000/plain/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTUzMzg2NCwicHVyIjoiYmxvYl9pZCJ9fQ==--033cf8b49c0285125180a9df0adf0d548c7cd814/orchidee-top-deer-and-doe-16.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stitchinginspace_2021.174.7420 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_fef2511a7bc6ede055a85053e28859e87573049f17acf043baedad04e905448c
+	a lhs:ImageType ;
+	lhs:href "https://web.archive.org/web/20260531232829/https://threadloop.app/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE0MzQ3MywicHVyIjoiYmxvYl9pZCJ9fQ==--f916770bdfed56001dc4c8e7c6735af350607067/20260303_225548(1).jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Susannah_114.385 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lcperson:Fromut_6e86925a
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Fromut"^^xsd:string ;
+	.
+
+lctax:Doeorchidae
+	a lhs:Taxon ;
+	rdfs:label "Doeorchidae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:3a5b115b0b840f1041be10a06b035c9ce9f7a8f68ef0bbf346f80af85f59a7da ;
+	lhs:parent lctax:Vecobotonia ;
+	lhs:rank lcrank:Family ;
+	.
+
+lctax:Orchistola
+	a lhs:Taxon ;
+	rdfs:label "Orchistola"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:fb0c72d04f5edace7103a647a625dd5a59e78821b6fdfad8f9652eb878d1e1d6 ;
+	lhs:parent lctax:Doeorchidae ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Orchistola_fromutia
+	a lhs:Taxon ;
+	rdfs:label "Orchistola fromutia"^^xsd:string ;
+	lhs:holotype lhtype:Fromut_23.44810 ;
+	lhs:parent lctax:Orchistola ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Orchistola_laurentia
+	a lhs:Taxon ;
+	rdfs:label "Orchistola laurentia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:57552485849d7bc05f565d8cd4a411512d328e746770a4ccb171754155c365e4 ;
+	lhs:holotype lhtype:GingerKelly_2023.50.109 ;
+	lhs:parent lctax:Orchistola ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Orchistola_moira
+	a lhs:Taxon ;
+	rdfs:label "Orchistola moira"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:c8a4c1e32f64791d8ac8524923916193d89fbebfd7b13d39d46ccd57bf105800 ;
+	lhs:holotype lhtype:Moira_2024.17.409 ;
+	lhs:parent lctax:Orchistola ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Orchistola_shakespearantia
+	a lhs:Taxon ;
+	rdfs:label "Orchistola shakespearantia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:9ca2e449adb346cd46a9ca5d435dab87aea7963aaa647178f02321b44a038100 ;
+	lhs:holotype
+		lhtype:Susannah_114.309 ,
+		lhtype:Susannah_114.370
+		;
+	lhs:parent lctax:Orchistola ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Orchistola_virginensis
+	a lhs:Taxon ;
+	rdfs:label "Orchistola virginensis"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:c70449aa92d2db4b72827927fd560ddf78564e08398a3518ecac5b6e2b5ba06d ;
+	lhs:holotype lhtype:Hannah_2025.40.1187 ;
+	lhs:parent lctax:Orchistola ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Trunorchis
+	a lhs:Taxon ;
+	rdfs:label "Trunorchis"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:1f6120841561a24a0102279e56e4cdc42dbfb314028b613153dd08775b290787 ;
+	lhs:parent lctax:Doeorchidae ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Trunorchis_celestia
+	a lhs:Taxon ;
+	rdfs:label "Trunorchis celestia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:a49a67b96af242b6b3c105ab8914a5871574ec265cd474a2229913dc042961b2 ;
+	lhs:holotype lhtype:Stitchinginspace_2021.174.1448 ;
+	lhs:parent lctax:Trunorchis ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Trunorchis_vulpes
+	a lhs:Taxon ;
+	rdfs:label "Trunorchis vulpes"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:9d3a41e12f39f7e9b19ea2259648794078589aa2fd8a78ddca464d764ecb3913 ;
+	lhs:holotype lhtype:GingerKelly_2023.41.104 ;
+	lhs:parent lctax:Trunorchis ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Fromut_23.44810
+	a lhs:ImageType ;
+	rdfs:label "Fromut 23.44810"^^xsd:string ;
+	lhs:depictsEvent lcwearev:wear_c1dd3280-eb32-4872-830f-2e7867ee8a3a ;
+	lhs:imgHeight "3088"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:e14790bd30e9e616d161245d41b1a9a801d0257333de141c26c0fee7edd730f4"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:3dfb4f41-d410-45a1-a077-0044552d8c95 ,
+		lhimg:5411dc6a-4724-4e3d-a558-9c3be3729284 ,
+		lhimg:b1a2c3ed-253c-47db-ac7a-555110365eb9
+		;
+	lhs:imgWidth "2316"^^xsd:integer ;
+	.
+
+lhtype:GingerKelly_2023.41.104
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.104"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_4d0a100b79b51ac173a45a8210755ab9840f3c2e6a162f6d2cb704b6c4429c46 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:2fa57f6ab2e8167f5229b2d46322a62b149c601bd68330bb7a631685383c252c"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_cd0a71f2be1f13b0e7ed2464aa4ade395b9f1f766ea12dcd31f770290b0e4d53 ,
+		lhimg:s2_e09931bd5d86e0b29482bbb43265c7b931d7fe46fd5f9770ca3787e3fddd74a5
+		;
+	lhs:imgWidth "952"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.130
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.130"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_66ec6cf810d97b5c3d34db7466c02c28595a381d84d1abb85651936979095439 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:254990040e970807734628ce7f994b029e61e2975f3ce0f5d82ede419814e135"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_766c7591e52af2a991a9fefeafcbc65e8e7a6bde8c4f05478ab4e6f9e4ee477c ,
+		lhimg:s2_7cf520cebe808713d635441b46c7e5f4b0ebce6cc926b67e9a7518a073a3e768
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.159
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.159"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_c48ead74d0829493dafca1124551a11c6889a1ec46799f339ed7e14c44ef521c ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:c0871e3f7905e12304ddbb5cab3a5cd1cf22e420cf37418cc06ccf1b1f0a563d"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_a321c4d5b183461f98a06f0d33b6c1be6b2537282f17efac36bfb7585ce6b6c7 ,
+		lhimg:s2_efd3b9d6217ebc96dfeb1ae8dd6caca99686a2bec0f072607c2e143f380f51f6
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.164
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.164"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_f873dc63302855cb377436721ac77f59e71f4093e6abaa29d86e031da5bc948c ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:0e5cfe8efe732eb8065b21bae2b9a1f8b4272545162c095a3cc211e09492eea5"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_53616e8a57777a08b12fa2121a273bda47d90c7c26c2c7ce2e169b46880c5b4f ,
+		lhimg:s2_6157550b641a48116efa60faf0b752f4e5da03b0784fb48e26ae9fab0b6642b6
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.178
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.178"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_5ea02eb4ea303a8feec61b67fd7cd031a7d7b43759c25dc7f085e19ab4e17e3d ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:6d12438700dece4456e2f9ad948829696a186573d10dd70a819188cd042b4c9c"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_20acd09f8b32ac1fa0c70e66f221fa0eba4c7f5db32cd196004adf75b57f1065 ,
+		lhimg:s2_c563f53956fe6ad2675166d182674160dd9907a0c74968059af83ad3811e40a4
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.210
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.210"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_51066dbd302d3fadbf350a2fd4214e0f2b25bd320c4622c05951af8702f41198 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:15c2989d1314a4909ea5031abeef5fff52434156fbee72cffc9fc2160ea1c9b9"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_206fb7601c134e8cb14d500c70c29e8f643dddcfe727fc35cbdd72981386a8c5 ,
+		lhimg:s2_f0be3fdb37e927c41b3a4f4b6f0575da04949371da165bd0d1599affe8c2f8d5
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.540
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.540"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_62d13ac071e9ab07fe699c2ab7821bf67b889fa245e686f10cb00b5355c04af5 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:997d02d3f0db81394061f25d287e944a993042bac0fbaa741cf2a839e5898e2d"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_1cb3206f43e714eff36a28bcf678b625773858a30ac5ecf39efecd9e2b0c4e7b ,
+		lhimg:s2_e22b4e139193cccb804a9706c973d349a45d1f3f4df43e4fefca93054156ed44
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.573
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.573"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_84e7ea206d2b25dfc371f231d24d8ad14c886188256a83d8f3f3ec126e8e095c ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:54fb5ab97d5a9f45921783ccc41cc505c0ee5d34c970deacc2c649a082204a4b"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_805103c636238fca7f9d5c39aabcf7b9aaab9c647bf9d1baa7980de05a8d76b4 ,
+		lhimg:s2_86cd898cc3bc37e60e01ccb04ff18d80042862841266c17cfb3e921ae5a15cb8
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.41.657
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.41.657"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_a74b0965c262dee7fe1b24a31baf38a3c3dbaafad30014b6f60acf9bfdfc5ddd ;
+	lhs:imgHeight "900"^^xsd:string ;
+	lhs:imgIntegrity "sha256:6f7b890b2b27fe2f68ce197913ef97e7cf9784790ba0d288584b2bea739d7d2f"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_04454289f72bd603b03163b97a9fb05647185261f91ca596724d3863c54bfd4c ,
+		lhimg:s2_d229fbfe00fe29be90861614f9fc66155fabbc8c6bdb65293fabd62bc5baaff9
+		;
+	lhs:imgWidth "1200"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.109
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.109"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_63b8e3341104f66359110ed234c3e41ce5e0d09f2c24c89362e3daebb65eebc2 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:0e996fcfb99c4b2d7d31039f41118e16e5c735074c03b934db0a5cb8c586a5da"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_39f5a2fa1e3f0c2e6f11b911887dd8dc7b40f52bf6188c698fe1cbc90dd814a4 ,
+		lhimg:s2_6a17fddd8e859364b55eabe7138a44051897f894fdb151fbf30dce15a0ed8e6b
+		;
+	lhs:imgWidth "1032"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.178
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.178"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_73f69e0c425f902f94d86db3d03b35ad427804e09a877bd40b3f60ef9ec6e1ba ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:e6242eaaff4b3d001f441653cf6228f4ca887a747a9536f7296cc6912234280b"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_00150fc770a843ae0ae37fdbf98a5dca40f5016fc40ba40a1a510ab7694803b3 ,
+		lhimg:s2_4b9d9c72e3e4411d788b6ded7c5d31985ed27c6d967d379c6e84a5bf575ba5fd
+		;
+	lhs:imgWidth "1032"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.204
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.204"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_49035523e0b08dbb8af41697a4253f26a84441d9906dfb608f87151cf29be1f2 ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:29a6646c7bd1ebfff710910a1a1347b94baa10fda5aa6ef7dd7365289c20cae4"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_20047c3994782d48f5f315bc64a56fea08a0db87e227a57dcc9b411b578a0483 ,
+		lhimg:s2_4c991eb0ea22e86ebbc9c3479c8557908f1fac2d9aa99b7106d477493222e01d
+		;
+	lhs:imgWidth "1032"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.339
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.339"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_425a8396b180911476476a770182133dc3a51cb1397bc2a4988999bc1eace37e ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:449c092f572b50b11ae44e2a7856952e33254ba6aa90607392d84e4fd5024cc6"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_d85f10f958788518c12d0ac3cfe9a9d4256db2fb98742778236d426512dc2822 ,
+		lhimg:s2_dbcffc45723d84a3d8946d653835c68a8d65adb1d7fe9168e51766c8dc3177ef
+		;
+	lhs:imgWidth "1032"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.450
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.450"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_ba37e0248726b8377de017b9e46d4356ccfa6be84baa755d9fe94523a5da885b ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:019809878804363718d4ae5fd49753389797e76b7b04be2111fee907031875a6"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_0c7a3c4b0b56fcb60e21e5058283f7471873eef30af8edc430d64ca1d48a1d3d ,
+		lhimg:s2_e01065ddc422d8b3ac4c00e355a2a7e1db47bf13f265a5640991e885e7337ffa
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:GingerKelly_2023.50.471
+	a lhs:ImageType ;
+	rdfs:label "GingerKelly 2023.50.471"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_91fe6ada78c80c9fb85a47fc1f1c465e78423adb751e0809f226ec4a9622ed5f ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:50d6770a07f998e20a32c9695f5b55edb1ffa908565bc9b130a05b44ffdbbde3"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_769b09a0816143c6fd99235b24871bc304b2c17ea0250a8fb41e66d123a6048a ,
+		lhimg:s2_7ae8bf480e7eae3189389893c5d8e77ecdd9875052a0058b46f0eef4ef373013
+		;
+	lhs:imgWidth "760"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Hannah_2025.40.1187
+	a lhs:ImageType ;
+	rdfs:label "Hannah 2025.40.1187"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_2d156fdf5913ca3fce6f97ff90f48a1b0d120c98cc862875054191ed3a637bde ;
+	lhs:imgHeight "1796"^^xsd:string ;
+	lhs:imgIntegrity "sha256:027ad3367221e68dd0ae5cc79051000e35667d545e427f23ee5bdda6e2f2f386"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_3592c5491a61cb584655f0ed9d2ac627debd049af13258d5d6b7c6bd90310116 ,
+		lhimg:s2_8ec0fdabbfdb251d8a395ebed6a04ea1469c33440ed904f0c259e9c2d98ffce9
+		;
+	lhs:imgWidth "2000"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Moira_2024.17.409
+	a lhs:ImageType ;
+	rdfs:label "Moira 2024.17.409"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_9b112f1d88b1bf1839ff067eb334da12ae1ac16cd9ef2e7f492ed2843ed563da ;
+	lhs:imgHeight "1200"^^xsd:string ;
+	lhs:imgIntegrity "sha256:d5fbe17088cb6afb3af727a0f6d5fc7d7b7a42712b55eaf4573b8d2571e9e4e6"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_47662fd26c70b20d437da244e5ce83dabce7eefe66099561ffac458993950151 ,
+		lhimg:s2_6d656fc5507b7e9b54ff04a150963676dc18b804f279e321eec909cf501c2c52
+		;
+	lhs:imgWidth "900"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.1448
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.1448"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_ad4d46be641fb428fae111e9ae5355374d600c5aa300e6368caa5724bd417ee8 ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:1ff6bd080a4eee11d35eac70dfce2ce3df8e27c3d19be58192a17763997cb1a8"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_0c009f4a1a69d8ea839e896c098aef4000fe2ddab96a464c82467d15c8ae7913 ,
+		lhimg:s2_195f10588aa23fd32e346ae5a4653a166f0b822da1314eb096b71985823e13b1
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.1855
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.1855"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_2367eba038866be8b0fbbd3baee46c4927444e5263ae8acd29bb760abd5cfc7c ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:b00680f783b0faa2656175a4993e8eaeed445d0b5d6096d9c84485457f240284"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_31158dc5e0bda6880b3cff162d23a4b3ae454eeacb147f13671ac5d23eba5452 ,
+		lhimg:s2_4b4578a25150db4796a0dc53cdfa9d61f0ed25c6a13b3f5e35392cefad72c3c6
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.2098
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.2098"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_a8ecb57f1e844f0f6f8854e2c20836631e778a10759dcc78148eaa31913439c2 ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:413d67357e4ee423282c6e503f0cde757f9ffee1e6b0338e71ccd87115715f2c"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_210dda0903c398188a87eb85fc1be35b38abc83f6820c379fad59c64dc2033c3 ,
+		lhimg:s2_cca7da2becf44b58cb30f0736fd67f4fb925e51daef4180e827efaa5d1679d8f
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.2409
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.2409"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_c802fbd9988c18c943defc3be8a0f60e3b26ca66429f5f6b05fda56e042cfdbc ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:4ccbae2b0f66ab82c402dc373f2c132e6431d112619c89c8bc15e065b046d359"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_4ada948d73121780e71e3431624034d9c0de6f48c1bf5119727745b00b216f47 ,
+		lhimg:s2_b8c6c05b1b4975a615d606bcada80d5ae7c09089e23238c6fc4a08ec3ad600b2
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.2663
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.2663"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_6341d7cee7254d705673f940a858044948256329698fc55c2be84a28c25387ba ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:ce22c201277a0dd84d24806e0e5fc54bdc4a7cddc3bcea257706b40552245f85"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_263d4b76568af519256686eb5b8676da55a64904c59685bf26a3670158d22e61 ,
+		lhimg:s2_54702e8d44158b61d63beff604d9038207b55f6f30b80df7d1a658245512c2dd
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.7338
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.7338"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_bf8d66f941000cf9c3e3d81af568bc667ac0dca9e7819a89fdb493ab0be530c4 ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:6adb7e4d75b01310c776648b50920fbc38fd9d17e144ab3693b1f918a427cb69"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_392445d074624d10243ed93d677c629017ba7a18c93d38b1b15965f72f23897d ,
+		lhimg:s2_83bf54b9233bec65529e4e9b93c2b84a9e3ed2a223c4389339fd774b85b2e51a
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stitchinginspace_2021.174.7420
+	a lhs:ImageType ;
+	rdfs:label "Stitchinginspace 2021.174.7420"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_4d7dfb643a983f175869698c6d1c30ec29085bdf5669e9562a8546cfae2f47ed ;
+	lhs:imgHeight "1080"^^xsd:string ;
+	lhs:imgIntegrity "sha256:7bd135fbffdef7ea188be4e724cb23e82d0221b0ee4ce0266e538c1e3626f3e"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_08a58c9a081a1c4ae48f0ddee165707d4f3a2bce4d08799d1aeec6dd823f3564 ,
+		lhimg:s2_fbab2bfe65ee2f14931faa848c44902dded2af7f8cdd09e550b10f6bb7569dea
+		;
+	lhs:imgWidth "1080"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Susannah_114.309
+	a lhs:ImageType ;
+	rdfs:label "Susannah 114.309"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_f66c1f07edbc49252d738ecb84c5d7275d1174711dd0b50aefa4522692827bc6 ;
+	lhs:imgHeight "2000"^^xsd:string ;
+	lhs:imgIntegrity "sha256:152c002e0d206379361946bc8ac36d05c7399673aed11fd8b253b2ba0b0566cd"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_123257d5124cd133593802572b5dcc49026fa5c2217fcd99448cbbaad68cc2d7 ,
+		lhimg:s2_16198dbdd965381af587a72f282ec1a8b3c1468c8681ab3a65277cd03e96ba14
+		;
+	lhs:imgWidth "1179"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Susannah_114.365
+	a lhs:ImageType ;
+	rdfs:label "Susannah 114.365"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_d47248987c89489c763d75d1dfbc0325ca2fe1c6c9d56bf357fa963b5a8a574a ;
+	lhs:imgHeight "2000"^^xsd:string ;
+	lhs:imgIntegrity "sha256:779fea1013b130898ba28a80d3c81b3e81af10f6e5ad02166eb93363e049bc80"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_3f0ba4cb455b3022eb55d9d97d6879d20994b7b9c753852079afa25ee3f79f3f ,
+		lhimg:s2_f54387d7bd6692e8e710b9945665e8743ada82f7a4fc3a9f41c3c41d2775f92f
+		;
+	lhs:imgWidth "1101"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Susannah_114.370
+	a lhs:ImageType ;
+	rdfs:label "Susannah 114.370"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_a83863049f4ba46c0d4b157049911967e5f3f88a0018c532ad6f70f87758573a ;
+	lhs:imgHeight "2000"^^xsd:string ;
+	lhs:imgIntegrity "sha256:4b5b4b1b0e13a9d5a63c87ccb97c19169084b95e0342d8310ed886489457a6e8"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_5a0175086e0130e3d24a32a2235ce5737ddf96c76418ef665b2d173f09f415c0 ,
+		lhimg:s2_e98961e4c0032e0a061aecdff4e015d575afbf183a444f9bdb9f9c2a37850c28
+		;
+	lhs:imgWidth "1113"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Susannah_114.385
+	a lhs:ImageType ;
+	rdfs:label "Susannah 114.385"^^xsd:string ;
+	lhs:depictsEvent lcwearev:s2_wear_2788629881b2669262c1ba16ce69b6771e5bee1b3829782a311a8a8eae0ece9e ;
+	lhs:imgHeight "2000"^^xsd:string ;
+	lhs:imgIntegrity "sha256:7b1735cd90911643e2c0d0636ecc3360215c383efb84261218d3c4a2b04ad2ed"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_d10d44bec1363cc91e80902158edd99b4c34b364bed3b11c55352e9cdbde67e5 ,
+		lhimg:s2_fef2511a7bc6ede055a85053e28859e87573049f17acf043baedad04e905448c
+		;
+	lhs:imgWidth "2000"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
