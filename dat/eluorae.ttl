@@ -1,0 +1,160 @@
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/ara7vlmwodiglpcdfighuiuzaz54>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob ara7vlmwodiglpcdfighuiuzaz54"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."^^xsd:string ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "ara7vlmwodiglpcdfighuiuzaz54"@en ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/iqn4juk9aksrsfw0y9td2j3ri6u4>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob iqn4juk9aksrsfw0y9td2j3ri6u4"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."^^xsd:string ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "iqn4juk9aksrsfw0y9td2j3ri6u4"@en ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/tidfr491du4r5mn4qa4r8tuw1dsa>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob tidfr491du4r5mn4qa4r8tuw1dsa"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."^^xsd:string ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "tidfr491du4r5mn4qa4r8tuw1dsa"@en ;
+	.
+
+lcdescev:30da223cc8b1bea93a5be9355a9428d01a33df24123f085b3b53484dc1943083
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:495b72b511623b2fe5bf4090447fbb54534c19980152326bd301f43cbfe20ad9
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_2be1c5b21cb06a3f0222a409774a4dd5c199ddae79bb85e287101cd9bbbe062f
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_eluorae ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_5686631b78420855910a3912a0a9e7ca5f0f1677ea7ddb9b5328337c293ae437
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_eluorae ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_a19f2eac859b87411c60c35bcad5ba7a369ac2f2004571980efa4ab3030003c8
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_eluorae ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lhimg:s2_2ed4e0e744b3996dd8eb587e1cd11732f01e6d61cc0a11ea8fd60a297a387465
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260606070740/https://img.threadloop.app/ALnx6EQx4gZvBrNRo03B3rNCYBWr_VVBMC0vxQ4QzQU/s:2000:2000/plain/s3://backstitch/tidfr491du4r5mn4qa4r8tuw1dsa"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.38 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_33901decf7fd1db3533e063a610d7b64e5e1ba1be9e9f1a0758e3b19059dab38
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/AN_YvcicdSAdn4qwzHcWHjGohjy_j5AqayCMk_wb3As/s:2000:2000/plain/s3://backstitch/iqn4juk9aksrsfw0y9td2j3ri6u4"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.79 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_33f5469074d471805de50277ff81b17a6fa4a26ad401365f72245a9db6322732
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260606070643/https://img.threadloop.app/AN_YvcicdSAdn4qwzHcWHjGohjy_j5AqayCMk_wb3As/s:2000:2000/plain/s3://backstitch/iqn4juk9aksrsfw0y9td2j3ri6u4"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.79 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_43bc1c9611bbf33d383c711334c4848156261a1a47e8d887c9b97ddc61e336dd
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/BdDzo4QmH039woz8o_BK6zxK_QjJgahAQfI7tbMPJ10/s:2000:2000/plain/s3://backstitch/ara7vlmwodiglpcdfighuiuzaz54"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.48 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_485a146e5025e3e2d62ee418103b6c5b0092e62b8aaf8dcd763e9727f6fef125
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260606070648/https://img.threadloop.app/BdDzo4QmH039woz8o_BK6zxK_QjJgahAQfI7tbMPJ10/s:2000:2000/plain/s3://backstitch/ara7vlmwodiglpcdfighuiuzaz54"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.48 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_c97de0d10df814b16681b1873f513e39cb7785e938a7bf5f02931b2330dfa27b
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/ALnx6EQx4gZvBrNRo03B3rNCYBWr_VVBMC0vxQ4QzQU/s:2000:2000/plain/s3://backstitch/tidfr491du4r5mn4qa4r8tuw1dsa"^^xsd:string ;
+	lhs:imgFor lhtype:Eluora_2025.310.38 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lctax:Argenclara_eluorae
+	a lhs:Taxon ;
+	rdfs:label "Argenclara eluorae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:30da223cc8b1bea93a5be9355a9428d01a33df24123f085b3b53484dc1943083 ;
+	lhs:holotype lhtype:Eluora_2025.310.38 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Eluora_2025.310.38
+	a lhs:ImageType ;
+	rdfs:label "Eluora 2025.310.38"^^xsd:string ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/img/threadloop.app/s3://backstitch/tidfr491du4r5mn4qa4r8tuw1dsa> ;
+	lhs:depictsEvent lcwearev:s2_wear_5686631b78420855910a3912a0a9e7ca5f0f1677ea7ddb9b5328337c293ae437 ;
+	lhs:imgHeight "1119"^^xsd:string ;
+	lhs:imgIntegrity "sha256:6ada1170db2fbb50f8171d46c5788935bc789deb311cff9a2f633a6be5eceba4"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_2ed4e0e744b3996dd8eb587e1cd11732f01e6d61cc0a11ea8fd60a297a387465 ,
+		lhimg:s2_c97de0d10df814b16681b1873f513e39cb7785e938a7bf5f02931b2330dfa27b
+		;
+	lhs:imgWidth "795"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eluora_2025.310.48
+	a lhs:ImageType ;
+	rdfs:label "Eluora 2025.310.48"^^xsd:string ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/img/threadloop.app/s3://backstitch/ara7vlmwodiglpcdfighuiuzaz54> ;
+	lhs:depictsEvent lcwearev:s2_wear_2be1c5b21cb06a3f0222a409774a4dd5c199ddae79bb85e287101cd9bbbe062f ;
+	lhs:imgHeight "1502"^^xsd:string ;
+	lhs:imgIntegrity "sha256:b5cd9d381999ab8d2b52fbbc26cdef37dfdc10d8e5cffafd07bb622eb76f8e22"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_43bc1c9611bbf33d383c711334c4848156261a1a47e8d887c9b97ddc61e336dd ,
+		lhimg:s2_485a146e5025e3e2d62ee418103b6c5b0092e62b8aaf8dcd763e9727f6fef125
+		;
+	lhs:imgWidth "927"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eluora_2025.310.79
+	a lhs:ImageType ;
+	rdfs:label "Eluora 2025.310.79"^^xsd:string ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/img/threadloop.app/s3://backstitch/iqn4juk9aksrsfw0y9td2j3ri6u4> ;
+	lhs:depictsEvent lcwearev:s2_wear_a19f2eac859b87411c60c35bcad5ba7a369ac2f2004571980efa4ab3030003c8 ;
+	lhs:imgHeight "1251"^^xsd:string ;
+	lhs:imgIntegrity "sha256:7cd62e78e3200249108d5836b46dd9a2fe8fbd0336fe88877ddf4db48563b338"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_33901decf7fd1db3533e063a610d7b64e5e1ba1be9e9f1a0758e3b19059dab38 ,
+		lhimg:s2_33f5469074d471805de50277ff81b17a6fa4a26ad401365f72245a9db6322732
+		;
+	lhs:imgWidth "813"^^xsd:string ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
