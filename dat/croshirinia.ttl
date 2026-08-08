@@ -1,0 +1,92 @@
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:uuid_547cef82-49cb-495f-a505-547e2d334134
+	a lhs:DescriptionEvent ;
+	lhs:describerAuthorityString "Lemuria, 2026"^^xsd:string ;
+	.
+
+lcdescev:uuid_c697e8dd-61eb-4b82-8bb6-85af0a953076
+	a lhs:DescriptionEvent ;
+	lhs:describerAuthorityString "Lemuria, 2026"^^xsd:string ;
+	.
+
+lcwearev:rini201438763_5e3cf65b-7bdd-4e18-b5b7-439b957e213c
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Croshirinia_rinia ;
+	lhs:wearerPose lhs:LeftLateral ;
+	lhs:wornBy lcperson:SmallRiniLady ;
+	.
+
+lhimg:rini201438763_0fa4c6fe-b46a-4905-a4b0-806e68776565_lemuria
+	a lhs:Image ;
+	lhs:href "https://stash.wiki.lem/w/images/lem_stashwiki/b/b7/Croshirinia_rinia_%28lateral%29.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Rini_2014.38763 ;
+	lhs:imgProvider "Lemuria Wiki"^^xsd:string ;
+	.
+
+lhimg:rini201438763_e88adc2e-f318-4b60-97b0-ed5a8f3592ac
+	a lhs:Image ;
+	lhs:href "https://smallrinilady.weebly.com/uploads/1/1/0/5/110511335/cosplay11_orig.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Rini_2014.38763 ;
+	lhs:imgProvider "Original"^^xsd:string ;
+	.
+
+lhimg:rini201438763_ia20260529001508
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260529001508/https://smallrinilady.weebly.com/uploads/1/1/0/5/110511335/cosplay11_orig.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Rini_2014.38763 ;
+	lhs:imgProvider "Internet Archive"^^xsd:string ;
+	.
+
+lcperson:SmallRiniLady
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "SmallRiniLady"^^xsd:string ;
+	foaf:homepage "https://smallrinilady.weebly.com/"^^xsd:string ;
+	.
+
+lctax:Croshirinia
+	a lhs:Taxon ;
+	rdfs:label "Croshirinia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:uuid_547cef82-49cb-495f-a505-547e2d334134 ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Croshirinia_rinia
+	a lhs:Taxon ;
+	rdfs:label "Croshirinia rinia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:uuid_c697e8dd-61eb-4b82-8bb6-85af0a953076 ;
+	lhs:holotype lhtype:Rini_2014.38763 ;
+	lhs:parent lctax:Croshirinia ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Rini_2014.38763
+	a lhs:ImageType ;
+	rdfs:label "Rini 2014.38763"^^xsd:string ;
+	lhs:depictsEvent lcwearev:rini201438763_5e3cf65b-7bdd-4e18-b5b7-439b957e213c ;
+	lhs:imgHeight "1000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:ff95804adf9c2cbbe07548afd69e29dee93243a69a3a0251e3a7eb893f4bf8b0"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:rini201438763_0fa4c6fe-b46a-4905-a4b0-806e68776565_lemuria ,
+		lhimg:rini201438763_e88adc2e-f318-4b60-97b0-ed5a8f3592ac ,
+		lhimg:rini201438763_ia20260529001508
+		;
+	lhs:imgWidth "800"^^xsd:integer ;
+	.
+
