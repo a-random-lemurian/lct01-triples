@@ -1,0 +1,171 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:1aa9bd4a556d427b460cb6cc5a24808436a17ef50ef42a61acd207240898e870
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:bce26426614430557ec9cbdd71c91e9892a0357b2a611c260daf5f5b99a963c0
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_4563895cea59a3af5e02fef7c7c277a61d60785f583a5d2942fc59c9519450b4
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Aveniria_panifica ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Liz_Stanley-Davies ;
+	.
+
+lcwearev:s2_wear_7c8b6ffcc562bd4bb4ea57034e422cc139c1f7ee969b7f22c6fbb0f1f8226ddc
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Aveniria_panifica ;
+	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy lcperson:Liz_Stanley-Davies ;
+	.
+
+lcwearev:s2_wear_a922f5634edb919c909b22f9516cfc76bb989d3a618e77a0becb32eb5250a04f
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Aveniria_panifica ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Liz_Stanley-Davies ;
+	.
+
+lcwearev:s2_wear_dc38b57c675ac0311211986645af6c9b3c09b5252ecd0f3c89f0377ad7f475c4
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Aveniria_panifica ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Liz_Stanley-Davies ;
+	.
+
+lhimg:s2_088e7cf361e3ae94dcba2df74dbfea7b9fcc5d6af18fd6b2a103d4883453c56a
+	a lhs:Image ;
+	lhs:href "https://stash.wiki.lem/w/images/lem_stashwiki/6/63/Stanley-Davies_2021.54935.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Stanley-Davies_2021.54935 ;
+	lhs:imgProvider "Lemuria Wiki"^^xsd:string ;
+	.
+
+lhimg:s2_3e7deabc6fe05d00a4b5fe68219713ba5248873961dc49a3acd54030df5e69cf
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260803072706/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/669855052_18571237720029462_7286092167510080863_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=Rvq_yp5I_OUQ7kNvwFZp7A5&_nc_oc=AdqXh8-QNAwWQ8mCHStdJIMDVtoJdrYOk1-OyKpqvGvc2xFz0xYZrR_0yoEGdxgWh1k&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ukQTAVljGx-LKBCDM_ZRaQ&_nc_ss=7a22e&oh=00_AQHG0D5WVpVqP0gYQkgQg94mYi9kMcA57fijoJxZRLv6hA&oe=6A762547"^^xsd:string ;
+	lhs:imgFor lhtype:Stanley-Davies_2021.56109 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_87d22ceff1e5d9096b0bac195827ee34afd2cf8343c69d8c484a45ad804ed5eb
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260803072704/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/651911450_18096041740814107_6370366702636554935_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=NERTHA3QU_oQ7kNvwGmXVJL&_nc_oc=AdrHFyn6gZSIqSgvXCQ759akyc0X11bSQKf4NFkMzBoum6F1qp6H9k2itZBaBZKiuHk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ukQTAVljGx-LKBCDM_ZRaQ&_nc_ss=7a22e&oh=00_AQH3UbWpMgapRa0QWnPl3I_f9HuDaCGF-bo0OSTjtD0ZaQ&oe=6A7615D9"^^xsd:string ;
+	lhs:imgFor lhtype:Stanley-Davies_2021.54935 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_ba105ab53553eba4dbd2a85d71812419ecf660b57ad1baaba2f1d9de9b4ba6f5
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260803072708/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/649227621_18074469896161976_1377372566417517445_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=pQRzZqodhDAQ7kNvwFJjXKM&_nc_oc=Adqu1kycc_WCot16jFSOaoyOnRoc1S6LiPENXw13tbPXDibyX9sjdrHxuKPEone6Dpg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ukQTAVljGx-LKBCDM_ZRaQ&_nc_ss=7a22e&oh=00_AQHhIrXHD8n_YaoBiUgIY5n1AmR0yhMUnLVr-ZAKqquQhg&oe=6A75FA1E"^^xsd:string ;
+	lhs:imgFor lhtype:Stanley-Davies_2021.78108 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_bc4c665ff08a72497ea1224505d13fcbffc2c1122f19c88eba10ad9cd07954c1
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260803072709/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/651350399_18091360522880245_3451676558022295253_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=otd0Q-pOWAUQ7kNvwHvj_6U&_nc_oc=AdprgjU7pdpGDdhQU44_MFHkj5t9MV2bMBDOELUeUfUt_K8YLAsVuHOWGp9qyEXia0I&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=ukQTAVljGx-LKBCDM_ZRaQ&_nc_ss=7a22e&oh=00_AQHsIn5A5ssMymPIervuh47ms7xNj4mGMXMh89i2qYZCOg&oe=6A7613BD"^^xsd:string ;
+	lhs:imgFor lhtype:Stanley-Davies_2021.68332 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lcperson:Liz_Stanley-Davies
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Liz Stanley-Davies"^^xsd:string ;
+	.
+
+lctax:Aveniria
+	a lhs:Taxon ;
+	rdfs:label "Aveniria"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:1aa9bd4a556d427b460cb6cc5a24808436a17ef50ef42a61acd207240898e870 ;
+	lhs:parent lctax:Occlumanubrium ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Aveniria_panifica
+	a lhs:Taxon ;
+	rdfs:label "Aveniria panifica"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:bce26426614430557ec9cbdd71c91e9892a0357b2a611c260daf5f5b99a963c0 ;
+	lhs:holotype
+		lhtype:Stanley-Davies_2021.54935 ,
+		lhtype:Stanley-Davies_2021.56109 ,
+		lhtype:Stanley-Davies_2021.68332 ,
+		lhtype:Stanley-Davies_2021.78108
+		;
+	lhs:parent lctax:Aveniria ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Stanley-Davies_2021.54935
+	a lhs:ImageType ;
+	rdfs:label "Stanley-Davies 2021.54935"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_4563895cea59a3af5e02fef7c7c277a61d60785f583a5d2942fc59c9519450b4 ;
+	lhs:imgHeight "1487"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:e3982e0b1952697cfda0fa99eed06df763c5a99ec532a16e182675aec15d8c2c"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_088e7cf361e3ae94dcba2df74dbfea7b9fcc5d6af18fd6b2a103d4883453c56a ,
+		lhimg:s2_87d22ceff1e5d9096b0bac195827ee34afd2cf8343c69d8c484a45ad804ed5eb
+		;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stanley-Davies_2021.56109
+	a lhs:ImageType ;
+	rdfs:label "Stanley-Davies 2021.56109"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_dc38b57c675ac0311211986645af6c9b3c09b5252ecd0f3c89f0377ad7f475c4 ;
+	lhs:imgHeight "1493"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:56931879e6530eb63ce1f174ab4ceb03d04e5000b5d64974ec459b52adbfc5ee"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_3e7deabc6fe05d00a4b5fe68219713ba5248873961dc49a3acd54030df5e69cf ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stanley-Davies_2021.68332
+	a lhs:ImageType ;
+	rdfs:label "Stanley-Davies 2021.68332"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_a922f5634edb919c909b22f9516cfc76bb989d3a618e77a0becb32eb5250a04f ;
+	lhs:imgHeight "1493"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:4b603762a66b80a5f7269294c97709261a7e4983550b13547e3882a5e114bfa4"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_bc4c665ff08a72497ea1224505d13fcbffc2c1122f19c88eba10ad9cd07954c1 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Stanley-Davies_2021.78108
+	a lhs:ImageType ;
+	rdfs:label "Stanley-Davies 2021.78108"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_7c8b6ffcc562bd4bb4ea57034e422cc139c1f7ee969b7f22c6fbb0f1f8226ddc ;
+	lhs:imgHeight "1487"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:5d0a6e7f997f986d0dc1886bae07cd0d9ac85fb738a9acf1ed313581d64440af"^^xsd:string ;
+	lhs:imgLocation lhimg:s2_ba105ab53553eba4dbd2a85d71812419ecf660b57ad1baaba2f1d9de9b4ba6f5 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
