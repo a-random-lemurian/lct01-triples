@@ -1,0 +1,972 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/0hs7nurdk2rb2czy8m8kg447vjdd>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 0hs7nurdk2rb2czy8m8kg447vjdd"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "0hs7nurdk2rb2czy8m8kg447vjdd"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/1ws1i6xy7wrtc6bhucz4dpx0m6yn>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 1ws1i6xy7wrtc6bhucz4dpx0m6yn"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "1ws1i6xy7wrtc6bhucz4dpx0m6yn"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5uyjj0rol50wk9e1q7pu43fga15b>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 5uyjj0rol50wk9e1q7pu43fga15b"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "5uyjj0rol50wk9e1q7pu43fga15b"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 5xczjjk1mm7rboq4v4voxspttlll"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "5xczjjk1mm7rboq4v4voxspttlll"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 9m0wlbst1ieij5zy8uywy936m66h"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "9m0wlbst1ieij5zy8uywy936m66h"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob d54culvyem8vhh1y1cawe2a47u9i"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "d54culvyem8vhh1y1cawe2a47u9i"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eazmd5xbwg6pm1ks5p06i1bj9e4i>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob eazmd5xbwg6pm1ks5p06i1bj9e4i"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "eazmd5xbwg6pm1ks5p06i1bj9e4i"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/emct5w5yk7yrgwft6kg9hiyf31ne>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob emct5w5yk7yrgwft6kg9hiyf31ne"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "emct5w5yk7yrgwft6kg9hiyf31ne"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eqvlj6ggal22qvh5ozpxq5ixcf9r>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob eqvlj6ggal22qvh5ozpxq5ixcf9r"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "eqvlj6ggal22qvh5ozpxq5ixcf9r"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/iauo53lxljgxch3jwu982q433hq4>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob iauo53lxljgxch3jwu982q433hq4"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "iauo53lxljgxch3jwu982q433hq4"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob jt3b4ah9n051cacqzvvezm6y81l7"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "jt3b4ah9n051cacqzvvezm6y81l7"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kjddkvpnxpqjz8al17eoncipybvs>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob kjddkvpnxpqjz8al17eoncipybvs"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "kjddkvpnxpqjz8al17eoncipybvs"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kshvlyi76uod1pfdn5fxu3plwbey>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob kshvlyi76uod1pfdn5fxu3plwbey"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "kshvlyi76uod1pfdn5fxu3plwbey"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/lnnqw4h32in4q21c76x6yrmnbckz>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob lnnqw4h32in4q21c76x6yrmnbckz"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "lnnqw4h32in4q21c76x6yrmnbckz"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/q1g6khmndiwta3e7anzot8vd78rp>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob q1g6khmndiwta3e7anzot8vd78rp"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "q1g6khmndiwta3e7anzot8vd78rp"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/shbc1fdpfonmq7llot90o5ir9ng7>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob shbc1fdpfonmq7llot90o5ir9ng7"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "shbc1fdpfonmq7llot90o5ir9ng7"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/y110l1o4yl8imih2cywmdoyw3x35>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob y110l1o4yl8imih2cywmdoyw3x35"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "y110l1o4yl8imih2cywmdoyw3x35"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/ynwqv20jlzp17tyto4m08igrl0e7>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob ynwqv20jlzp17tyto4m08igrl0e7"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "ynwqv20jlzp17tyto4m08igrl0e7"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/yt37xazc4f7j4em6mmrv73c0y5cc>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob yt37xazc4f7j4em6mmrv73c0y5cc"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "yt37xazc4f7j4em6mmrv73c0y5cc"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/zx82yl72ld6o5ib5oa8od70rqbns>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob zx82yl72ld6o5ib5oa8od70rqbns"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "zx82yl72ld6o5ib5oa8od70rqbns"^^xsd:string ;
+	.
+
+lcdescev:17ac5fe9ed9dee713cbcf3558711514d3cf114b4a00b8ccfd0156b59d147dc5c
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:22bd87cf619b97473de8d07eeaaa8025976a01a70bd7176aea37b4dc12449f91
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:2db2174e309c974c329c13cf7e3bba0438f002b934a6275ab4ec05e2db20db72
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:4cd24166445479e5ecea474d1aa7c26ee59c1f9c13188fae024e8942604257d3
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:561318dc6c7fe2022bc7fb5e10bc2e30493c0271551addb290dbadbbd9267f68
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:9bc3b11a239bf0c143a1c8240c23d0e2f4c8d9ed5aa266dd9afcc273f18cd48f
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:b56bfb09cf8a020dfbd8503d29f15f28b6437e5836d4c9c7f9f3136e2b20abfe
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:d94b64774a7b473b76ad0b371eca8c71b72af51d72d7a98b06ed95fef162b245
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_055b2fa38170f8980eaec2a3abf2d1e3bdf5390b54c75ae78104b859b4cf4f76
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_culinaflava ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_06b17a47703b2349795f84ed6ac0306e28da37e2979725a4fe3212d2deb32ad2
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Trunclara_caseypie ;
+	.
+
+lcwearev:s2_wear_2c0a1bfa9b1832fb555e925f82c23e6906656cd42012eaa978072a45f6aa5949
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_italiensis ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_2d1506c6ef051a2ab598fc942d9b9888405d18b4b214b308fb26088045539bcb
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Trunclara_caseypie ;
+	.
+
+lcwearev:s2_wear_302a50702dd97f7665d53b2b604baad079a8e56bcf219e77a4399469b3af1b38
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_italiensis ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_3a5533f5a27933981b8bbd2ea7ed550b54f3bf5b196d4c0841612f34a177753a
+	a lhs:VisibleGarmentEvent ;
+	lhs:visibleTaxon lctax:Trunclara_caseypie ;
+	.
+
+lcwearev:s2_wear_3ace1de1958601dc2444dba83aea81b21351fe59292914da5052aa6b76242075
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_culinaflava ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_3b346a43838a2e2c1b0bb0f94cff1a81d0071feb8edef55748d03d692a3d0dbb
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_culinaflava ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_3e88bb268f772a3e65cac40e8e328760b8c9115800838cc98b22fb1949f6241e
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_culinaflava ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_3e8f70aeaff38de57f325652a448258b6d1b916149cba5978963bfe86c5dff74
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_culinaflava_forma_umerostenta ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_483b835467c9cfc9f0d6a6db689d327d5a48ee1cf78f5379da4dae2033ec2670
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_eirini ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_4aec968a89a58e68fdd108ce779d66bf6c6a1ad3fdae8474bf43a34ff48db9ab
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Argenclara_culinaflava ;
+	.
+
+lcwearev:s2_wear_522bb1964a370e49bcf94386c174fb51f46f523ce03224ed83e6da1597ed9d0e
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_isa ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_8a57873e88bf0cb2135e3016400be8fba7d6d36c67f10fa19164aa7e189ef9de
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_italiensis ;
+	lhs:wearerPose lhs:Dorsal ;
+	.
+
+lcwearev:s2_wear_9ff3545304f66399e12ac0677c11ba09981214c5d4bda7637aca7762e8f86de8
+	a lhs:VisibleGarmentEvent ;
+	lhs:visibleTaxon lctax:Trunclara_caseypie ;
+	.
+
+lcwearev:s2_wear_c28885852929c5f39d3cdaaf5a01e4c47c655c37e4d395556d97fa2658ef20c0
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_kirsi ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_c937c1a7beccb876cc817aa246285253e3468f1fc80ef6ce41e5908553696f60
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_eirini ;
+	lhs:wearerPose lhs:RightLateral ;
+	.
+
+lcwearev:s2_wear_ef62f08121979a31f12c0ad8fbd244c4a7198fdaaf8279894cb2219dbd4b0259
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Argenclara_sabeenia ;
+	lhs:wearerPose lhs:Ventral ;
+	.
+
+lcwearev:s2_wear_f0b0953e37438395823175619a11cb6bd140aebed53117c2babc1da393902750
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Argenclara_sabeenia ;
+	.
+
+lcwearev:s2_wear_f71995f07913716a5902bc67627ddb97d298618f0ba10a73fce092fa7b9eadd9
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Argenclara_italiensis ;
+	.
+
+lhimg:s2_0da50048414c37cfdaaee4a230ded7050067fd9500c892f503e74c2dba0eecc8
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/ynHfZeOAestXzGj-YvXjgjBdnIsKVx8q7WHbPlppzJ0/s:2000:2000/plain/s3://backstitch/kshvlyi76uod1pfdn5fxu3plwbey"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.180 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_123c2ade2495a68c5931314c8c0d06e165a42c07920ac68ff2d76d478fe05d05
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021336/https://img.threadloop.app/wuLcoL29MzIU9orE5fQ1_KxNxW1Y2UT64zBw_rLWspw/s:2000:2000/plain/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll"^^xsd:string ;
+	lhs:imgFor lhtype:Eirini_TL-2024.5.709 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_1fced2a6e1aa525391ed698c313499d0cfd975243649960286fbe140b7e51ca3
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607020340/https://img.threadloop.app/hNDiF2Mo-0_F8ZLCVYyCf5-sTrf40RWDhd4s6EGWUsE/s:2000:2000/plain/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.204 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_3860afc714411279352e81a6e696e22c33a8274f3566f844886de5cf82cdd23d
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607020420/https://img.threadloop.app/SGMcqFqBRdbPai_XbhebGEmorS_W13flKKjCxTgXY4I/s:2000:2000/plain/s3://backstitch/kjddkvpnxpqjz8al17eoncipybvs"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.238 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_434e91f84167d9159a600357bc18a8663fc141b84433c0a671f44ca90ff2eb0c
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607085051/https://img.threadloop.app/QEmy5pAOAum5RDhYmu2w3jVix4pCKqYmqOdEeyfvdLE/s:2000:2000/plain/s3://backstitch/eqvlj6ggal22qvh5ozpxq5ixcf9r"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2739 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_47c27df07afb4d3e1206cd27e3b34b32da36bd87c28f09eda43a1f761576519b
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021321/https://img.threadloop.app/hvqMHLQbzQti6u8H9atV_YaWX28OB2nBJ-pcigDNmzQ/s:2000:2000/plain/s3://backstitch/q1g6khmndiwta3e7anzot8vd78rp"^^xsd:string ;
+	lhs:imgFor lhtype:Eirini_TL-2024.5.431 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_539db163ff2f7a475214f42b588654640d27d9bae730b56519043df6e0235ebb
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021906/https://img.threadloop.app/AOnCEmM-KhpikR7wn8mAxaMJl6bdK8ClvIkSe4q0ZOo/s:2000:2000/plain/s3://backstitch/0hs7nurdk2rb2czy8m8kg447vjdd"^^xsd:string ;
+	lhs:imgFor lhtype:Sabeenie_TL-140.45358 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_64158351bcba535f91928d038b976f2a6257d2cc8d7872ae3f435da3353d5717
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/QEmy5pAOAum5RDhYmu2w3jVix4pCKqYmqOdEeyfvdLE/s:2000:2000/plain/s3://backstitch/eqvlj6ggal22qvh5ozpxq5ixcf9r"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2739 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_666273e1571f02bc8fbe6a88b6b9e6f3ddf87737f04646c91a4e67422b26032a
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607012604/https://img.threadloop.app/RkUIFsWjNIBWowTqMsmUEoItPM5HFAza5XeusQPtyyM/s:2000:2000/plain/s3://backstitch/yt37xazc4f7j4em6mmrv73c0y5cc"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.582 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6be3fc3e92772f4a782f9fd77038931aa9f0a816d28ff2f177a0b24cb755e0dc
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/AOnCEmM-KhpikR7wn8mAxaMJl6bdK8ClvIkSe4q0ZOo/s:2000:2000/plain/s3://backstitch/0hs7nurdk2rb2czy8m8kg447vjdd"^^xsd:string ;
+	lhs:imgFor lhtype:Sabeenie_TL-140.45358 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_6c605bdda5b10b16e0a7520be8e28b345af08926661741c92a4165a662ba1a68
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/hNDiF2Mo-0_F8ZLCVYyCf5-sTrf40RWDhd4s6EGWUsE/s:2000:2000/plain/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.204 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_6ca22f456942f5f47c7d39e41794772090e51544057b58b87877cefbfc4cddef
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607020903/https://img.threadloop.app/rdq57RQfNnxN1LvPwbM5R8fJIzCLBBYdb-DVwS-Vi4w/s:2000:2000/plain/s3://backstitch/1ws1i6xy7wrtc6bhucz4dpx0m6yn"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.304 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_6edf3d6e18ab86f663eeba703a7888335c87bad3f5364f642f6b1d648e571291
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/hvqMHLQbzQti6u8H9atV_YaWX28OB2nBJ-pcigDNmzQ/s:2000:2000/plain/s3://backstitch/q1g6khmndiwta3e7anzot8vd78rp"^^xsd:string ;
+	lhs:imgFor lhtype:Eirini_TL-2024.5.431 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_702b2b9a906cec1c590b3034e053f2b43b7a201b35b3930eb1aba4be14e157ef
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/QOIDoOEJB-M3qA0U1xPWFRHfnrVhnItj_1jBiN5I6lk/s:2000:2000/plain/s3://backstitch/y110l1o4yl8imih2cywmdoyw3x35"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.157 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_8300b11cc24c04b7d01fd1852c09b6597632fdd18d83a9b4b6c313aceddce3d3
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607012615/https://img.threadloop.app/whvYXTzhSMMs4jt3iergzW_4w2ako9ZDSB9LHmgdvXg/s:2000:2000/plain/s3://backstitch/lnnqw4h32in4q21c76x6yrmnbckz"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.290 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_986b69e8b81e339f7da3c211aaea317edf536f1e283d129d5ce1bd172ae3c48a
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607020836/https://img.threadloop.app/knvcyFYoalVcCP1itjpKvY12kAGENtPL08eS3ewlivQ/s:2000:2000/plain/s3://backstitch/zx82yl72ld6o5ib5oa8od70rqbns"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.271 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_98f005b11708fd73d21c1421f62e1d432906f5d5d8a2851ac70cfba9fb40540e
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/l91vg-YflUlnZiRBZbRdfryZEUXdGEZ3DYnAmg6gpXE/s:2000:2000/plain/s3://backstitch/shbc1fdpfonmq7llot90o5ir9ng7"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2901 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_9c0a693a994dc94a80a4f92da749fa36a1d00aa45821455afc3a708f189442a4
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/kEXDf5fEH_qQXM84lo6OmV7NrwFUr5toDZ6Wn0BMb9Q/s:2000:2000/plain/s3://backstitch/ynwqv20jlzp17tyto4m08igrl0e7"^^xsd:string ;
+	lhs:imgFor lhtype:Kirsi_208045 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_9cb45b24e5d3dc2804877d0638b96ee1bf386a83a212af16de41b67e5e6f0ca2
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/p2NGtiNZohcIXrGkOfLA7u90hx0AnPd2WOd3-MQjr4A/s:2000:2000/plain/s3://backstitch/emct5w5yk7yrgwft6kg9hiyf31ne"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2980 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_a2ae4a2ada6c34112c29ec516177bbaea6c33105c7633ee133722d54c9e05bd5
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021859/https://img.threadloop.app/DTPKgY-CJR6EOd00EfQcCyVRWDpUjgXNl_BYidoEViQ/s:2000:2000/plain/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i"^^xsd:string ;
+	lhs:imgFor lhtype:Sabeenie_TL-140.45389 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_a6a3d05f625c376705bcba02e4c80fb292baa635c8affd031f42b2a25442e990
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/pB_Bmwi0md-AIUIKsWQDIckmc299-zlhCGPR92OdPwE/s:2000:2000/plain/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2380 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_bc07b396a090be9c63a93b57895ce16e234b47809e66800c107e853c521e923c
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021642/https://img.threadloop.app/kEXDf5fEH_qQXM84lo6OmV7NrwFUr5toDZ6Wn0BMb9Q/s:2000:2000/plain/s3://backstitch/ynwqv20jlzp17tyto4m08igrl0e7"^^xsd:string ;
+	lhs:imgFor lhtype:Kirsi_208045 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_bf341d749214656b3c7098d0d0934fa321cda9d48ea07f1cb712eacc5288689e
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/_Td1nPYYRUcq_5xno4_rPWKdQBBHSsbcA4TyVptkjuY/s:2000:2000/plain/s3://backstitch/eazmd5xbwg6pm1ks5p06i1bj9e4i"^^xsd:string ;
+	lhs:imgFor lhtype:Isa_2026.1.304 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_c8ece2f198da93fb9a627183d488cea9e40719a36e4e296b0b99e72bb367225c
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/wuLcoL29MzIU9orE5fQ1_KxNxW1Y2UT64zBw_rLWspw/s:2000:2000/plain/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll"^^xsd:string ;
+	lhs:imgFor lhtype:Eirini_TL-2024.5.709 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_c9e86b1646622851ec905c53a4c4943f1a5b655275c488f9cd848764d6ddca05
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607084911/https://img.threadloop.app/ynHfZeOAestXzGj-YvXjgjBdnIsKVx8q7WHbPlppzJ0/s:2000:2000/plain/s3://backstitch/kshvlyi76uod1pfdn5fxu3plwbey"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.180 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_cdfb27cd3820f4ef59a181c56ab0d677da1fdb3c835d5c431e522b005d6b1717
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/SGMcqFqBRdbPai_XbhebGEmorS_W13flKKjCxTgXY4I/s:2000:2000/plain/s3://backstitch/kjddkvpnxpqjz8al17eoncipybvs"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.238 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_d3a1d75baf99e0ceb84a6939cab415a57a030aff876e855e59ee5878a4da5f28
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607084915/https://img.threadloop.app/3kAI_Zh1_jhWYeuD3wJ13ISdqa9g5PUOMRSuUATUYWQ/s:2000:2000/plain/s3://backstitch/iauo53lxljgxch3jwu982q433hq4"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.162 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_dafd4825da08f7ddf2d4f819bc39170b50a36a6208653090e681c9c60e7e0cd0
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/RkUIFsWjNIBWowTqMsmUEoItPM5HFAza5XeusQPtyyM/s:2000:2000/plain/s3://backstitch/yt37xazc4f7j4em6mmrv73c0y5cc"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.582 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_de229a9f7395cbaf5e4f17c5d63119b0039f75c003aada569fe9aa23d14f71fc
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/whvYXTzhSMMs4jt3iergzW_4w2ako9ZDSB9LHmgdvXg/s:2000:2000/plain/s3://backstitch/lnnqw4h32in4q21c76x6yrmnbckz"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.290 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_dedaae232c775adee9a6d0add904600e324e360f3ad3d59ff018f34dc73bd1bf
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/rdq57RQfNnxN1LvPwbM5R8fJIzCLBBYdb-DVwS-Vi4w/s:2000:2000/plain/s3://backstitch/1ws1i6xy7wrtc6bhucz4dpx0m6yn"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.304 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+	a lhs:Image ;
+	lhs:href "undefined"^^xsd:string ;
+	lhs:imgFor
+		lhtype:Tittiesse_and_Sara_2024.45.2380 ,
+		lhtype:Tittiesse_and_Sara_2024.45.2901 ,
+		lhtype:Tittiesse_and_Sara_2024.45.2980
+		;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_e81bd34b5b2b02b9a3ff559e42493ec7c650fb4127150af2364951eb28c25e8c
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/3kAI_Zh1_jhWYeuD3wJ13ISdqa9g5PUOMRSuUATUYWQ/s:2000:2000/plain/s3://backstitch/iauo53lxljgxch3jwu982q433hq4"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.162 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_e899af6ca9195603fdadc5c84867532005367ef0a6b46bf0e33a573a0703c8ab
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607021128/https://img.threadloop.app/_Td1nPYYRUcq_5xno4_rPWKdQBBHSsbcA4TyVptkjuY/s:2000:2000/plain/s3://backstitch/eazmd5xbwg6pm1ks5p06i1bj9e4i"^^xsd:string ;
+	lhs:imgFor lhtype:Isa_2026.1.304 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_f2a8e524c74ddf61d9280d50e6041eedba883225b874e8c6d20d37cc76e66e5e
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/knvcyFYoalVcCP1itjpKvY12kAGENtPL08eS3ewlivQ/s:2000:2000/plain/s3://backstitch/zx82yl72ld6o5ib5oa8od70rqbns"^^xsd:string ;
+	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.271 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_f76467898eebb34124642ae89d25a16e7ab37c3c0e649dd23f1e9a19f1c99816
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607084719/https://img.threadloop.app/QOIDoOEJB-M3qA0U1xPWFRHfnrVhnItj_1jBiN5I6lk/s:2000:2000/plain/s3://backstitch/y110l1o4yl8imih2cywmdoyw3x35"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.157 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_f809b32050bfe59cd39c71226cc0b6ed481cc1852f172f6486e6b89ea8f6f600
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607084729/https://img.threadloop.app/pi4f4-z8poz0r4kdUYa23hn0LadV-pA0OYBPaXYIeRQ/s:2000:2000/plain/s3://backstitch/5uyjj0rol50wk9e1q7pu43fga15b"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.134 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_f850e1cc82b61ea11d3f3469a94e7fa8b377ca84ed3b64d362c5de552603ad46
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/pi4f4-z8poz0r4kdUYa23hn0LadV-pA0OYBPaXYIeRQ/s:2000:2000/plain/s3://backstitch/5uyjj0rol50wk9e1q7pu43fga15b"^^xsd:string ;
+	lhs:imgFor lhtype:Caseypie_2025.3.134 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_fd4fb1037d7a7c5d19f6891c13e01f4a96d3007fd4478c246baff05562554968
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/DTPKgY-CJR6EOd00EfQcCyVRWDpUjgXNl_BYidoEViQ/s:2000:2000/plain/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i"^^xsd:string ;
+	lhs:imgFor lhtype:Sabeenie_TL-140.45389 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lctax:Argenclara_culinaflava
+	a lhs:Taxon ;
+	rdfs:label "Argenclara culinaflava"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:2db2174e309c974c329c13cf7e3bba0438f002b934a6275ab4ec05e2db20db72 ;
+	lhs:holotype lhtype:Yellow_Kitchen_2024.35.204 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:null ;
+	.
+
+lctax:Argenclara_culinaflava_forma_umerostenta
+	a lhs:Taxon ;
+	rdfs:label "Argenclara culinaflava f. umerostenta"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:22bd87cf619b97473de8d07eeaaa8025976a01a70bd7176aea37b4dc12449f91 ;
+	lhs:holotype lhtype:Yellow_Kitchen_2024.35.304 ;
+	lhs:parent lctax:Argenclara_culinaflava ;
+	lhs:rank lcrank:Form ;
+	.
+
+lctax:Argenclara_eirini
+	a lhs:Taxon ;
+	rdfs:label "Argenclara eirini"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:17ac5fe9ed9dee713cbcf3558711514d3cf114b4a00b8ccfd0156b59d147dc5c ;
+	lhs:holotype lhtype:Eirini_TL-2024.5.431 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Argenclara_isa
+	a lhs:Taxon ;
+	rdfs:label "Argenclara isa"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:9bc3b11a239bf0c143a1c8240c23d0e2f4c8d9ed5aa266dd9afcc273f18cd48f ;
+	lhs:holotype lhtype:Isa_2026.1.304 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Argenclara_italiensis
+	a lhs:Taxon ;
+	rdfs:label "Argenclara italiensis"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:d94b64774a7b473b76ad0b371eca8c71b72af51d72d7a98b06ed95fef162b245 ;
+	lhs:holotype lhtype:Tittiesse_and_Sara_2024.45.2739 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Argenclara_kirsi
+	a lhs:Taxon ;
+	rdfs:label "Argenclara kirsi"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:b56bfb09cf8a020dfbd8503d29f15f28b6437e5836d4c9c7f9f3136e2b20abfe ;
+	lhs:holotype lhtype:Kirsi_208045 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Argenclara_sabeenia
+	a lhs:Taxon ;
+	rdfs:label "Argenclara sabeenia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:4cd24166445479e5ecea474d1aa7c26ee59c1f9c13188fae024e8942604257d3 ;
+	lhs:holotype lhtype:Sabeenie_TL-140.45389 ;
+	lhs:parent lctax:Argenclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lctax:Trunclara_caseypie
+	a lhs:Taxon ;
+	rdfs:label "Trunclara caseypie"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:561318dc6c7fe2022bc7fb5e10bc2e30493c0271551addb290dbadbbd9267f68 ;
+	lhs:holotype lhtype:Caseypie_2025.3.134 ;
+	lhs:parent lctax:Trunclara ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Caseypie_2025.3.134
+	a lhs:ImageType ;
+	rdfs:label "Caseypie 2025.3.134"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5uyjj0rol50wk9e1q7pu43fga15b> ;
+	lhs:depictsEvent lcwearev:s2_wear_2d1506c6ef051a2ab598fc942d9b9888405d18b4b214b308fb26088045539bcb ;
+	lhs:imgHeight "2000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:5697a61af3a17a4838c4b907cc40c60fddda891d646e658cfad3945d00331a4c"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_f809b32050bfe59cd39c71226cc0b6ed481cc1852f172f6486e6b89ea8f6f600 ,
+		lhimg:s2_f850e1cc82b61ea11d3f3469a94e7fa8b377ca84ed3b64d362c5de552603ad46
+		;
+	lhs:imgWidth "1500"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caseypie_2025.3.157
+	a lhs:ImageType ;
+	rdfs:label "Caseypie 2025.3.157"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/y110l1o4yl8imih2cywmdoyw3x35> ;
+	lhs:depictsEvent lcwearev:s2_wear_06b17a47703b2349795f84ed6ac0306e28da37e2979725a4fe3212d2deb32ad2 ;
+	lhs:imgHeight "2000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:1f09700a1f4727987381f1b7f11cc8451590b9585a45eaa7b2e5cec6e1c9da20"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_702b2b9a906cec1c590b3034e053f2b43b7a201b35b3930eb1aba4be14e157ef ,
+		lhimg:s2_f76467898eebb34124642ae89d25a16e7ab37c3c0e649dd23f1e9a19f1c99816
+		;
+	lhs:imgWidth "1500"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caseypie_2025.3.162
+	a lhs:ImageType ;
+	rdfs:label "Caseypie 2025.3.162"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/iauo53lxljgxch3jwu982q433hq4> ;
+	lhs:depictsEvent lcwearev:s2_wear_3a5533f5a27933981b8bbd2ea7ed550b54f3bf5b196d4c0841612f34a177753a ;
+	lhs:imgHeight "2000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:9bf5ccc8aa78d7769f5908bde7bde736fe0f7b4617cdea8feb9d95f68f4b3d83"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_d3a1d75baf99e0ceb84a6939cab415a57a030aff876e855e59ee5878a4da5f28 ,
+		lhimg:s2_e81bd34b5b2b02b9a3ff559e42493ec7c650fb4127150af2364951eb28c25e8c
+		;
+	lhs:imgWidth "1500"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caseypie_2025.3.180
+	a lhs:ImageType ;
+	rdfs:label "Caseypie 2025.3.180"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kshvlyi76uod1pfdn5fxu3plwbey> ;
+	lhs:depictsEvent lcwearev:s2_wear_9ff3545304f66399e12ac0677c11ba09981214c5d4bda7637aca7762e8f86de8 ;
+	lhs:imgHeight "2000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:d5eddc517a5aa54c26e0d0b48492d5c437b5eed58b7f0171de601bd92601a5a9"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_0da50048414c37cfdaaee4a230ded7050067fd9500c892f503e74c2dba0eecc8 ,
+		lhimg:s2_c9e86b1646622851ec905c53a4c4943f1a5b655275c488f9cd848764d6ddca05
+		;
+	lhs:imgWidth "1500"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eirini_TL-2024.5.431
+	a lhs:ImageType ;
+	rdfs:label "Eirini TL-2024.5.431"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/q1g6khmndiwta3e7anzot8vd78rp> ;
+	lhs:depictsEvent lcwearev:s2_wear_483b835467c9cfc9f0d6a6db689d327d5a48ee1cf78f5379da4dae2033ec2670 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:2ff7b7285bf65678e45a1f77b3c7f8cfff7c9ac8afcd3d6100275e8c314b9f01"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_47c27df07afb4d3e1206cd27e3b34b32da36bd87c28f09eda43a1f761576519b ,
+		lhimg:s2_6edf3d6e18ab86f663eeba703a7888335c87bad3f5364f642f6b1d648e571291
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eirini_TL-2024.5.709
+	a lhs:ImageType ;
+	rdfs:label "Eirini TL-2024.5.709"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll> ;
+	lhs:depictsEvent lcwearev:s2_wear_c937c1a7beccb876cc817aa246285253e3468f1fc80ef6ce41e5908553696f60 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:0bf3527057a25b03feb481c98b3845c622c17a54a1636ef85312e5a843dbc674"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_123c2ade2495a68c5931314c8c0d06e165a42c07920ac68ff2d76d478fe05d05 ,
+		lhimg:s2_c8ece2f198da93fb9a627183d488cea9e40719a36e4e296b0b99e72bb367225c
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Isa_2026.1.304
+	a lhs:ImageType ;
+	rdfs:label "Isa 2026.1.304"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eazmd5xbwg6pm1ks5p06i1bj9e4i> ;
+	lhs:depictsEvent lcwearev:s2_wear_522bb1964a370e49bcf94386c174fb51f46f523ce03224ed83e6da1597ed9d0e ;
+	lhs:imgHeight "2000"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:8ab63e5b86bdcada761f131733b844008234cba988a1e8273526eec466152541"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_bf341d749214656b3c7098d0d0934fa321cda9d48ea07f1cb712eacc5288689e ,
+		lhimg:s2_e899af6ca9195603fdadc5c84867532005367ef0a6b46bf0e33a573a0703c8ab
+		;
+	lhs:imgWidth "1500"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Kirsi_208045
+	a lhs:ImageType ;
+	rdfs:label "Kirsi 208045"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/ynwqv20jlzp17tyto4m08igrl0e7> ;
+	lhs:depictsEvent lcwearev:s2_wear_c28885852929c5f39d3cdaaf5a01e4c47c655c37e4d395556d97fa2658ef20c0 ;
+	lhs:imgHeight "undefined"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_9c0a693a994dc94a80a4f92da749fa36a1d00aa45821455afc3a708f189442a4 ,
+		lhimg:s2_bc07b396a090be9c63a93b57895ce16e234b47809e66800c107e853c521e923c
+		;
+	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Sabeenie_TL-140.45358
+	a lhs:ImageType ;
+	rdfs:label "Sabeenie TL-140.45358"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/0hs7nurdk2rb2czy8m8kg447vjdd> ;
+	lhs:depictsEvent lcwearev:s2_wear_f0b0953e37438395823175619a11cb6bd140aebed53117c2babc1da393902750 ;
+	lhs:imgHeight "undefined"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_539db163ff2f7a475214f42b588654640d27d9bae730b56519043df6e0235ebb ,
+		lhimg:s2_6be3fc3e92772f4a782f9fd77038931aa9f0a816d28ff2f177a0b24cb755e0dc
+		;
+	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Sabeenie_TL-140.45389
+	a lhs:ImageType ;
+	rdfs:label "Sabeenie TL-140.45389"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i> ;
+	lhs:depictsEvent lcwearev:s2_wear_ef62f08121979a31f12c0ad8fbd244c4a7198fdaaf8279894cb2219dbd4b0259 ;
+	lhs:imgHeight "undefined"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_a2ae4a2ada6c34112c29ec516177bbaea6c33105c7633ee133722d54c9e05bd5 ,
+		lhimg:s2_fd4fb1037d7a7c5d19f6891c13e01f4a96d3007fd4478c246baff05562554968
+		;
+	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Tittiesse_and_Sara_2024.45.2380
+	a lhs:ImageType ;
+	rdfs:label "Tittiesse and_Sara_2024.45.2380"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h> ;
+	lhs:depictsEvent lcwearev:s2_wear_2c0a1bfa9b1832fb555e925f82c23e6906656cd42012eaa978072a45f6aa5949 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:d909671a46d2534f9439bd61b57080d0ef2007bb0d8daf914a231e5c3ddf1f14"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_a6a3d05f625c376705bcba02e4c80fb292baa635c8affd031f42b2a25442e990 ,
+		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		;
+	lhs:imgWidth "675"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Tittiesse_and_Sara_2024.45.2739
+	a lhs:ImageType ;
+	rdfs:label "Tittiesse and_Sara_2024.45.2739"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eqvlj6ggal22qvh5ozpxq5ixcf9r> ;
+	lhs:depictsEvent lcwearev:s2_wear_302a50702dd97f7665d53b2b604baad079a8e56bcf219e77a4399469b3af1b38 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:69f49e93475a989cf6e7c09a04328f9b23fac01a7b2f6c1781865916a32b3826"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_434e91f84167d9159a600357bc18a8663fc141b84433c0a671f44ca90ff2eb0c ,
+		lhimg:s2_64158351bcba535f91928d038b976f2a6257d2cc8d7872ae3f435da3353d5717
+		;
+	lhs:imgWidth "810"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Tittiesse_and_Sara_2024.45.2901
+	a lhs:ImageType ;
+	rdfs:label "Tittiesse and_Sara_2024.45.2901"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/shbc1fdpfonmq7llot90o5ir9ng7> ;
+	lhs:depictsEvent lcwearev:s2_wear_8a57873e88bf0cb2135e3016400be8fba7d6d36c67f10fa19164aa7e189ef9de ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:46ee6ce07ce132058d843b27f3570c8295a3e6a0e4f22a8d7e9bf54a2183ed15"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_98f005b11708fd73d21c1421f62e1d432906f5d5d8a2851ac70cfba9fb40540e ,
+		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		;
+	lhs:imgWidth "675"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Tittiesse_and_Sara_2024.45.2980
+	a lhs:ImageType ;
+	rdfs:label "Tittiesse and_Sara_2024.45.2980"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/emct5w5yk7yrgwft6kg9hiyf31ne> ;
+	lhs:depictsEvent lcwearev:s2_wear_f71995f07913716a5902bc67627ddb97d298618f0ba10a73fce092fa7b9eadd9 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:ce3d9875d9f971ce64bc7f400fab143a3d1c44ed210b73e056efd253b403b2f9"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_9cb45b24e5d3dc2804877d0638b96ee1bf386a83a212af16de41b67e5e6f0ca2 ,
+		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		;
+	lhs:imgWidth "675"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.204
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.204"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7> ;
+	lhs:depictsEvent lcwearev:s2_wear_055b2fa38170f8980eaec2a3abf2d1e3bdf5390b54c75ae78104b859b4cf4f76 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:53e75881e1719d433e02450926fa8613f1f00e25802b72d30ea9cb2772396597"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_1fced2a6e1aa525391ed698c313499d0cfd975243649960286fbe140b7e51ca3 ,
+		lhimg:s2_6c605bdda5b10b16e0a7520be8e28b345af08926661741c92a4165a662ba1a68
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.238
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.238"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kjddkvpnxpqjz8al17eoncipybvs> ;
+	lhs:depictsEvent lcwearev:s2_wear_3b346a43838a2e2c1b0bb0f94cff1a81d0071feb8edef55748d03d692a3d0dbb ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:6d09a8e5e28cb1d2c8052b6ae471d1175e37cebac38af87b624d32d092f38682"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_3860afc714411279352e81a6e696e22c33a8274f3566f844886de5cf82cdd23d ,
+		lhimg:s2_cdfb27cd3820f4ef59a181c56ab0d677da1fdb3c835d5c431e522b005d6b1717
+		;
+	lhs:imgWidth "747"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.271
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.271"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/zx82yl72ld6o5ib5oa8od70rqbns> ;
+	lhs:depictsEvent lcwearev:s2_wear_4aec968a89a58e68fdd108ce779d66bf6c6a1ad3fdae8474bf43a34ff48db9ab ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:dbd3bbdf711f89e7b758f4731cc3dd511432dea107e7d14ac4402ad931370d1e"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_986b69e8b81e339f7da3c211aaea317edf536f1e283d129d5ce1bd172ae3c48a ,
+		lhimg:s2_f2a8e524c74ddf61d9280d50e6041eedba883225b874e8c6d20d37cc76e66e5e
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.290
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.290"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/lnnqw4h32in4q21c76x6yrmnbckz> ;
+	lhs:depictsEvent lcwearev:s2_wear_3ace1de1958601dc2444dba83aea81b21351fe59292914da5052aa6b76242075 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:4104f71b20cbf0aaed0d4d981c94c99bf742114a3f9ac65e2eda4ef2ab8a72f9"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_8300b11cc24c04b7d01fd1852c09b6597632fdd18d83a9b4b6c313aceddce3d3 ,
+		lhimg:s2_de229a9f7395cbaf5e4f17c5d63119b0039f75c003aada569fe9aa23d14f71fc
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.304
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.304"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/1ws1i6xy7wrtc6bhucz4dpx0m6yn> ;
+	lhs:depictsEvent lcwearev:s2_wear_3e8f70aeaff38de57f325652a448258b6d1b916149cba5978963bfe86c5dff74 ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:202a2b4649d975c3c09a7b0e936f31685259b239878745cc6022632821aabdc3"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_6ca22f456942f5f47c7d39e41794772090e51544057b58b87877cefbfc4cddef ,
+		lhimg:s2_dedaae232c775adee9a6d0add904600e324e360f3ad3d59ff018f34dc73bd1bf
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Yellow_Kitchen_2024.35.582
+	a lhs:ImageType ;
+	rdfs:label "Yellow Kitchen 2024.35.582"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/yt37xazc4f7j4em6mmrv73c0y5cc> ;
+	lhs:depictsEvent lcwearev:s2_wear_3e88bb268f772a3e65cac40e8e328760b8c9115800838cc98b22fb1949f6241e ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity "sha256:0085ab82b18aad1b05f5aa1cdcf1c4d216fd5e3ec822251d6d30da5a7f18e2fc"^^xsd:string ;
+	lhs:imgLocation
+		lhimg:s2_666273e1571f02bc8fbe6a88b6b9e6f3ddf87737f04646c91a4e67422b26032a ,
+		lhimg:s2_dafd4825da08f7ddf2d4f819bc39170b50a36a6208653090e681c9c60e7e0cd0
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
