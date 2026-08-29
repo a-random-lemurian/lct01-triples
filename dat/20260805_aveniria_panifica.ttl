@@ -124,7 +124,10 @@ lhtype:Stanley-Davies_2021.54935
 	dc:type dctype:StillImage ;
 	lhs:depictsEvent lcwearev:s2_wear_4563895cea59a3af5e02fef7c7c277a61d60785f583a5d2942fc59c9519450b4 ;
 	lhs:imgHeight "1487"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:e3982e0b1952697cfda0fa99eed06df763c5a99ec532a16e182675aec15d8c2c"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:9f40685cfc3fc48c47ce641040b354696a1914ceb85f6ddc5e727c26ff2332cd"^^xsd:string ,
+		"sha256:e3982e0b1952697cfda0fa99eed06df763c5a99ec532a16e182675aec15d8c2c"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_088e7cf361e3ae94dcba2df74dbfea7b9fcc5d6af18fd6b2a103d4883453c56a ,
 		lhimg:s2_87d22ceff1e5d9096b0bac195827ee34afd2cf8343c69d8c484a45ad804ed5eb
@@ -139,7 +142,10 @@ lhtype:Stanley-Davies_2021.56109
 	dc:type dctype:StillImage ;
 	lhs:depictsEvent lcwearev:s2_wear_dc38b57c675ac0311211986645af6c9b3c09b5252ecd0f3c89f0377ad7f475c4 ;
 	lhs:imgHeight "1493"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:56931879e6530eb63ce1f174ab4ceb03d04e5000b5d64974ec459b52adbfc5ee"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:38b2f0e68dd6a3fa2166c1644e95ff6791e0e76e8002524ee5608d6505de3f91"^^xsd:string ,
+		"sha256:56931879e6530eb63ce1f174ab4ceb03d04e5000b5d64974ec459b52adbfc5ee"^^xsd:string
+		;
 	lhs:imgLocation lhimg:s2_3e7deabc6fe05d00a4b5fe68219713ba5248873961dc49a3acd54030df5e69cf ;
 	lhs:imgWidth "1440"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
@@ -151,7 +157,10 @@ lhtype:Stanley-Davies_2021.68332
 	dc:type dctype:StillImage ;
 	lhs:depictsEvent lcwearev:s2_wear_a922f5634edb919c909b22f9516cfc76bb989d3a618e77a0becb32eb5250a04f ;
 	lhs:imgHeight "1493"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:4b603762a66b80a5f7269294c97709261a7e4983550b13547e3882a5e114bfa4"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:1020516c8f08a193226f7abb2f029e30f3139cc79da3aa43633fdd98abbbebdd"^^xsd:string ,
+		"sha256:4b603762a66b80a5f7269294c97709261a7e4983550b13547e3882a5e114bfa4"^^xsd:string
+		;
 	lhs:imgLocation lhimg:s2_bc4c665ff08a72497ea1224505d13fcbffc2c1122f19c88eba10ad9cd07954c1 ;
 	lhs:imgWidth "1440"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
@@ -163,7 +172,10 @@ lhtype:Stanley-Davies_2021.78108
 	dc:type dctype:StillImage ;
 	lhs:depictsEvent lcwearev:s2_wear_7c8b6ffcc562bd4bb4ea57034e422cc139c1f7ee969b7f22c6fbb0f1f8226ddc ;
 	lhs:imgHeight "1487"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:5d0a6e7f997f986d0dc1886bae07cd0d9ac85fb738a9acf1ed313581d64440af"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:f62f136db587181547b52cf13e5f42d91b23556c43b35a31fd590a270616da13"^^xsd:string ,
+		"sha256:5d0a6e7f997f986d0dc1886bae07cd0d9ac85fb738a9acf1ed313581d64440af"^^xsd:string
+		;
 	lhs:imgLocation lhimg:s2_ba105ab53553eba4dbd2a85d71812419ecf660b57ad1baaba2f1d9de9b4ba6f5 ;
 	lhs:imgWidth "1440"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
