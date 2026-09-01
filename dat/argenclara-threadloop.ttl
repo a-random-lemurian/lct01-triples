@@ -199,6 +199,7 @@ lcwearev:s2_wear_055b2fa38170f8980eaec2a3abf2d1e3bdf5390b54c75ae78104b859b4cf4f7
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_culinaflava ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen> ;
 	.
 
 lcwearev:s2_wear_06b17a47703b2349795f84ed6ac0306e28da37e2979725a4fe3212d2deb32ad2
@@ -210,6 +211,7 @@ lcwearev:s2_wear_2c0a1bfa9b1832fb555e925f82c23e6906656cd42012eaa978072a45f6aa594
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_italiensis ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/tittiesse/sara> ;
 	.
 
 lcwearev:s2_wear_2d1506c6ef051a2ab598fc942d9b9888405d18b4b214b308fb26088045539bcb
@@ -221,6 +223,7 @@ lcwearev:s2_wear_302a50702dd97f7665d53b2b604baad079a8e56bcf219e77a4399469b3af1b3
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_italiensis ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/tittiesse/sara> ;
 	.
 
 lcwearev:s2_wear_3a5533f5a27933981b8bbd2ea7ed550b54f3bf5b196d4c0841612f34a177753a
@@ -232,30 +235,35 @@ lcwearev:s2_wear_3ace1de1958601dc2444dba83aea81b21351fe59292914da5052aa6b7624207
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_culinaflava ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen> ;
 	.
 
 lcwearev:s2_wear_3b346a43838a2e2c1b0bb0f94cff1a81d0071feb8edef55748d03d692a3d0dbb
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_culinaflava ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen> ;
 	.
 
 lcwearev:s2_wear_3e88bb268f772a3e65cac40e8e328760b8c9115800838cc98b22fb1949f6241e
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_culinaflava ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen> ;
 	.
 
 lcwearev:s2_wear_3e8f70aeaff38de57f325652a448258b6d1b916149cba5978963bfe86c5dff74
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_culinaflava_forma_umerostenta ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen> ;
 	.
 
 lcwearev:s2_wear_483b835467c9cfc9f0d6a6db689d327d5a48ee1cf78f5379da4dae2033ec2670
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_eirini ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/eirinib> ;
 	.
 
 lcwearev:s2_wear_4aec968a89a58e68fdd108ce779d66bf6c6a1ad3fdae8474bf43a34ff48db9ab
@@ -267,12 +275,14 @@ lcwearev:s2_wear_522bb1964a370e49bcf94386c174fb51f46f523ce03224ed83e6da1597ed9d0
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_isa ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/isa> ;
 	.
 
 lcwearev:s2_wear_8a57873e88bf0cb2135e3016400be8fba7d6d36c67f10fa19164aa7e189ef9de
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_italiensis ;
 	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/tittiesse/sara> ;
 	.
 
 lcwearev:s2_wear_9ff3545304f66399e12ac0677c11ba09981214c5d4bda7637aca7762e8f86de8
@@ -290,12 +300,14 @@ lcwearev:s2_wear_c937c1a7beccb876cc817aa246285253e3468f1fc80ef6ce41e5908553696f6
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_eirini ;
 	lhs:wearerPose lhs:RightLateral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/eirinib> ;
 	.
 
 lcwearev:s2_wear_ef62f08121979a31f12c0ad8fbd244c4a7198fdaaf8279894cb2219dbd4b0259
 	a lhs:WearEvent ;
 	lhs:taxonWorn lctax:Argenclara_sabeenia ;
 	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/sabeenie> ;
 	.
 
 lcwearev:s2_wear_f0b0953e37438395823175619a11cb6bd140aebed53117c2babc1da393902750
@@ -315,6 +327,13 @@ lhimg:s2_0da50048414c37cfdaaee4a230ded7050067fd9500c892f503e74c2dba0eecc8
 	lhs:imgProvider "orig"^^xsd:string ;
 	.
 
+lhimg:s2_10ce06509b6c83563d0b5c8baaa76d7070b1a8914e52f21ceeebec4389349dea
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607085214/https://img.threadloop.app/p2NGtiNZohcIXrGkOfLA7u90hx0AnPd2WOd3-MQjr4A/s:2000:2000/plain/s3://backstitch/emct5w5yk7yrgwft6kg9hiyf31ne"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2980 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
 lhimg:s2_123c2ade2495a68c5931314c8c0d06e165a42c07920ac68ff2d76d478fe05d05
 	a lhs:Image ;
 	lhs:href "https://web.archive.org/web/20260607021336/https://img.threadloop.app/wuLcoL29MzIU9orE5fQ1_KxNxW1Y2UT64zBw_rLWspw/s:2000:2000/plain/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll"^^xsd:string ;
@@ -326,6 +345,13 @@ lhimg:s2_1fced2a6e1aa525391ed698c313499d0cfd975243649960286fbe140b7e51ca3
 	a lhs:Image ;
 	lhs:href "https://web.archive.org/web/20260607020340/https://img.threadloop.app/hNDiF2Mo-0_F8ZLCVYyCf5-sTrf40RWDhd4s6EGWUsE/s:2000:2000/plain/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7"^^xsd:string ;
 	lhs:imgFor lhtype:Yellow_Kitchen_2024.35.204 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_28805fa3fa423cffcf1017250293c049a4ef902d18e6a5c648b3e8193ab1f56e
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607085021/https://img.threadloop.app/pB_Bmwi0md-AIUIKsWQDIckmc299-zlhCGPR92OdPwE/s:2000:2000/plain/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2380 ;
 	lhs:imgProvider "ia"^^xsd:string ;
 	.
 
@@ -448,6 +474,13 @@ lhimg:s2_a2ae4a2ada6c34112c29ec516177bbaea6c33105c7633ee133722d54c9e05bd5
 	lhs:imgProvider "ia"^^xsd:string ;
 	.
 
+lhimg:s2_a421a2e9948fdd67460be8ab87c55d4ed8eed965dd7755cabe393f034317ab90
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260607085213/https://img.threadloop.app/l91vg-YflUlnZiRBZbRdfryZEUXdGEZ3DYnAmg6gpXE/s:2000:2000/plain/s3://backstitch/shbc1fdpfonmq7llot90o5ir9ng7"^^xsd:string ;
+	lhs:imgFor lhtype:Tittiesse_and_Sara_2024.45.2901 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
 lhimg:s2_a6a3d05f625c376705bcba02e4c80fb292baa635c8affd031f42b2a25442e990
 	a lhs:Image ;
 	lhs:href "https://img.threadloop.app/pB_Bmwi0md-AIUIKsWQDIckmc299-zlhCGPR92OdPwE/s:2000:2000/plain/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h"^^xsd:string ;
@@ -518,17 +551,6 @@ lhimg:s2_dedaae232c775adee9a6d0add904600e324e360f3ad3d59ff018f34dc73bd1bf
 	lhs:imgProvider "orig"^^xsd:string ;
 	.
 
-lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-	a lhs:Image ;
-	lhs:href "undefined"^^xsd:string ;
-	lhs:imgFor
-		lhtype:Tittiesse_and_Sara_2024.45.2380 ,
-		lhtype:Tittiesse_and_Sara_2024.45.2901 ,
-		lhtype:Tittiesse_and_Sara_2024.45.2980
-		;
-	lhs:imgProvider "ia"^^xsd:string ;
-	.
-
 lhimg:s2_e81bd34b5b2b02b9a3ff559e42493ec7c650fb4127150af2364951eb28c25e8c
 	a lhs:Image ;
 	lhs:href "https://img.threadloop.app/3kAI_Zh1_jhWYeuD3wJ13ISdqa9g5PUOMRSuUATUYWQ/s:2000:2000/plain/s3://backstitch/iauo53lxljgxch3jwu982q433hq4"^^xsd:string ;
@@ -576,6 +598,54 @@ lhimg:s2_fd4fb1037d7a7c5d19f6891c13e01f4a96d3007fd4478c246baff05562554968
 	lhs:href "https://img.threadloop.app/DTPKgY-CJR6EOd00EfQcCyVRWDpUjgXNl_BYidoEViQ/s:2000:2000/plain/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i"^^xsd:string ;
 	lhs:imgFor lhtype:Sabeenie_TL-140.45389 ;
 	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/ayellowkitchen>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Yellow Kitchen"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/eirinib>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "EiriniB"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/isa>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Isa"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/sabeenie>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Sabeenie"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/tittiesse>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "tittiesse"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/tittiesse/sara>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Sara"^^xsd:string ;
 	.
 
 lctax:Argenclara_culinaflava
@@ -657,7 +727,10 @@ lhtype:Caseypie_2025.3.134
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5uyjj0rol50wk9e1q7pu43fga15b> ;
 	lhs:depictsEvent lcwearev:s2_wear_2d1506c6ef051a2ab598fc942d9b9888405d18b4b214b308fb26088045539bcb ;
 	lhs:imgHeight "2000"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:5697a61af3a17a4838c4b907cc40c60fddda891d646e658cfad3945d00331a4c"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:5eb6a633b9f3ae19f239e14a1df26d8f6fbc2c84c9ea49f2e38fbd5555195e1f"^^xsd:string ,
+		"sha256:5697a61af3a17a4838c4b907cc40c60fddda891d646e658cfad3945d00331a4c"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_f809b32050bfe59cd39c71226cc0b6ed481cc1852f172f6486e6b89ea8f6f600 ,
 		lhimg:s2_f850e1cc82b61ea11d3f3469a94e7fa8b377ca84ed3b64d362c5de552603ad46
@@ -673,7 +746,10 @@ lhtype:Caseypie_2025.3.157
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/y110l1o4yl8imih2cywmdoyw3x35> ;
 	lhs:depictsEvent lcwearev:s2_wear_06b17a47703b2349795f84ed6ac0306e28da37e2979725a4fe3212d2deb32ad2 ;
 	lhs:imgHeight "2000"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:1f09700a1f4727987381f1b7f11cc8451590b9585a45eaa7b2e5cec6e1c9da20"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:10447b6845b1f233cc7aa71aa82a7183da4b7708e6fd82a21fbfd4def429a140"^^xsd:string ,
+		"sha256:1f09700a1f4727987381f1b7f11cc8451590b9585a45eaa7b2e5cec6e1c9da20"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_702b2b9a906cec1c590b3034e053f2b43b7a201b35b3930eb1aba4be14e157ef ,
 		lhimg:s2_f76467898eebb34124642ae89d25a16e7ab37c3c0e649dd23f1e9a19f1c99816
@@ -689,7 +765,10 @@ lhtype:Caseypie_2025.3.162
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/iauo53lxljgxch3jwu982q433hq4> ;
 	lhs:depictsEvent lcwearev:s2_wear_3a5533f5a27933981b8bbd2ea7ed550b54f3bf5b196d4c0841612f34a177753a ;
 	lhs:imgHeight "2000"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:9bf5ccc8aa78d7769f5908bde7bde736fe0f7b4617cdea8feb9d95f68f4b3d83"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:cff6a245251416a46ccb00a90f5a87207c032a1b3648ebee3bbdca3f5afdce5d"^^xsd:string ,
+		"sha256:9bf5ccc8aa78d7769f5908bde7bde736fe0f7b4617cdea8feb9d95f68f4b3d83"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_d3a1d75baf99e0ceb84a6939cab415a57a030aff876e855e59ee5878a4da5f28 ,
 		lhimg:s2_e81bd34b5b2b02b9a3ff559e42493ec7c650fb4127150af2364951eb28c25e8c
@@ -705,7 +784,10 @@ lhtype:Caseypie_2025.3.180
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kshvlyi76uod1pfdn5fxu3plwbey> ;
 	lhs:depictsEvent lcwearev:s2_wear_9ff3545304f66399e12ac0677c11ba09981214c5d4bda7637aca7762e8f86de8 ;
 	lhs:imgHeight "2000"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:d5eddc517a5aa54c26e0d0b48492d5c437b5eed58b7f0171de601bd92601a5a9"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:cd2d0307b0e7d9a06d2d873ed008af6bd4faf4092077640415fe75c72806aca7"^^xsd:string ,
+		"sha256:d5eddc517a5aa54c26e0d0b48492d5c437b5eed58b7f0171de601bd92601a5a9"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_0da50048414c37cfdaaee4a230ded7050067fd9500c892f503e74c2dba0eecc8 ,
 		lhimg:s2_c9e86b1646622851ec905c53a4c4943f1a5b655275c488f9cd848764d6ddca05
@@ -721,7 +803,10 @@ lhtype:Eirini_TL-2024.5.431
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/q1g6khmndiwta3e7anzot8vd78rp> ;
 	lhs:depictsEvent lcwearev:s2_wear_483b835467c9cfc9f0d6a6db689d327d5a48ee1cf78f5379da4dae2033ec2670 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:2ff7b7285bf65678e45a1f77b3c7f8cfff7c9ac8afcd3d6100275e8c314b9f01"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:b04d3c8a2f83252ed4d6294091a5cd4604b9b023e82672d0c6f1883cca66fa25"^^xsd:string ,
+		"sha256:2ff7b7285bf65678e45a1f77b3c7f8cfff7c9ac8afcd3d6100275e8c314b9f01"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_47c27df07afb4d3e1206cd27e3b34b32da36bd87c28f09eda43a1f761576519b ,
 		lhimg:s2_6edf3d6e18ab86f663eeba703a7888335c87bad3f5364f642f6b1d648e571291
@@ -737,7 +822,10 @@ lhtype:Eirini_TL-2024.5.709
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/5xczjjk1mm7rboq4v4voxspttlll> ;
 	lhs:depictsEvent lcwearev:s2_wear_c937c1a7beccb876cc817aa246285253e3468f1fc80ef6ce41e5908553696f60 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:0bf3527057a25b03feb481c98b3845c622c17a54a1636ef85312e5a843dbc674"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:7af670e598d144afdeac8e531d6ebddcadfa116fb3e8f54d0569558e940d51e3"^^xsd:string ,
+		"sha256:0bf3527057a25b03feb481c98b3845c622c17a54a1636ef85312e5a843dbc674"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_123c2ade2495a68c5931314c8c0d06e165a42c07920ac68ff2d76d478fe05d05 ,
 		lhimg:s2_c8ece2f198da93fb9a627183d488cea9e40719a36e4e296b0b99e72bb367225c
@@ -753,7 +841,10 @@ lhtype:Isa_2026.1.304
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eazmd5xbwg6pm1ks5p06i1bj9e4i> ;
 	lhs:depictsEvent lcwearev:s2_wear_522bb1964a370e49bcf94386c174fb51f46f523ce03224ed83e6da1597ed9d0e ;
 	lhs:imgHeight "2000"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:8ab63e5b86bdcada761f131733b844008234cba988a1e8273526eec466152541"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:27a0d87b2da489eacd2bd62d791180d306037e41c273411d382a7d69d2fe8764"^^xsd:string ,
+		"sha256:8ab63e5b86bdcada761f131733b844008234cba988a1e8273526eec466152541"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_bf341d749214656b3c7098d0d0934fa321cda9d48ea07f1cb712eacc5288689e ,
 		lhimg:s2_e899af6ca9195603fdadc5c84867532005367ef0a6b46bf0e33a573a0703c8ab
@@ -768,13 +859,16 @@ lhtype:Kirsi_208045
 	dc:type dctype:StillImage ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/ynwqv20jlzp17tyto4m08igrl0e7> ;
 	lhs:depictsEvent lcwearev:s2_wear_c28885852929c5f39d3cdaaf5a01e4c47c655c37e4d395556d97fa2658ef20c0 ;
-	lhs:imgHeight "undefined"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgHeight "1081"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:e3467eed1914c968a7c034566f7235dbbf15a3e3be628ab7e9e9fe99855bbcda"^^xsd:string ,
+		"sha256:fec944b0a0dd8ff6b81d3562526f5e8ceaafb85f515a001ca498ee7651966da0"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_9c0a693a994dc94a80a4f92da749fa36a1d00aa45821455afc3a708f189442a4 ,
 		lhimg:s2_bc07b396a090be9c63a93b57895ce16e234b47809e66800c107e853c521e923c
 		;
-	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:imgWidth "909"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
 	.
 
@@ -784,13 +878,16 @@ lhtype:Sabeenie_TL-140.45358
 	dc:type dctype:StillImage ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/0hs7nurdk2rb2czy8m8kg447vjdd> ;
 	lhs:depictsEvent lcwearev:s2_wear_f0b0953e37438395823175619a11cb6bd140aebed53117c2babc1da393902750 ;
-	lhs:imgHeight "undefined"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:5787fbc58f4cede7f2254ca4fac0fa3488a5b1ea773472ab5ab3c604cf27538b"^^xsd:string ,
+		"sha256:dee61a1b5a282702c6dda242a8e7f8b89d7a7daab3e9a5bc8ab5fc25f5a275d7"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_539db163ff2f7a475214f42b588654640d27d9bae730b56519043df6e0235ebb ,
 		lhimg:s2_6be3fc3e92772f4a782f9fd77038931aa9f0a816d28ff2f177a0b24cb755e0dc
 		;
-	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:imgWidth "900"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
 	.
 
@@ -800,13 +897,16 @@ lhtype:Sabeenie_TL-140.45389
 	dc:type dctype:StillImage ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/d54culvyem8vhh1y1cawe2a47u9i> ;
 	lhs:depictsEvent lcwearev:s2_wear_ef62f08121979a31f12c0ad8fbd244c4a7198fdaaf8279894cb2219dbd4b0259 ;
-	lhs:imgHeight "undefined"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:undefined"^^xsd:string ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:4811ccf20b82220fc4b3a50c068277cc7d7b164f551bc00720b6564f944f5f0e"^^xsd:string ,
+		"sha256:230696bb32ff94d945352b1a60063e1ecc6923237b675ad2bc0981087cdd9fb1"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_a2ae4a2ada6c34112c29ec516177bbaea6c33105c7633ee133722d54c9e05bd5 ,
 		lhimg:s2_fd4fb1037d7a7c5d19f6891c13e01f4a96d3007fd4478c246baff05562554968
 		;
-	lhs:imgWidth "undefined"^^xsd:integer ;
+	lhs:imgWidth "900"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
 	.
 
@@ -817,10 +917,13 @@ lhtype:Tittiesse_and_Sara_2024.45.2380
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/9m0wlbst1ieij5zy8uywy936m66h> ;
 	lhs:depictsEvent lcwearev:s2_wear_2c0a1bfa9b1832fb555e925f82c23e6906656cd42012eaa978072a45f6aa5949 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:d909671a46d2534f9439bd61b57080d0ef2007bb0d8daf914a231e5c3ddf1f14"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:e5f5ff76e5ec5f09f889a556b2cc253cff129d0f3558f21b7d436ddf87cf00ed"^^xsd:string ,
+		"sha256:d909671a46d2534f9439bd61b57080d0ef2007bb0d8daf914a231e5c3ddf1f14"^^xsd:string
+		;
 	lhs:imgLocation
-		lhimg:s2_a6a3d05f625c376705bcba02e4c80fb292baa635c8affd031f42b2a25442e990 ,
-		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		lhimg:s2_28805fa3fa423cffcf1017250293c049a4ef902d18e6a5c648b3e8193ab1f56e ,
+		lhimg:s2_a6a3d05f625c376705bcba02e4c80fb292baa635c8affd031f42b2a25442e990
 		;
 	lhs:imgWidth "675"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
@@ -833,7 +936,10 @@ lhtype:Tittiesse_and_Sara_2024.45.2739
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/eqvlj6ggal22qvh5ozpxq5ixcf9r> ;
 	lhs:depictsEvent lcwearev:s2_wear_302a50702dd97f7665d53b2b604baad079a8e56bcf219e77a4399469b3af1b38 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:69f49e93475a989cf6e7c09a04328f9b23fac01a7b2f6c1781865916a32b3826"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:7abb3057132797099bc2b5ab2a51f02bcc95a853dedae8c277a0b4baf0f9705a"^^xsd:string ,
+		"sha256:69f49e93475a989cf6e7c09a04328f9b23fac01a7b2f6c1781865916a32b3826"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_434e91f84167d9159a600357bc18a8663fc141b84433c0a671f44ca90ff2eb0c ,
 		lhimg:s2_64158351bcba535f91928d038b976f2a6257d2cc8d7872ae3f435da3353d5717
@@ -849,10 +955,13 @@ lhtype:Tittiesse_and_Sara_2024.45.2901
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/shbc1fdpfonmq7llot90o5ir9ng7> ;
 	lhs:depictsEvent lcwearev:s2_wear_8a57873e88bf0cb2135e3016400be8fba7d6d36c67f10fa19164aa7e189ef9de ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:46ee6ce07ce132058d843b27f3570c8295a3e6a0e4f22a8d7e9bf54a2183ed15"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:bec5daffa1da0d32a495c8d892a43c34d358243288f1b7d2190a361b6f27f312"^^xsd:string ,
+		"sha256:46ee6ce07ce132058d843b27f3570c8295a3e6a0e4f22a8d7e9bf54a2183ed15"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_98f005b11708fd73d21c1421f62e1d432906f5d5d8a2851ac70cfba9fb40540e ,
-		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		lhimg:s2_a421a2e9948fdd67460be8ab87c55d4ed8eed965dd7755cabe393f034317ab90
 		;
 	lhs:imgWidth "675"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
@@ -865,10 +974,13 @@ lhtype:Tittiesse_and_Sara_2024.45.2980
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/emct5w5yk7yrgwft6kg9hiyf31ne> ;
 	lhs:depictsEvent lcwearev:s2_wear_f71995f07913716a5902bc67627ddb97d298618f0ba10a73fce092fa7b9eadd9 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:ce3d9875d9f971ce64bc7f400fab143a3d1c44ed210b73e056efd253b403b2f9"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:11b1d48bf00ad6becbf24ac8bcb49395b534073774a5784898804028458b18cd"^^xsd:string ,
+		"sha256:ce3d9875d9f971ce64bc7f400fab143a3d1c44ed210b73e056efd253b403b2f9"^^xsd:string
+		;
 	lhs:imgLocation
-		lhimg:s2_9cb45b24e5d3dc2804877d0638b96ee1bf386a83a212af16de41b67e5e6f0ca2 ,
-		lhimg:s2_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+		lhimg:s2_10ce06509b6c83563d0b5c8baaa76d7070b1a8914e52f21ceeebec4389349dea ,
+		lhimg:s2_9cb45b24e5d3dc2804877d0638b96ee1bf386a83a212af16de41b67e5e6f0ca2
 		;
 	lhs:imgWidth "675"^^xsd:integer ;
 	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
@@ -881,7 +993,10 @@ lhtype:Yellow_Kitchen_2024.35.204
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/jt3b4ah9n051cacqzvvezm6y81l7> ;
 	lhs:depictsEvent lcwearev:s2_wear_055b2fa38170f8980eaec2a3abf2d1e3bdf5390b54c75ae78104b859b4cf4f76 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:53e75881e1719d433e02450926fa8613f1f00e25802b72d30ea9cb2772396597"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:cb48e35e40f8a895c86cdb109b2b6b5d9d38e793e0093ea7994663a79a378a0e"^^xsd:string ,
+		"sha256:53e75881e1719d433e02450926fa8613f1f00e25802b72d30ea9cb2772396597"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_1fced2a6e1aa525391ed698c313499d0cfd975243649960286fbe140b7e51ca3 ,
 		lhimg:s2_6c605bdda5b10b16e0a7520be8e28b345af08926661741c92a4165a662ba1a68
@@ -897,7 +1012,10 @@ lhtype:Yellow_Kitchen_2024.35.238
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/kjddkvpnxpqjz8al17eoncipybvs> ;
 	lhs:depictsEvent lcwearev:s2_wear_3b346a43838a2e2c1b0bb0f94cff1a81d0071feb8edef55748d03d692a3d0dbb ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:6d09a8e5e28cb1d2c8052b6ae471d1175e37cebac38af87b624d32d092f38682"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:90bf44c5cd6e888e9f1662c1e737096a4c0e2cab38e4113c850dfeb65704329a"^^xsd:string ,
+		"sha256:6d09a8e5e28cb1d2c8052b6ae471d1175e37cebac38af87b624d32d092f38682"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_3860afc714411279352e81a6e696e22c33a8274f3566f844886de5cf82cdd23d ,
 		lhimg:s2_cdfb27cd3820f4ef59a181c56ab0d677da1fdb3c835d5c431e522b005d6b1717
@@ -913,7 +1031,10 @@ lhtype:Yellow_Kitchen_2024.35.271
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/zx82yl72ld6o5ib5oa8od70rqbns> ;
 	lhs:depictsEvent lcwearev:s2_wear_4aec968a89a58e68fdd108ce779d66bf6c6a1ad3fdae8474bf43a34ff48db9ab ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:dbd3bbdf711f89e7b758f4731cc3dd511432dea107e7d14ac4402ad931370d1e"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:e3dab1c7be39289e5e03d8e11a22c0260b5bb718976a2f8640cc1fb8795438f1"^^xsd:string ,
+		"sha256:dbd3bbdf711f89e7b758f4731cc3dd511432dea107e7d14ac4402ad931370d1e"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_986b69e8b81e339f7da3c211aaea317edf536f1e283d129d5ce1bd172ae3c48a ,
 		lhimg:s2_f2a8e524c74ddf61d9280d50e6041eedba883225b874e8c6d20d37cc76e66e5e
@@ -929,7 +1050,10 @@ lhtype:Yellow_Kitchen_2024.35.290
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/lnnqw4h32in4q21c76x6yrmnbckz> ;
 	lhs:depictsEvent lcwearev:s2_wear_3ace1de1958601dc2444dba83aea81b21351fe59292914da5052aa6b76242075 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:4104f71b20cbf0aaed0d4d981c94c99bf742114a3f9ac65e2eda4ef2ab8a72f9"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:94705f54c9d55d62051471fbba81dd3369675e5c97fc3c07504f8ba54cc136f9"^^xsd:string ,
+		"sha256:4104f71b20cbf0aaed0d4d981c94c99bf742114a3f9ac65e2eda4ef2ab8a72f9"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_8300b11cc24c04b7d01fd1852c09b6597632fdd18d83a9b4b6c313aceddce3d3 ,
 		lhimg:s2_de229a9f7395cbaf5e4f17c5d63119b0039f75c003aada569fe9aa23d14f71fc
@@ -945,7 +1069,10 @@ lhtype:Yellow_Kitchen_2024.35.304
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/1ws1i6xy7wrtc6bhucz4dpx0m6yn> ;
 	lhs:depictsEvent lcwearev:s2_wear_3e8f70aeaff38de57f325652a448258b6d1b916149cba5978963bfe86c5dff74 ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:202a2b4649d975c3c09a7b0e936f31685259b239878745cc6022632821aabdc3"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:3419834ea9bbb5f514a4ad7f626bd80be00e0dfed416fb899cab06df87274110"^^xsd:string ,
+		"sha256:202a2b4649d975c3c09a7b0e936f31685259b239878745cc6022632821aabdc3"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_6ca22f456942f5f47c7d39e41794772090e51544057b58b87877cefbfc4cddef ,
 		lhimg:s2_dedaae232c775adee9a6d0add904600e324e360f3ad3d59ff018f34dc73bd1bf
@@ -961,7 +1088,10 @@ lhtype:Yellow_Kitchen_2024.35.582
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/yt37xazc4f7j4em6mmrv73c0y5cc> ;
 	lhs:depictsEvent lcwearev:s2_wear_3e88bb268f772a3e65cac40e8e328760b8c9115800838cc98b22fb1949f6241e ;
 	lhs:imgHeight "1200"^^xsd:integer ;
-	lhs:imgIntegrity "sha256:0085ab82b18aad1b05f5aa1cdcf1c4d216fd5e3ec822251d6d30da5a7f18e2fc"^^xsd:string ;
+	lhs:imgIntegrity
+		"blake3:d43bf569de68482d6c1f2ea16c6f61b1cb03e368473bc67eaab082cf11cf527a"^^xsd:string ,
+		"sha256:0085ab82b18aad1b05f5aa1cdcf1c4d216fd5e3ec822251d6d30da5a7f18e2fc"^^xsd:string
+		;
 	lhs:imgLocation
 		lhimg:s2_666273e1571f02bc8fbe6a88b6b9e6f3ddf87737f04646c91a4e67422b26032a ,
 		lhimg:s2_dafd4825da08f7ddf2d4f819bc39170b50a36a6208653090e681c9c60e7e0cd0
