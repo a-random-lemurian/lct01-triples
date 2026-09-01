@@ -1,0 +1,131 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:2321288fc67120d50df50205e6d9d3a86d885471c663dc7155b128d60b9285ea
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:8e70e42b706719e172a457c97aacc7cb2d6c175ac2d809e83e01a0bac081fc50
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_41eac18047291fcdf160152e855b3c8afd175cb5f9ffc408712c586e3aa54a81
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:hollyanna_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_b6e5ee10de1a4f622321a04bc498c42276cf69abcd1b0b1f8bfccaee17c6a313
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:hollyanna_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_ed933b222dd633092083ff7eb06cb0ffa967613f2e0353ac45d8861f5019d4f5
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:hollyanna_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lhimg:s2_4a016d67f6034fc2eaa343182dadd3a78dac96be371f7dbc5e2e9f03188979c6
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260829020502/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/556535941_18528428305024297_6588546034664196533_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=Vm5QIoCPRhEQ7kNvwHro4rv&_nc_oc=Adpq1QNuKKa7TsS9keKDYVRJm62dz6dakaW17ApEhpjNyIrPEtTsMz-bCr2Fk28v4x0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=D1bIVyi-S7xp6KfJj9gpJA&_nc_ss=7a22e&oh=00_AQIZ0-0oga6H9gFxMNxJBxMtnYN50rpatXRs4QU1xY7Z0w&oe=6A97F887"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2026.196533 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_596904ed3b8a19ab8eb56752183d60f6611143bf4b8cf79c57b82e286a672236
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260829015856/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/773995437_18613598368024297_5240580906390589538_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=P3con_aEM-kQ7kNvwFi5hEE&_nc_oc=Adpmthzvb2qweLnHUdCgc45F9ps6TZP1BNLQkT_KvAE4x19de4mGjgWSKGbHtNjl2hM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=mibsLqosMa2AXZC0rFadzw&_nc_ss=7a22e&oh=00_AQJIhD-7BwDps6W_rLYfrEaBsKdHFYb86A2UH0gVnjtZDg&oe=6A9806D0"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2026.589538 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_b570870544fa839a59dcd09a3656e43f6224158abeb0bfd3179fd446c5932e75
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260829020506/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/554814516_18528428308024297_686939436885425623_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=dU1rsxlr7WYQ7kNvwH_JXSV&_nc_oc=Adp6DZYfS39m1S5BtABpQCELrEdNaJYTfhrzwYW51c1fxELiUWkc4trZ9T1q7KnQ2FI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=D1bIVyi-S7xp6KfJj9gpJA&_nc_ss=7a22e&oh=00_AQI-b9ZpO-EyhFmFaVEWyO-QHrGSni9jHqJpl9mmjnZcLg&oe=6A980CFB"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2026.425623 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lctax:hollyanna
+	a lhs:Taxon ;
+	rdfs:label "Hollyanna"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:8e70e42b706719e172a457c97aacc7cb2d6c175ac2d809e83e01a0bac081fc50 ;
+	lhs:parent lctax:null ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:hollyanna_evae
+	a lhs:Taxon ;
+	rdfs:label "Hollyanna evae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:2321288fc67120d50df50205e6d9d3a86d885471c663dc7155b128d60b9285ea ;
+	lhs:holotype lhtype:Eva_2026.589538 ;
+	lhs:parent lctax:hollyanna ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Eva_2026.196533
+	a lhs:ImageType ;
+	rdfs:label "Eva 2026.196533"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_ed933b222dd633092083ff7eb06cb0ffa967613f2e0353ac45d8861f5019d4f5 ;
+	lhs:imgHeight "1918"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:84e04bb44c6d1284856e0a0a65765ab0f2ea45e97defc62321e732b32291c04e"^^xsd:string ,
+		"sha256:458dd064c216dbadc70933fda6fd04173339c0a634b8450efe2dea96d9303fe4"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_4a016d67f6034fc2eaa343182dadd3a78dac96be371f7dbc5e2e9f03188979c6 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2026.425623
+	a lhs:ImageType ;
+	rdfs:label "Eva 2026.425623"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_b6e5ee10de1a4f622321a04bc498c42276cf69abcd1b0b1f8bfccaee17c6a313 ;
+	lhs:imgHeight "1918"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:779ecfdb0c9093b03292cd641f6ae8ae785e22bcecc395acbcbf4895e42dcadb"^^xsd:string ,
+		"sha256:87b26997ce048e6b79ef002553aa068c61582d0342a56baa9ca4f8e375522a44"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_b570870544fa839a59dcd09a3656e43f6224158abeb0bfd3179fd446c5932e75 ;
+	lhs:imgWidth "1440"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2026.589538
+	a lhs:ImageType ;
+	rdfs:label "Eva 2026.589538"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_41eac18047291fcdf160152e855b3c8afd175cb5f9ffc408712c586e3aa54a81 ;
+	lhs:imgHeight "3248"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:367814474de677460a11869f29c7e60880aa50ea9349a05e6580cd302055c7ad"^^xsd:string ,
+		"sha256:23789a695dc26ef9dba49e4ef9dd9bb77b3a71dc52f0d74791bec03f74315830"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_596904ed3b8a19ab8eb56752183d60f6611143bf4b8cf79c57b82e286a672236 ;
+	lhs:imgWidth "2436"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+

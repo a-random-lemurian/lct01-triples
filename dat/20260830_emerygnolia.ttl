@@ -1,0 +1,143 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/0g5c7eymh3necrtfff0sswhofr57>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob 0g5c7eymh3necrtfff0sswhofr57"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "0g5c7eymh3necrtfff0sswhofr57"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/mq0yovi7hnj9w57sw8qq5q4ma0sz>
+	a lhs:ImageType ;
+	rdfs:label "Threadloop blob mq0yovi7hnj9w57sw8qq5q4ma0sz"^^xsd:string ;
+	<http://rs.tdwg.org/dwc/terms/informationWithheld> "Threadloop does not allow access to the original S3 blobs. Only imgproxy is usable."@en ;
+	<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> "mq0yovi7hnj9w57sw8qq5q4ma0sz"^^xsd:string ;
+	.
+
+lcdescev:5300e76e4dd38bf8e5b6c46a46a7f06a454fde91d4b146a878cfaaa75615034f
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:b3881f1669f2522a041ea9a59cf8db9bac20f3ad12b4b0b635f63718dd0189d6
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_33ccefd89a2f49c2d2909f0ef39000840b22945adf657b742f0fe4ec5f19a51a
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Emerygnolia_diannae ;
+	.
+
+lcwearev:s2_wear_38f5afb5da41c1cb428ad558b11af56d8bee8aa344f159816b5844af74c3f48f
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Emerygnolia_diannae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy <https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/dianna> ;
+	.
+
+lhimg:s2_3b95c91a10c61592b3ed5b9046f107e67f55012271ba13b93415cd8a3b82adaa
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/kioemacnSaxQvM8JVXPaj9HSQg_cMmH7PaHQms_D85s/s:2000:2000/plain/s3://backstitch/0g5c7eymh3necrtfff0sswhofr57"^^xsd:string ;
+	lhs:imgFor lhtype:Dianna_2021.145.35809 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_5f7daf2fcb63cfd61bf97b0db7e6f1576c2305d4b154c24621d2e67fcc692040
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260830200513/https://img.threadloop.app/kioemacnSaxQvM8JVXPaj9HSQg_cMmH7PaHQms_D85s/s:2000:2000/plain/s3://backstitch/0g5c7eymh3necrtfff0sswhofr57"^^xsd:string ;
+	lhs:imgFor lhtype:Dianna_2021.145.35809 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_d15c62bc55258288b74747b338ee48f8b27e2d743b1ce000f9e588c17880d2b6
+	a lhs:Image ;
+	lhs:href "https://img.threadloop.app/pQBLyl0Da9YFxQbbwLIzepRSVn2akEwtmma-gzOjeT8/s:2000:2000/plain/s3://backstitch/mq0yovi7hnj9w57sw8qq5q4ma0sz"^^xsd:string ;
+	lhs:imgFor lhtype:Dianna_2021.145.73214 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_f2bc3976041ce47c91c8c507975907f5bc8ccaaaacc3de0d1e1ab4711f26d376
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260830200514/https://img.threadloop.app/pQBLyl0Da9YFxQbbwLIzepRSVn2akEwtmma-gzOjeT8/s:2000:2000/plain/s3://backstitch/mq0yovi7hnj9w57sw8qq5q4ma0sz"^^xsd:string ;
+	lhs:imgFor lhtype:Dianna_2021.145.73214 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs/person/threadloop.app/members/dianna>
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Dianna"^^xsd:string ;
+	.
+
+lctax:Emerygnolia
+	a lhs:Taxon ;
+	rdfs:label "Emerygnolia"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:b3881f1669f2522a041ea9a59cf8db9bac20f3ad12b4b0b635f63718dd0189d6 ;
+	lhs:parent lctax:Helistola ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Emerygnolia_diannae
+	a lhs:Taxon ;
+	rdfs:label "Emerygnolia diannae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:5300e76e4dd38bf8e5b6c46a46a7f06a454fde91d4b146a878cfaaa75615034f ;
+	lhs:parent lctax:Emerygnolia ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Dianna_2021.145.35809
+	a lhs:ImageType ;
+	rdfs:label "Dianna 2021.145.35809"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/0g5c7eymh3necrtfff0sswhofr57> ;
+	lhs:depictsEvent lcwearev:s2_wear_33ccefd89a2f49c2d2909f0ef39000840b22945adf657b742f0fe4ec5f19a51a ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:5face32dc3c05931eb6a80a58f0ec3102a36b52c385eddc45b9c3dd5e7f39c17"^^xsd:string ,
+		"sha256:c16e718907950b64a78dac106d9a63f6f2c0fcd1735175bd1ed5288e77a6d0b4"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_3b95c91a10c61592b3ed5b9046f107e67f55012271ba13b93415cd8a3b82adaa ,
+		lhimg:s2_5f7daf2fcb63cfd61bf97b0db7e6f1576c2305d4b154c24621d2e67fcc692040
+		;
+	lhs:imgWidth "960"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Dianna_2021.145.73214
+	a lhs:ImageType ;
+	rdfs:label "Dianna 2021.145.73214"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	<http://www.w3.org/ns/prov#wasDerivedFrom> <https://lct01.lemuria.ph/rdf/lct01/external/threadloop.app/img/s3://backstitch/mq0yovi7hnj9w57sw8qq5q4ma0sz> ;
+	lhs:depictsEvent lcwearev:s2_wear_38f5afb5da41c1cb428ad558b11af56d8bee8aa344f159816b5844af74c3f48f ;
+	lhs:imgHeight "1200"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:9b3c53d3e16ab1fd66c80da943a0c904d3fae99f3bb781c1735025f608f6c107"^^xsd:string ,
+		"sha256:40b0ec88ad8d9bb6495f36b3ff5474b266e15ec826e398aeea6a0d4809c25de7"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_d15c62bc55258288b74747b338ee48f8b27e2d743b1ce000f9e588c17880d2b6 ,
+		lhimg:s2_f2bc3976041ce47c91c8c507975907f5bc8ccaaaacc3de0d1e1ab4711f26d376
+		;
+	lhs:imgWidth "900"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+

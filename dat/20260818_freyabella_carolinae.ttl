@@ -1,0 +1,213 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:ff8978aab8aa41430b9a37eb140ba2e12c880f0e7ff664759fab778c615da56b
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_0a2dd5e4bfc6a7bb569454e06a97e5731409fad4849478297d2179b18833e267
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lcwearev:s2_wear_0d8e266b2899605e4c899c91f3d09913ac6d520e73bd5d2a7a725d35987bcb11
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lcwearev:s2_wear_28880b02b0bde9021d95d451fd41e5092e06cf48b21871c9231d8b5a75901dd1
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lcwearev:s2_wear_738b80e46163f92d1fa7fea6a6ab304095c46314b458e5ba05f5ad7c721d784f
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lcwearev:s2_wear_a071142ae0cb26d259092a19a5581a67f6aff2ecc52d073c370cfa8c60b6e6c9
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lcwearev:s2_wear_a6a81c9ce959d6cc7dec2aa242e742cca6a722b5429d3f7fd16a47d4d4332797
+	a lhs:WearEvent ;
+	lhs:taxonWorn lctax:Freyabella_carolinae ;
+	lhs:wearerPose lhs:Dorsal ;
+	lhs:wornBy lcperson:Caroline_Steele ;
+	.
+
+lhimg:s2_5c32dad8ebe5562be687a97091d80e7255feb70140df3347fb4a64d7367925bc
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084322/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774362740_17942340036293385_1057750053844573321_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=c_osurOWOrkQ7kNvwGF-fJG&_nc_oc=Adq36c6-x2qDapxQym7BXYWoUcB-lc5lBQ8mHz2zmxSWOCkIGApn0p8FN9pTW03S-WQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQHAOHWhrpwODUYHHnkPwM7t6V6u-Uv0Ap6VJt2gTze-Rw&oe=6A89DA56"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.175330 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_5d3d331c386987998ec08befe33dc198beb678cdad3229b758409e56222bae27
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084320/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774468109_17942339997293385_7765093590597088483_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=ha0HS4jlsR4Q7kNvwGRKGl6&_nc_oc=AdrWMKxD0rCfiOmrkg4ItvXnq-oCaS_NfdxmVK5oVU47jp82SjSzDOk4jBC75OfQvzw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQEQutu4tx39busmgPQJ6F63jKdVWVTBJ2FE_3FtG4SMag&oe=6A8A0046"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.174808 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_a7168af450856af6170ff91aa6ecb75c72ea60c157d03f7aa4b765f56e8311d0
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084343/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774467788_17942340084293385_4913676243344427423_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=sRM6zXMA2foQ7kNvwHAkkkG&_nc_oc=AdoRWbNSMIwVTi9NqcrD538FnankDcpkdWAt3YwDzxPGRuhPfSuxxlVcLJ3BPOGa9Pc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQGSn7y9Qf-rf40pPVDLOrTB5o_f7pKvufLjSu2Ji7WSTA&oe=6A89DC27"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.182310 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_b14e79e5540a41700c73d6fc5f55ab5598cf377db6bebe4ae0a1e6a20eb5bb93
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084435/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774777737_17942340177293385_8228449312620954042_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=H5-rvAT8CJYQ7kNvwFbzLNz&_nc_oc=AdraU_nWIKJsP0zAffev1RWM3Y8g1Iq-znVjaDYfwXaPzKvDF5EHOJX6-FLfOsmmj7U&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQEluQHdywNxoOa8yDcM_an9Te73m9lpeSZWjvq3VURTwQ&oe=6A8A0100"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.267410 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_c015b5e6311db373fe50d40dea0bb5053c20ad4004f461665f0ca7933160ceaf
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084416/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774512129_17942340150293385_1866894862291392154_n.jpg?stp=dst-jpg_e35_tt6&_nc_ohc=9IeZ2RwGQ2wQ7kNvwGLWfxe&_nc_oc=Adq5kiGZveVrpcr7Hi-Up41uAvj54bvC7bKe6tPvOdQygWmuN_1_vz9spXfZuZm0BQo&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQFTRDisj3Uk4u6JazZJH2023RA-fewxrOqkJPK2zyiolA&oe=6A89FB01"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.231087 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lhimg:s2_fbfd357c75603f573421597060ad31bb6e22acab47a110469000ddc9c1374117
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260818084410/https://instagram.fmnl35-1.fna.fbcdn.net/v/t51.82787-15/774361778_17942340120293385_2069753405348827351_n.jpg?stp=dst-jpegr_e35_tt6&_nc_ohc=yb_mElkK8FAQ7kNvwFCFIua&_nc_oc=AdoN5RRFMeZ0CDmtqXEMIwxudmyYLUmxaYeC1cGWKNoz0f4yKlqswKWN7mZRuxUFDqQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmnl35-1.fna&_nc_gid=B-_It0XKUNyKapurbQxsnQ&_nc_ss=7a22e&oh=00_AQFib4ul-A-K_5ieascTx8m-7Sb8IQFSnG5xWMZnB-8wNg&oe=6A89D6D5"^^xsd:string ;
+	lhs:imgFor lhtype:Caroline_2026.198440 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	.
+
+lcperson:Caroline_Steele
+	a
+		lhs:Person ,
+		foaf:Person
+		;
+	rdfs:label "Caroline Steele"^^xsd:string ;
+	.
+
+lctax:Freyabella_carolinae
+	a lhs:Taxon ;
+	rdfs:label "Freyabella carolinae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:ff8978aab8aa41430b9a37eb140ba2e12c880f0e7ff664759fab778c615da56b ;
+	lhs:holotype lhtype:Caroline_2026.174808 ;
+	lhs:parent lctax:Freyabella ;
+	lhs:rank lcrank:Species ;
+	.
+
+lhtype:Caroline_2026.174808
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.174808"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_0d8e266b2899605e4c899c91f3d09913ac6d520e73bd5d2a7a725d35987bcb11 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:04ca92449f55446629c7f5ebaab15ace06b1164b6a8e9f0d024f11c071d3d9e3"^^xsd:string ,
+		"sha256:c874959eeecd7f30f8ac5661a452bb9eaf81c6ca3eeb1f798a74b5fea940a7c6"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_5d3d331c386987998ec08befe33dc198beb678cdad3229b758409e56222bae27 ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caroline_2026.175330
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.175330"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_a071142ae0cb26d259092a19a5581a67f6aff2ecc52d073c370cfa8c60b6e6c9 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:de4dd168c39b7c81ff790a71fc570d0803d1e52308db3572b2457b215c31d633"^^xsd:string ,
+		"sha256:3820e9d009765ad1a0d40426b8718a2e4365f586ccc7dc97a3aab2c690f36b27"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_5c32dad8ebe5562be687a97091d80e7255feb70140df3347fb4a64d7367925bc ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caroline_2026.182310
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.182310"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_0a2dd5e4bfc6a7bb569454e06a97e5731409fad4849478297d2179b18833e267 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:23e931e6e0286eb3a8548a322feac011c74458225c3009d2419b782fdada661b"^^xsd:string ,
+		"sha256:e5e8e30aaa15aa4005d5716f6ed381b4535c4b4ac2bbf4d1f12e4f60de66bace"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_a7168af450856af6170ff91aa6ecb75c72ea60c157d03f7aa4b765f56e8311d0 ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caroline_2026.198440
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.198440"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_a6a81c9ce959d6cc7dec2aa242e742cca6a722b5429d3f7fd16a47d4d4332797 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:b93a92b802d9303491a933b24f1cf01b052cc93ba4d9c7c9164022bc997e830e"^^xsd:string ,
+		"sha256:dc6a24cc2153a3421579c8323520f2b46d5e21b413baaf610baea14562cc8523"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_fbfd357c75603f573421597060ad31bb6e22acab47a110469000ddc9c1374117 ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caroline_2026.231087
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.231087"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_28880b02b0bde9021d95d451fd41e5092e06cf48b21871c9231d8b5a75901dd1 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:c3cbdf72bcf26f7ff5372e3324c026162fa5112e1deeafd881de4eea87801243"^^xsd:string ,
+		"sha256:25db68a87d5b4d4416db798175ac08fdba5a89a92b01ba667cbc81129d107073"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_c015b5e6311db373fe50d40dea0bb5053c20ad4004f461665f0ca7933160ceaf ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Caroline_2026.267410
+	a lhs:ImageType ;
+	rdfs:label "Caroline 2026.267410"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_738b80e46163f92d1fa7fea6a6ab304095c46314b458e5ba05f5ad7c721d784f ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:d3dbba72cbccb5e51a4c5c6d94956bfad36dc2177393bdd34b2b75e458393eb4"^^xsd:string ,
+		"sha256:13ca65cffd7bdaa25bd269f4240ef1febed0b70a9a6cbb15db4f6ecf1c514304"^^xsd:string
+		;
+	lhs:imgLocation lhimg:s2_b14e79e5540a41700c73d6fc5f55ab5598cf377db6bebe4ae0a1e6a20eb5bb93 ;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
