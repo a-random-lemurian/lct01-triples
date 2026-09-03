@@ -1,0 +1,1110 @@
+@prefix : <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix lcpat: <https://lct01.lemuria.ph/rdf/lct01/lhs/pattern/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@base <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+
+<https://lct01.lemuria.ph/rdf/lct01/lhs> rdf:type owl:Ontology ;
+                                          owl:versionIRI <https://lct01.lemuria.ph/rdf/lct01/lhs/0.1-rc20260903> ;
+                                          rdfs:comment "The LCT-01 Holotype Standard (LHS) is an ontology that is being developed as part of the First Lemurian Clothing Taxonomy's ongoing experimentation with the feasibility of RDF, TTL, triples, and graphs, as the way to store holotype data." ;
+                                          rdfs:label "LCT-01 Holotype Standard" ;
+                                          owl:versionInfo 0.1 .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://www.w3.org/2002/07/owl#sameAs
+owl:sameAs rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/account
+<http://xmlns.com/foaf/0.1/account> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://purl.org/dc/terms/rights
+<http://purl.org/dc/terms/rights> rdf:type owl:ObjectProperty .
+
+
+###  http://www.w3.org/ns/prov#wasDerivedFrom
+<http://www.w3.org/ns/prov#wasDerivedFrom> rdf:type owl:ObjectProperty .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#copyrightHolder
+:copyrightHolder rdf:type owl:ObjectProperty ;
+                 rdfs:domain [ rdf:type owl:Class ;
+                               owl:unionOf ( :Image
+                                             :Pattern
+                                           )
+                             ] ;
+                 rdfs:range :Agent ;
+                 rdfs:comment """Lists the copyright holder of a work. Use dcmiterms:rights with the Rights Statements at https://rightsstatements.org/page/1.0/?language=en#collection-ic . Should be an lhs:Agent or any subclass.
+
+This should only apply to Images and Patterns.""" ;
+                 rdfs:label "copyright holder" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#depictsEvent
+:depictsEvent rdf:type owl:ObjectProperty ;
+              rdfs:comment "Used on an ImageType to indicate that it depicts a specific Event." ;
+              rdfs:label "depicts event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#derivedFrom
+:derivedFrom rdf:type owl:ObjectProperty ;
+             rdfs:label "derived from" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#describer
+:describer rdf:type owl:ObjectProperty ;
+           rdfs:comment "The person who describes a specific taxon in a DescriptionEvent." ;
+           rdfs:label "describer" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#descriptionEvent
+:descriptionEvent rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:domain :Taxon ;
+                  rdfs:range :DescriptionEvent ;
+                  rdfs:comment "The description event that resulted in the designation of a Taxon." ;
+                  rdfs:label "description event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#garmentStatus
+:garmentStatus rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               rdfs:comment "The status the garment is in." ;
+               rdfs:label "garment status" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#hairPosition
+:hairPosition rdf:type owl:ObjectProperty ;
+              rdfs:domain :OnBodyFormEvent ;
+              rdfs:comment """An anatomical position on which hair is placed. Multiple of these values may be used to indicate all locations whose view is obstructed by hair.
+
+This can be used with the Foundational Model of Anatomy.""" ;
+              rdfs:label "hair position" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#handledBy
+:handledBy rdf:type owl:ObjectProperty ;
+           rdfs:range :Agent ;
+           rdfs:comment """handledBy indicates the agent, if any, responsible for having caused a VisibleGarmentEvent.
+
+Use the subproperty wornBy for a wearer.
+
+This property is meant more for other types of events; for example, a photograph of a person holding a dress on a hanger should have the person with the hanger as the object for the handledBy predicate.
+
+For the photographer themselves, use either copyrightHolder or a Dublin Core author term.""" ;
+           rdfs:label "handled by" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#hasSynonym
+:hasSynonym rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            owl:inverseOf :synonymOf ;
+            rdfs:domain :Taxon ;
+            rdfs:range :Taxon ;
+            rdfs:comment "The taxon is considered a synonym of another taxon." ;
+            rdfs:label "has synonym" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#hasType
+:hasType rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdfs:domain :Taxon ;
+         rdfs:range :TaxonType ;
+         rdfs:comment "The taxon is represented by a specific type." ;
+         rdfs:label "has type" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#holotype
+:holotype rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf :hasType .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imageProviderParty
+:imageProviderParty rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty ;
+                    rdfs:comment "Whether the image is being hosted first, second, or third party. For example, a sewist hosting photos of herself on her own website is first-party, while the LCT-01 and the Internet Archive mirroring those photos is third party. A sewist paying us to mirror those photos makes us second-party. (though generally, use only first and third party as second-party has a rather vague definition.)" ;
+                    rdfs:label "image provider party" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imageProviderTerm
+:imageProviderTerm rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   rdfs:domain :Image ;
+                   rdfs:range :ImageProvider ;
+                   rdfs:comment "An IRI to an image provider object." ;
+                   rdfs:label "image provider term" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgFor
+:imgFor rdf:type owl:ObjectProperty ;
+        rdfs:label "image for" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgLocation
+:imgLocation rdf:type owl:ObjectProperty ;
+             rdfs:label "image location" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#incertaeSedisRank
+:incertaeSedisRank rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf :parent ;
+                   rdfs:comment """incertaeSedisRank indicates that one of the eight major Linnean ranks for a taxon is unknown. incertaeSedisRank should only apply to ranks above the taxon; e.g. it is invalid for an order to have an incertae sedis genus. To indicate that the genus is incertae sedis, that genus should have an incertaeSedisRank value of family and order.
+
+Pending edgecases: Cases where the Linnean ranks are deliberately eschewed (e.g. the angiosperms).""" ;
+                   rdfs:label "incertae sedis rank" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#isRootTaxon
+:isRootTaxon rdf:type owl:ObjectProperty ;
+             owl:propertyDisjointWith :parent ;
+             rdfs:comment "Whether the taxon is genuinely the root of a specific hierarchy. Per the open-world assumption, the lack of this value means that the taxon may have parents." ;
+             rdfs:label "is root taxon" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#madeFromPattern
+:madeFromPattern rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Taxon ;
+                 rdfs:range :Pattern ;
+                 rdfs:comment "Indicates the pattern a Taxon was made from. If placed on a genus, this property implies that phylogenetic origin from the object Pattern is a synapomorphic character of the subject Taxon." ;
+                 rdfs:label "made from pattern" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#madeFromPatternView
+:madeFromPatternView rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf owl:topObjectProperty ;
+                     rdfs:domain :Taxon ;
+                     rdfs:range :PatternView ;
+                     rdfs:comment "Indicates the view of a pattern that a taxon was made from." ;
+                     rdfs:label "made from pattern view" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#modellingFor
+:modellingFor rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:domain :WearEvent ;
+              rdfs:range :Agent ;
+              rdfs:comment "Indicates that the wearer is modelling the garment in an official capacity for an Agent with the intent to exhibit the garment. For example, a model wearing a dress at a photoshoot by a company for their new collection would warrant \"modf.\" for the model. However, a person wearing a specific garment in a workplace, in compliance with the dress code, and involved in job duties that do not involve the garment itself directly, would not warrant \"modf.\"." ;
+              rdfs:label "modelling for (modf.)" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#parent
+:parent rdf:type owl:ObjectProperty ,
+                 owl:AsymmetricProperty ,
+                 owl:IrreflexiveProperty .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#partOfGroup
+:partOfGroup rdf:type owl:ObjectProperty ;
+             rdfs:label "part of group" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#photographedIn
+:photographedIn rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :ImageType ;
+                rdfs:range :ReflectiveSurface ;
+                rdfs:comment "Location of a photograph." ;
+                rdfs:label "photographed in" .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource :photographedIn ;
+   owl:annotatedProperty rdfs:range ;
+   owl:annotatedTarget :ReflectiveSurface ;
+   rdfs:comment "This can be used to denote that the photograph was taken in a mirror."
+ ] .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#rank
+:rank rdf:type owl:ObjectProperty ,
+               owl:FunctionalProperty ;
+      rdfs:comment "The taxonomic rank of a taxon." ;
+      rdfs:label "rank" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#synonymOf
+:synonymOf rdf:type owl:ObjectProperty ;
+           rdfs:label "synonym of" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#taxonPerspective
+:taxonPerspective rdf:type owl:ObjectProperty ;
+                  rdfs:comment "The perspective from which a taxon is visible." ;
+                  rdfs:label "taxon perspective" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#taxonWorn
+:taxonWorn rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf :visibleTaxon ;
+           rdfs:comment "A taxon worn by a human." ;
+           rdfs:label "taxon worn" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#typeCollector
+:typeCollector rdf:type owl:ObjectProperty ;
+               rdfs:domain :TaxonType ;
+               rdfs:range :Agent ;
+               rdfs:comment """The type collector is the Agent entity that collected or conducted the data entry for a taxon type.
+
+Credit to the original wearer is stored in the events the taxon type describe; this is used to credit the data collector.""" ;
+               rdfs:label "type collector"@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#typeTaxon
+:typeTaxon rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf :hasType ;
+           rdf:type owl:TransitiveProperty ;
+           rdfs:comment "This taxon is the representative of its parent taxon." ;
+           rdfs:label "type taxon" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#visibleTaxon
+:visibleTaxon rdf:type owl:ObjectProperty ;
+              rdfs:comment "A taxon visible in an image. This is the generalization of :taxonWorn, used for an VisibleGarmentEvent; e.g. when a dress is shown as a flatlay." ;
+              rdfs:label "visible taxon" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#wearerPose
+:wearerPose rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf :taxonPerspective ;
+            rdf:type owl:FunctionalProperty ;
+            rdfs:domain :WearEvent ;
+            rdfs:range :CameraView ;
+            rdfs:comment "wearerPose is a CameraView." ;
+            rdfs:label "wearer pose" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#wornBy
+:wornBy rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf :handledBy ;
+        rdfs:comment """Indicates the Person that wore a garment. For mannequins, use VisibleGarmentEvent instead.
+
+wornBy is not functional because of those Get Along shirts.""" ;
+        rdfs:label "worn by" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://purl.org/dc/terms/extent
+<http://purl.org/dc/terms/extent> rdf:type owl:DatatypeProperty ;
+                                  owl:equivalentProperty :fileSize .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:DatatypeProperty .
+
+
+###  http://xmlns.com/foaf/0.1/page
+<http://xmlns.com/foaf/0.1/page> rdf:type owl:DatatypeProperty .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#date
+:date rdf:type owl:DatatypeProperty ;
+      rdfs:label "date" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#describerAuthorityString
+:describerAuthorityString rdf:type owl:DatatypeProperty ;
+                          rdfs:comment "The describerAuthorityString is an unstructured authority string; for example, *Kewthea luscinia* Lemuria, 2026 would have \"Lemuria, 2026\". The string should be \"timeless\"; that is, no \"syn. nov.\", \"sp. nov.\", or \"gen. nov.\", etc."@en ;
+                          rdfs:label "describer authority string" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#describerDate
+:describerDate rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf :date ;
+               rdfs:domain [ rdf:type owl:Restriction ;
+                             owl:onProperty :describerDate ;
+                             owl:allValuesFrom xsd:dateTime
+                           ] .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#describerYear
+:describerYear rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf :describerDate .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#externalIdentifier
+:externalIdentifier rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf :identifier ;
+                    rdfs:label "external identifier" ;
+                    owl:sameAs "dcterms:identifier" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#fileSize
+:fileSize rdf:type owl:DatatypeProperty ;
+          rdfs:comment "The size of a file pointed to by an ImageType in bytes. This should be an xsd:integer. We deviate from Dublin Core in specifying the file size in bytes, as opposed to dcterms:extent's official recommendation to use megabytes." ;
+          rdfs:label "file size" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#href
+:href rdf:type owl:DatatypeProperty ;
+      rdfs:comment "A URL." ;
+      rdfs:label "href" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#identifier
+:identifier rdf:type owl:DatatypeProperty .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgHeight
+:imgHeight rdf:type owl:DatatypeProperty ;
+           rdfs:comment "The height of an image in pixels." ;
+           rdfs:label "image height" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgHref
+:imgHref rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf :href ;
+         rdfs:comment "Some faulty code generated :imgHref, but :href is correct." ;
+         rdfs:seeAlso :href ;
+         owl:deprecated "true"^^xsd:boolean .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgIntegrity
+:imgIntegrity rdf:type owl:DatatypeProperty ;
+              rdfs:label "image integrity" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgProvider
+:imgProvider rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:label "image provider" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgWidth
+:imgWidth rdf:type owl:DatatypeProperty ;
+          rdfs:comment "The width of an image in pixels." ;
+          rdfs:label "image width" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#instagramTag
+:instagramTag rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf :externalIdentifier ;
+              rdfs:domain :Pattern ;
+              rdfs:comment """A hashtag used by Instagram sewists to tag their makes for a specific pattern. Useful for new species discovery and cataloguing efforts.
+
+The starting hash should not be included.""" ;
+              rdfs:label "Instagram tag" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#integrity
+:integrity rdf:type owl:DatatypeProperty ;
+           rdfs:comment "Use imgIntegrity. This was accidentally generated by some faulty code." ;
+           owl:deprecated "Use imgIntegrity." .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#label
+:label rdf:type owl:DatatypeProperty ;
+       rdfs:subPropertyOf :identifier ;
+       rdfs:comment "This should not be used; this property only exists to document the way the LHS uses rdfs:label and dcterms:title." .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#numericTaxonRank
+:numericTaxonRank rdf:type owl:DatatypeProperty ;
+                  rdfs:comment """INTERNAL USE ONLY: This is used on TaxonRank individuals to enforce rank structure. The numbers start at the leaves; the highest number, and thus highest rank, would be the Domain.
+
+That aside, the numbers used as values here are arbitrary.""" ;
+                  rdfs:label "numeric taxon rank" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#personAbbreviation
+:personAbbreviation rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf :identifier ;
+                    rdfs:comment "The standard abbreviation of a person's name; e.g. \"L.\" for \"Linnaeus\"." ;
+                    rdfs:label "person abbreviation" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#textDescription
+:textDescription rdf:type owl:DatatypeProperty ;
+                 rdfs:comment "A piece of unstructured text; such as treatments, diagnoses, and remarks. Markdown syntax accepted." ;
+                 rdfs:label "text description" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#wornDate
+:wornDate rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf :date .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#wornYear
+:wornYear rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf :wornDate .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId
+<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/blobId> rdf:type owl:DatatypeProperty ;
+                                                                        rdfs:subPropertyOf :externalIdentifier ;
+                                                                        rdfs:comment """The Threadloop S3 blob ID is used to refer to the internal S3 identifier that Threadloop's image storage uses. Note that this identifier should not be applied to types based on imgproxy URLs, because imgproxy URLs return different blobs than the original S3 blob. prov:wasDerivedFrom should instead be used to convey the relationship between the imgproxy URL's blob and the original (inaccessible) S3 blob.
+
+This variable is included solely for data completeness and is prone to breakage should Threadloop make internal changes. We make no guarantee.
+
+An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <https://img.threadloop.app/3FDeLnUpIZKaPiW5DgYOQvPT1fyV7QzByP_NnwIZ3nM/s:2000:2000/plain/s3://backstitch/dj6po9ic5e2pqydyx6pyjaqpcb8q>"""@en ;
+                                                                        rdfs:label "Threadloop S3 blob ID"@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/projectURL
+<https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/projectURL> rdf:type owl:DatatypeProperty ;
+                                                                            rdfs:subPropertyOf :externalIdentifier ;
+                                                                            rdfs:domain :Taxon ;
+                                                                            rdfs:comment "A link to a Threadloop project."@en ;
+                                                                            rdfs:label "Threadloop project URL" .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource <https://lct01.lemuria.ph/rdf/lct01/lhs/external/threadloop.app/projectURL> ;
+   owl:annotatedProperty rdfs:domain ;
+   owl:annotatedTarget :Taxon ;
+   rdfs:comment "The Threadloop project URL can be set on a Taxon to indicate the Threadloop page where the sewist posted their project that led to the creation of the garment that is now classified as the taxon."@en
+ ] .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://schema.org/Person
+<http://schema.org/Person> rdf:type owl:Class .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Agent
+:Agent rdf:type owl:Class ;
+       rdfs:comment "An agent is an entity with agency. A human, an organization, or if you're that delusional, your pet rock." ;
+       rdfs:label "agent" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#CameraView
+:CameraView rdf:type owl:Class ;
+            rdfs:comment "A CameraView is the particular surface or portion of a wearer in a type image that was captured by the camera." ;
+            rdfs:label "camera view" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Describer
+:Describer rdf:type owl:Class ;
+           rdfs:comment "The Describer class should no longer be used; instead use the describer attribute and the wornBy attribute, that use the Person class." ;
+           rdfs:seeAlso :Person ;
+           owl:deprecated "true"^^xsd:boolean .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#DescriptionEvent
+:DescriptionEvent rdf:type owl:Class ;
+                  rdfs:subClassOf :Event ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :describer ;
+                                    owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Person
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :describerDate ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:dateTime
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :describerYear ;
+                                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:int
+                                  ] ;
+                  owl:disjointWith :VisibleGarmentEvent ;
+                  rdfs:comment "A DescriptionEvent is an event that led to the description of a certain taxon; this is the structured form of a citation such as \"Lemuria, 2026\"." ;
+                  rdfs:label "description event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Event
+:Event rdf:type owl:Class ;
+       rdfs:label "event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#FlatlayEvent
+:FlatlayEvent rdf:type owl:Class ;
+              rdfs:subClassOf :VisibleGarmentEvent ;
+              rdfs:comment "The garment is laid flat on a surface." ;
+              rdfs:label "flatlay event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#GarmentHangingEvent
+:GarmentHangingEvent rdf:type owl:Class ;
+                     rdfs:subClassOf :VisibleGarmentEvent ;
+                     rdfs:comment "The garment is displayed on a hanger or is hanging from a tree." ;
+                     rdfs:label "garment hanging event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#GarmentStatus
+:GarmentStatus rdf:type owl:Class ;
+               rdfs:comment "The progress of completion of a Garment." ;
+               rdfs:label "garment status" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Image
+:Image rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :descriptionEvent ;
+                         owl:allValuesFrom :DescriptionEvent
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :imgFor ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :ImageType
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :href ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:anyURI
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :imgProvider ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:string
+                       ] ;
+       rdfs:comment """An Image, not to be confused with ImageType, is a copy of an ImageType hosted by a specific entity. ImageTypes and Images are separate, in keeping with the principle of Lots of Copies Keep Stuff Safe (LOCKSS).
+
+- To denote a processed version of an image, use prov:wasDerivedFrom.""" ;
+       rdfs:label "image" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ImageProvider
+:ImageProvider rdf:type owl:Class ;
+               rdfs:subClassOf :Agent ;
+               rdfs:comment "An ImageProvider is a source that provides access to Images that ImageTypes point to. For example, Shopify's CDN, the Internet Archive, LCT-01 image storage infrastructure, and Zenodo." ;
+               rdfs:label "image provider" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ImageProviderPartyType
+:ImageProviderPartyType rdf:type owl:Class ;
+                        rdfs:comment "Whether an image provider is a first, second, or third party." ;
+                        rdfs:label "image provider party type" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ImageType
+:ImageType rdf:type owl:Class ;
+           rdfs:subClassOf :TaxonType ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :depictsEvent ;
+                             owl:allValuesFrom :VisibleGarmentEvent
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :descriptionEvent ;
+                             owl:allValuesFrom :DescriptionEvent
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :imgFor ;
+                             owl:allValuesFrom :Taxon
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :imgLocation ;
+                             owl:allValuesFrom :Image
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :photographedIn ;
+                             owl:allValuesFrom :ReflectiveSurface
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :imgHeight ;
+                             owl:allValuesFrom xsd:integer
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :imgWidth ;
+                             owl:allValuesFrom xsd:integer
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :imgIntegrity ;
+                             owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onDataRange xsd:string
+                           ] ;
+           owl:disjointWith :ImageTypeGroup ;
+           rdfs:comment "An ImageType is an image type, such as a holotype or paratype, that is used as evidence for the existence of a specific taxon. An ImageType contains multiple Image objects, which refer to copies of ImageTypes." ;
+           rdfs:label "image type" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ImageTypeGroup
+:ImageTypeGroup rdf:type owl:Class ;
+                rdfs:subClassOf :TaxonType ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasType ;
+                                  owl:allValuesFrom :ImageType
+                                ] ;
+                rdfs:comment "An ImageTypeGroup is a group of ImageTypes that look the \"same\"; for example, they have differing hash values, but look the same to a human. An example of an ImageTypeGroup would be one containing two ImageTypes with a RAW image file, and a JPG version uploaded publicly by the photographer who took that RAW." ;
+                rdfs:label "image type group" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#OnBodyFormEvent
+:OnBodyFormEvent rdf:type owl:Class ;
+                 rdfs:subClassOf :VisibleGarmentEvent ;
+                 rdfs:comment "The garment is on a humanoid shape, such as a dress form, mannequin, or actual human." ;
+                 rdfs:label "on body form event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#OnMannequinEvent
+:OnMannequinEvent rdf:type owl:Class ;
+                  rdfs:subClassOf :OnBodyFormEvent ;
+                  owl:disjointWith :WearEvent ;
+                  rdfs:comment "The garment is on a non-biological humanoid shape, such as a dressform or mannequin." ;
+                  rdfs:label "on mannequin event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Pattern
+:Pattern rdf:type owl:Class ;
+         owl:disjointWith :PatternView ;
+         rdfs:comment "A Pattern is a sewing pattern that may or may not correspond to a taxon. Even a monophyletic pattern-taxon mapping is not fully 1:1; hacks, new versions, and corrections can always cause taxonomic change." ;
+         rdfs:label "pattern" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#PatternView
+:PatternView rdf:type owl:Class ;
+             rdfs:comment "A PatternView represents a view, version, or option in a sewing pattern that consists of multiple garments." ;
+             rdfs:label "pattern view" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Person
+:Person rdf:type owl:Class ;
+        rdfs:subClassOf :Agent ;
+        rdfs:comment "A Person is a specific natural person, or identity under which a natural person exists. Without being excessively philosophical, virtually all Persons in the Taxonomy identify as members of *Homo sapiens*, and inhabit human bodies." ;
+        rdfs:label "person" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#PuddleOfReflectiveLiquid
+:PuddleOfReflectiveLiquid rdf:type owl:Class ;
+                          rdfs:subClassOf :ReflectiveSurface .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ReflectiveSurface
+:ReflectiveSurface rdf:type owl:Class ;
+                   rdfs:comment "A mirror, computer screen, or a puddle of water." ;
+                   rdfs:label "reflective surface" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Taxon
+:Taxon rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :describer ;
+                         owl:allValuesFrom :Person
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :descriptionEvent ;
+                         owl:allValuesFrom :DescriptionEvent
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasSynonym ;
+                         owl:allValuesFrom :Taxon
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :incertaeSedisRank ;
+                         owl:allValuesFrom :TaxonRank
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :madeFromPattern ;
+                         owl:allValuesFrom :Pattern
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :synonymOf ;
+                         owl:allValuesFrom :Taxon
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :typeTaxon ;
+                         owl:allValuesFrom :Taxon
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :rank ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :TaxonRank
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :holotype ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :ImageType
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :parent ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :Taxon
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :describerDate ;
+                         owl:someValuesFrom xsd:dateTime
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :describerAuthorityString ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onDataRange xsd:string
+                       ] ;
+       rdfs:comment "A Taxon is a set of garments or subtaxa that is treated as a singular unit for classification purposes." ;
+       rdfs:label "taxon" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#TaxonRank
+:TaxonRank rdf:type owl:Class ;
+           rdfs:comment "A TaxonRank is the nomenclatural rank that is assigned to a Taxon to indicate its place in the hierarchy." ;
+           rdfs:label "taxon rank" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#TaxonType
+:TaxonType rdf:type owl:Class ;
+           rdfs:comment "A TaxonType represents a type, a resource, whether digital or physical, that represents a taxon, and acts as evidence for its existence." ;
+           rdfs:label "taxon type" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#UnderConstructionEvent
+:UnderConstructionEvent rdf:type owl:Class ;
+                        rdfs:subClassOf :VisibleGarmentEvent ;
+                        rdfs:comment """An UnderConstructionEvent depicts an unfinished garment.
+
+Toiles/muslins are considered entirely separate taxa and should not be used as holotypes for their finished garments.""" ;
+                        rdfs:label "UnderConstructionEvent" ;
+                        owl:deprecated "Use a Flatlay, GarmentHanging, or OnBodyForm event instead of UnderConstruction. The fact that a garment is under construction is now defined by the object property garmentStatus and any individual of the class GarmentStatus." .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#VisibleGarmentEvent
+:VisibleGarmentEvent rdf:type owl:Class ;
+                     owl:equivalentClass [ rdf:type owl:Restriction ;
+                                           owl:onProperty :visibleTaxon ;
+                                           owl:allValuesFrom :Taxon
+                                         ] ;
+                     rdfs:subClassOf :Event ;
+                     rdfs:comment """A VisibleGarmentEvent occurs when a garment is visible in an image. This is a superclass of WearEvent; sometimes, photographs of garments do not show them being worn, but rather, they are flatlays, or hanging on trees.
+
+Yes, these events still belong in the lcwearev: namespace; semantically, the /wear/ part of the IRI is wrong, however practically, legacy.""" ;
+                     rdfs:label "visible garment event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#WearEvent
+:WearEvent rdf:type owl:Class ;
+           owl:equivalentClass [ rdf:type owl:Restriction ;
+                                 owl:onProperty :taxonWorn ;
+                                 owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Taxon
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :wornBy ;
+                                 owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Person
+                               ] ;
+           rdfs:subClassOf :OnBodyFormEvent ,
+                           [ rdf:type owl:Class ;
+                             owl:unionOf ( :ImageType
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty :hasType ;
+                                             owl:allValuesFrom :Taxon
+                                           ]
+                                         )
+                           ] ;
+           rdfs:comment "A specific instance of a taxon being worn on a biological humanoid shape (as in, an actual human). Distinguished from visibleTaxon in that the object of taxonWorn is being worn by the subject." ;
+           rdfs:label "wear event" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Complete
+:Complete rdf:type owl:NamedIndividual ,
+                   :GarmentStatus ;
+          rdfs:comment "The garment is complete." ;
+          rdfs:label "complete" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Destroyed
+:Destroyed rdf:type owl:NamedIndividual ,
+                    :GarmentStatus ;
+           rdfs:comment "The garment has been destroyed beyond wearability. (Please don't do this unnecessarily to a perfectly good physical holotype!)" ;
+           rdfs:label "destroyed" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Dorsal
+:Dorsal rdf:type owl:NamedIndividual ,
+                 :CameraView ;
+        rdfs:comment "Dorsal refers to the back of the body. Also known as posterior." ;
+        rdfs:label "dorsal" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#FirstParty
+:FirstParty rdf:type owl:NamedIndividual ,
+                     :ImageProviderPartyType ;
+            rdfs:label "first party" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#LeftLateral
+:LeftLateral rdf:type owl:NamedIndividual ,
+                      :CameraView ;
+             rdfs:comment "Left lateral refers to the side of the human body. Left is from the perspective of the wearer; if you were facing her directly, your right would be her left." ;
+             rdfs:label "left lateral" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Mirror
+:Mirror rdf:type owl:NamedIndividual ,
+                 :ReflectiveSurface ;
+        rdfs:label "mirror" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#PuddleOfReflectiveLiquid
+:PuddleOfReflectiveLiquid rdf:type owl:NamedIndividual ,
+                                   :ReflectiveSurface .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#PuddleOfWater
+:PuddleOfWater rdf:type owl:NamedIndividual ,
+                        :PuddleOfReflectiveLiquid ;
+               rdfs:label "puddle of water" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#RightLateral
+:RightLateral rdf:type owl:NamedIndividual ,
+                       :CameraView ;
+              rdfs:comment "Right lateral refers to the side of the human body. Right is from the perspective of the wearer; if you were facing her directly, your left would be her right." ;
+              rdfs:label "right lateral" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#SecondParty
+:SecondParty rdf:type owl:NamedIndividual ,
+                      :ImageProviderPartyType ;
+             rdfs:label "second party" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#ThirdParty
+:ThirdParty rdf:type owl:NamedIndividual ,
+                     :ImageProviderPartyType ;
+            rdfs:label "third party" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#UnderConstruction
+:UnderConstruction rdf:type owl:NamedIndividual ,
+                            :GarmentStatus ;
+                   rdfs:comment "The garment is under construction." ;
+                   rdfs:label "under construction" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Unknown
+:Unknown rdf:type owl:NamedIndividual ,
+                  :Agent ;
+         rdfs:comment "(unknown) is a special null value to indicate an unknown person." ;
+         rdfs:label "(unknown)" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Ventral
+:Ventral rdf:type owl:NamedIndividual ,
+                  :CameraView ;
+         rdfs:comment "Ventral refers to the front of the body. Also known as anterior." ;
+         rdfs:label "ventral" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Class
+lcrank:Class rdf:type owl:NamedIndividual ,
+                      :TaxonRank ;
+             :numericTaxonRank 70000 ;
+             rdfs:label "Class" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Domain
+lcrank:Domain rdf:type owl:NamedIndividual ,
+                       :TaxonRank ;
+              :numericTaxonRank 100000 ;
+              rdfs:label "Domain" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Epifamily
+lcrank:Epifamily rdf:type owl:NamedIndividual ,
+                          :TaxonRank ;
+                 :numericTaxonRank 50100 ;
+                 rdfs:label "Epifamily" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Family
+lcrank:Family rdf:type owl:NamedIndividual ,
+                       :TaxonRank ;
+              :numericTaxonRank 50000 ;
+              rdfs:label "Family" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Genus
+lcrank:Genus rdf:type owl:NamedIndividual ,
+                      :TaxonRank ;
+             :numericTaxonRank 40000 ;
+             rdfs:label "Genus" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Infraclass
+lcrank:Infraclass rdf:type owl:NamedIndividual ,
+                           :TaxonRank ;
+                  rdfs:label "Infraclass" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Infratribe
+lcrank:Infratribe rdf:type owl:NamedIndividual ,
+                           :TaxonRank ;
+                  rdfs:label "Infratribe" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Kingdom
+lcrank:Kingdom rdf:type owl:NamedIndividual ,
+                        :TaxonRank ;
+               :numericTaxonRank 90000 ;
+               rdfs:label "Kingdom" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Order
+lcrank:Order rdf:type owl:NamedIndividual ,
+                      :TaxonRank ;
+             :numericTaxonRank 60000 ;
+             rdfs:label "Order" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Phylum
+lcrank:Phylum rdf:type owl:NamedIndividual ,
+                       :TaxonRank ;
+              :numericTaxonRank 80000 ;
+              rdfs:comment """We use \"phylum\" as opposed to \"division\", as the LCT-01 uses the eight major ranks in their zoological sense, alongside the infrageneric ranks in their botanical sense.
+
+(If you are trying to use the LHS for biological taxonomy, you really should use Darwin Core instead.)""" ;
+              rdfs:label "Phylum" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Species
+lcrank:Species rdf:type owl:NamedIndividual ,
+                        :TaxonRank ;
+               :numericTaxonRank 20000 ;
+               rdfs:label "Species" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subclass
+lcrank:Subclass rdf:type owl:NamedIndividual ,
+                         :TaxonRank ;
+                :numericTaxonRank 69900 ;
+                rdfs:label "Subclass" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subfamily
+lcrank:Subfamily rdf:type owl:NamedIndividual ,
+                          :TaxonRank ;
+                 :numericTaxonRank 49900 ;
+                 rdfs:label "Subfamily" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subgenus
+lcrank:Subgenus rdf:type owl:NamedIndividual ,
+                         :TaxonRank ;
+                :numericTaxonRank 39500 ;
+                rdfs:label "Subgenus" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subkingdom
+lcrank:Subkingdom rdf:type owl:NamedIndividual ,
+                           :TaxonRank ;
+                  :numericTaxonRank 89900 ;
+                  rdfs:label "Subkingdom" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Suborder
+lcrank:Suborder rdf:type owl:NamedIndividual ,
+                         :TaxonRank ;
+                :numericTaxonRank 59900 ;
+                rdfs:label "Suborder" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subphylum
+lcrank:Subphylum rdf:type owl:NamedIndividual ,
+                          :TaxonRank ;
+                 :numericTaxonRank 79900 ;
+                 rdfs:label "Subphylum" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Subtribe
+lcrank:Subtribe rdf:type owl:NamedIndividual ,
+                         :TaxonRank ;
+                :numericTaxonRank 47900 ;
+                rdfs:label "Subtribe" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Superfamily
+lcrank:Superfamily rdf:type owl:NamedIndividual ,
+                            :TaxonRank ;
+                   :numericTaxonRank 51000 ;
+                   rdfs:label "Superfamily" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Superorder
+lcrank:Superorder rdf:type owl:NamedIndividual ,
+                           :TaxonRank ;
+                  :numericTaxonRank 61000 ;
+                  rdfs:label "Superorder" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Tribe
+lcrank:Tribe rdf:type owl:NamedIndividual ,
+                      :TaxonRank ;
+             :numericTaxonRank 48000 ;
+             rdfs:label "Tribe" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/UnrankedClade
+lcrank:UnrankedClade rdf:type owl:NamedIndividual ,
+                              :TaxonRank ;
+                     :numericTaxonRank -1 ;
+                     rdfs:comment "An unranked clade. Put this whereever you want." ;
+                     rdfs:label "Clade" .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+:PuddleOfReflectiveLiquid rdfs:label "puddle of reflective liquid" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Agent
+                :CameraView
+                :Event
+                :GarmentStatus
+                :Image
+                :ImageProviderPartyType
+                :Pattern
+                :PatternView
+                :ReflectiveSurface
+                :Taxon
+                :TaxonRank
+                :TaxonType
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Agent
+                :CameraView
+                :Event
+                :Image
+                :Pattern
+                :Taxon
+                :TaxonRank
+                :TaxonType
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :FlatlayEvent
+                :GarmentHangingEvent
+                :OnBodyFormEvent
+                :UnderConstructionEvent
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
