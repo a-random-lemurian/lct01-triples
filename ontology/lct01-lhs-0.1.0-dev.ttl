@@ -202,7 +202,7 @@ Pending edgecases: Cases where the Linnean ranks are deliberately eschewed (e.g.
               rdfs:domain :WearEvent ;
               rdfs:range :Agent ;
               rdfs:comment "Indicates that the wearer is modelling the garment in an official capacity for an Agent with the intent to exhibit the garment. For example, a model wearing a dress at a photoshoot by a company for their new collection would warrant \"modf.\" for the model. However, a person wearing a specific garment in a workplace, in compliance with the dress code, and involved in job duties that do not involve the garment itself directly, would not warrant \"modf.\"." ;
-              rdfs:label "modelling for (modf.)" .
+              rdfs:label "modelling for (modf.)"@en .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#parent
