@@ -901,6 +901,18 @@ Yes, these events still belong in the lcwearev: namespace; semantically, the /we
          rdfs:label "ventral" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org
+<https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> rdf:type owl:NamedIndividual ,
+                                                                          :ImageProvider ;
+                                                                 rdfs:comment "The Internet Archive."@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/threadloop.app
+<https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/threadloop.app> rdf:type owl:NamedIndividual ,
+                                                                             :ImageProvider ;
+                                                                    rdfs:comment "Threadloop (formerly Backstitch) is a Norwegian sewing project management website and social platform operated by Guro and Endre."@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/Class
 lcrank:Class rdf:type owl:NamedIndividual ,
                       :TaxonRank ;
