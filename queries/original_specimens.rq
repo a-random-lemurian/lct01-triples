@@ -1,0 +1,22 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> 
+PREFIX lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> 
+PREFIX owl: <http://www.w3.org/2002/07/owl#> 
+PREFIX xml: <http://www.w3.org/XML/1998/namespace> 
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
+PREFIX lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> 
+PREFIX lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> 
+PREFIX lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+
+SELECT ?sub ?rank ?holo ?href WHERE {
+  ?sub rdf:type lhs:Taxon .
+  ?sub lhs:rank ?rank .
+  ?sub lhs:holotype ?holo .
+  ?holo lhs:imgLocation ?holoLoc .
+  ?holoLoc lhs:imgProvider "orig" .
+  ?holoLoc lhs:href ?href .
+
+  #lhs:parent lctax:Julietta .
+}

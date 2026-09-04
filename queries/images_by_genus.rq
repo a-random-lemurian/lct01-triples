@@ -1,0 +1,24 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> 
+prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> 
+prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> 
+prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> 
+prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> 
+prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> 
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+
+SELECT ?genusLabel (COUNT(?label) AS ?c) WHERE {
+  ?sub   rdf:type lhs:ImageType ;
+         lhs:depictsEvent ?ev .
+
+  ?ev    lhs:taxonWorn ?taxon .
+  
+  ?taxon lhs:rank lcrank:Species ;
+         lhs:parent* ?genus ;
+         rdfs:label ?label .
+
+  ?genus lhs:rank lcrank:Genus ;
+         rdfs:label ?genusLabel.
+
+} GROUP BY ?genusLabel
