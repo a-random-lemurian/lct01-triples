@@ -44,6 +44,24 @@ owl:sameAs rdf:type owl:AnnotationProperty .
 <http://www.w3.org/ns/prov#wasDerivedFrom> rdf:type owl:ObjectProperty .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#assistanceRole
+:assistanceRole rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :AuxiliaryHandlingEvent ;
+                rdfs:range :AssistanceType ;
+                rdfs:comment "assistanceRole models the type of assistance that was given during an AuxiliaryHandlingEvent."@en ;
+                rdfs:label "assistance role"@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#assisting
+:assisting rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           rdfs:domain :AuxiliaryHandlingEvent ;
+           rdfs:range :Agent ;
+           rdfs:comment "Used on an AuxiliaryHandlingEvent to indicate who was being assisted during the aforementioned event."@en ;
+           rdfs:label "assisting"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#copyrightHolder
 :copyrightHolder rdf:type owl:ObjectProperty ;
                  rdfs:domain [ rdf:type owl:Class ;
@@ -102,6 +120,8 @@ This can be used with the Foundational Model of Anatomy.""" ;
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#handledBy
 :handledBy rdf:type owl:ObjectProperty ;
+           rdfs:domain :AuxiliaryHandlingEvent ,
+                       :VisibleGarmentEvent ;
            rdfs:range :Agent ;
            rdfs:comment """handledBy indicates the agent, if any, responsible for having caused a VisibleGarmentEvent.
 
@@ -111,6 +131,13 @@ This property is meant more for other types of events; for example, a photograph
 
 For the photographer themselves, use either copyrightHolder or a Dublin Core author term.""" ;
            rdfs:label "handled by" .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource :handledBy ;
+   owl:annotatedProperty rdfs:domain ;
+   owl:annotatedTarget :AuxiliaryHandlingEvent ;
+   rdfs:comment "When handledBy is used on an auxiliary handling event, it represents the Agent that assisted the object Agent of :assisting in handling the garment in some way."@en
+ ] .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#hasSynonym
@@ -172,6 +199,14 @@ Pending edgecases: Cases where the Linnean ranks are deliberately eschewed (e.g.
                    rdfs:label "incertae sedis rank" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#involvedAssistance
+:involvedAssistance rdf:type owl:ObjectProperty ;
+                    rdfs:domain :WearEvent ;
+                    rdfs:range :AssistanceType ;
+                    rdfs:comment "An AuxiliaryHandlingEvent that took place during a WearEvent." ;
+                    rdfs:label "involved assistance"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#isRootTaxon
 :isRootTaxon rdf:type owl:ObjectProperty ;
              owl:propertyDisjointWith :parent ;
@@ -208,7 +243,8 @@ Pending edgecases: Cases where the Linnean ranks are deliberately eschewed (e.g.
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#parent
 :parent rdf:type owl:ObjectProperty ,
                  owl:AsymmetricProperty ,
-                 owl:IrreflexiveProperty .
+                 owl:IrreflexiveProperty ;
+        rdfs:label "parent" .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#partOfGroup
@@ -489,6 +525,33 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
        rdfs:label "agent" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#AssistanceType
+:AssistanceType rdf:type owl:Class ;
+                rdfs:comment "A type of assistance given by an assistant to an assisted person in the handling of a garment."@en ;
+                rdfs:label "assistance type"@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#AuxiliaryHandlingEvent
+:AuxiliaryHandlingEvent rdf:type owl:Class ;
+                        owl:equivalentClass [ rdf:type owl:Restriction ;
+                                              owl:onProperty :assistanceRole ;
+                                              owl:someValuesFrom :AssistanceType
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :assisting ;
+                                              owl:someValuesFrom :Agent
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty :handledBy ;
+                                              owl:someValuesFrom :Agent
+                                            ] ;
+                        rdfs:subClassOf :Event ;
+                        rdfs:comment """An AuxilliaryHandlingEvent is an instance of a person assisting another in handling a garment. For example, a set of assistants may be holding up the distal end of a wedding dress train to prevent it dragging across the dirt on the ground.
+
+(not sure about this yet...)"""@en ;
+                        rdfs:label "auxiliary handling event"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#CameraView
 :CameraView rdf:type owl:Class ;
             rdfs:comment "A CameraView is the particular surface or portion of a wearer in a type image that was captured by the camera." ;
@@ -555,6 +618,11 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
        rdfs:subClassOf [ rdf:type owl:Restriction ;
                          owl:onProperty :descriptionEvent ;
                          owl:allValuesFrom :DescriptionEvent
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :imageProviderTerm ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :ImageProvider
                        ] ,
                        [ rdf:type owl:Restriction ;
                          owl:onProperty :imgFor ;
@@ -655,6 +723,20 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
                   owl:disjointWith :WearEvent ;
                   rdfs:comment "The garment is on a non-biological humanoid shape, such as a dressform or mannequin." ;
                   rdfs:label "on mannequin event" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Outfit
+:Outfit rdf:type owl:Class ;
+        owl:disjointWith :Taxon ;
+        rdfs:comment "An Outfit is a set of multiple garments treated as one cohesive unit."@en ;
+        rdfs:label "outfit"@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource :Outfit ;
+   owl:annotatedProperty owl:disjointWith ;
+   owl:annotatedTarget :Taxon ;
+   rdfs:comment "The outfit&ndash;garment&ndash;taxon distinction arises here again; an ''outfit'' consists of multiple ''garments'' worn as one cohesive unit, a ''garment'' is a unit of physically discrete clothing such as a shirt, suit, or blazer, and a ''taxon'' is an arbitrary grouping of either a garment or an outfit, or of multiple ''taxa'', according to the circumscription and taxonomic judgement of an author."@en
+ ] .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#Pattern
@@ -1072,6 +1154,10 @@ lcrank:UnrankedClade rdf:type owl:NamedIndividual ,
 #################################################################
 #    Annotations
 #################################################################
+
+:Person rdfs:comment "A Person is a specific natural person, or identity under which a natural person exists. Without being excessively philosophical, virtually all Persons in the Taxonomy identify as members of *Homo sapiens*, and inhabit human bodies." ;
+        rdfs:label "person" .
+
 
 :PuddleOfReflectiveLiquid rdfs:label "puddle of reflective liquid" .
 
