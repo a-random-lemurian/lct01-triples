@@ -102,6 +102,14 @@ This should only apply to Images and Patterns.""" ;
                   rdfs:label "description event" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#exposedSide
+:exposedSide rdf:type owl:ObjectProperty ;
+             rdfs:domain :VisibleGarmentEvent ;
+             rdfs:range :FabricSide ;
+             rdfs:comment "The side of fabric predominantly exposed."@en ;
+             rdfs:label "exposed side"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#garmentStatus
 :garmentStatus rdf:type owl:ObjectProperty ;
                rdfs:subPropertyOf owl:topObjectProperty ;
@@ -593,6 +601,12 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
        rdfs:label "event" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#FabricSide
+:FabricSide rdf:type owl:Class ;
+            rdfs:comment "Either the wrong (interior) or right (exterior) side of fabric."@en ;
+            rdfs:label "fabric side"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#FlatlayEvent
 :FlatlayEvent rdf:type owl:Class ;
               rdfs:subClassOf :VisibleGarmentEvent ;
@@ -662,6 +676,11 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
 :ImageType rdf:type owl:Class ;
            rdfs:subClassOf :TaxonType ,
                            [ rdf:type owl:Restriction ;
+                             owl:onProperty :photographedIn ;
+                             owl:someValuesFrom :Location
+                           ] ,
+                           _:genid20 ,
+                           [ rdf:type owl:Restriction ;
                              owl:onProperty :depictsEvent ;
                              owl:allValuesFrom :VisibleGarmentEvent
                            ] ,
@@ -676,10 +695,6 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
                            [ rdf:type owl:Restriction ;
                              owl:onProperty :imgLocation ;
                              owl:allValuesFrom :Image
-                           ] ,
-                           [ rdf:type owl:Restriction ;
-                             owl:onProperty :photographedIn ;
-                             owl:allValuesFrom :ReflectiveSurface
                            ] ,
                            [ rdf:type owl:Restriction ;
                              owl:onProperty :imgHeight ;
@@ -698,6 +713,17 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
            rdfs:comment "An ImageType is an image type, such as a holotype or paratype, that is used as evidence for the existence of a specific taxon. An ImageType contains multiple Image objects, which refer to copies of ImageTypes." ;
            rdfs:label "image type" .
 
+_:genid20 rdf:type owl:Restriction ;
+           owl:onProperty :photographedIn ;
+           owl:someValuesFrom :ReflectiveSurface .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource :ImageType ;
+   owl:annotatedProperty rdfs:subClassOf ;
+   owl:annotatedTarget _:genid20 ;
+   rdfs:comment ""@en
+ ] .
+
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#ImageTypeGroup
 :ImageTypeGroup rdf:type owl:Class ;
@@ -708,6 +734,13 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
                                 ] ;
                 rdfs:comment "An ImageTypeGroup is a group of ImageTypes that look the \"same\"; for example, they have differing hash values, but look the same to a human. An example of an ImageTypeGroup would be one containing two ImageTypes with a RAW image file, and a JPG version uploaded publicly by the photographer who took that RAW." ;
                 rdfs:label "image type group" .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#Location
+:Location rdf:type owl:Class ;
+          rdfs:comment "Defines a generic location. This is deliberately kept vague in the LCT-01 Holotype Standard as it is meant to be mapped to other ontologies."@en ;
+          rdfs:label "location"@en ;
+          owl:sameAs <https://schema.org/location> .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#OnBodyFormEvent
@@ -983,6 +1016,18 @@ Yes, these events still belong in the lcwearev: namespace; semantically, the /we
          rdfs:label "ventral" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#exterior
+:exterior rdf:type owl:NamedIndividual ;
+          rdfs:comment "Also known as the \"right side\"; \"exterior\" is the LCT-01 term for the side of fabric that is intended to face the atmosphere, or away from the wearer's skin."@en ;
+          rdfs:label "exterior"@en .
+
+
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#interior
+:interior rdf:type owl:NamedIndividual ;
+          rdfs:comment "Also known as the \"wrong side\". \"interior\" is the LCT-01 term for the side of fabric that is meant to face the wearer's skin."@en ;
+          rdfs:label "interior"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org
 <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> rdf:type owl:NamedIndividual ,
                                                                           :ImageProvider ;
@@ -1154,10 +1199,6 @@ lcrank:UnrankedClade rdf:type owl:NamedIndividual ,
 #################################################################
 #    Annotations
 #################################################################
-
-:Person rdfs:comment "A Person is a specific natural person, or identity under which a natural person exists. Without being excessively philosophical, virtually all Persons in the Taxonomy identify as members of *Homo sapiens*, and inhabit human bodies." ;
-        rdfs:label "person" .
-
 
 :PuddleOfReflectiveLiquid rdfs:label "puddle of reflective liquid" .
 
