@@ -62,6 +62,16 @@ owl:sameAs rdf:type owl:AnnotationProperty .
            rdfs:label "assisting"@en .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#classifiedAs
+:classifiedAs rdf:type owl:ObjectProperty ;
+              owl:inverseOf :madeFromPattern ,
+                            :madeFromPatternView ;
+              rdfs:domain :Pattern ,
+                          :PatternView ;
+              rdfs:range :Taxon ;
+              rdfs:label "classified as"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#copyrightHolder
 :copyrightHolder rdf:type owl:ObjectProperty ;
                  rdfs:domain [ rdf:type owl:Class ;
@@ -100,14 +110,6 @@ This should only apply to Images and Patterns.""" ;
                   rdfs:range :DescriptionEvent ;
                   rdfs:comment "The description event that resulted in the designation of a Taxon." ;
                   rdfs:label "description event" .
-
-
-###  https://lct01.lemuria.ph/rdf/lct01/lhs#exposedSide
-:exposedSide rdf:type owl:ObjectProperty ;
-             rdfs:domain :VisibleGarmentEvent ;
-             rdfs:range :FabricSide ;
-             rdfs:comment "The side of fabric predominantly exposed."@en ;
-             rdfs:label "exposed side"@en .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#garmentStatus
@@ -169,7 +171,9 @@ For the photographer themselves, use either copyrightHolder or a Dublin Core aut
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#holotype
 :holotype rdf:type owl:ObjectProperty ;
-          rdfs:subPropertyOf :hasType .
+          rdfs:subPropertyOf :hasType ;
+          rdfs:comment "In LCT-01 usage, the holotype is often the image considered the \"most important\"."@en ;
+          rdfs:label "holotype"@en .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#imageProviderParty
@@ -319,6 +323,14 @@ Credit to the original wearer is stored in the events the taxon type describe; t
            rdfs:label "type taxon" .
 
 
+###  https://lct01.lemuria.ph/rdf/lct01/lhs#visibleSide
+:visibleSide rdf:type owl:ObjectProperty ;
+             rdfs:domain :VisibleGarmentEvent ;
+             rdfs:range :FabricSide ;
+             rdfs:comment "The side of fabric predominantly visible."@en ;
+             rdfs:label "visible side"@en .
+
+
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#visibleTaxon
 :visibleTaxon rdf:type owl:ObjectProperty ;
               rdfs:comment "A taxon visible in an image. This is the generalization of :taxonWorn, used for an VisibleGarmentEvent; e.g. when a dress is shown as a flatlay." ;
@@ -425,7 +437,10 @@ wornBy is not functional because of those Get Along shirts.""" ;
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgIntegrity
 :imgIntegrity rdf:type owl:DatatypeProperty ;
-              rdfs:label "image integrity" .
+              rdfs:comment """imgIntegrity consists of cryptographic hash function digest values of the format ALGORITHM:HASH where ALGORITHM is the hash algorithm in lowercase, like sha256, or blake3, while HASH is the hex/base16-encoded hash value.
+
+Data producers SHOULD strongly consider using cryptographic hash values. MD5 SHOULD NOT be used."""@en ;
+              rdfs:label "image integrity"@en .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#imgProvider
@@ -522,10 +537,6 @@ An example of such a blob ID is \"dj6po9ic5e2pqydyx6pyjaqpcb8q\" from the URL: <
 #################################################################
 #    Classes
 #################################################################
-
-###  http://schema.org/Person
-<http://schema.org/Person> rdf:type owl:Class .
-
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#Agent
 :Agent rdf:type owl:Class ;
@@ -774,13 +785,29 @@ _:genid20 rdf:type owl:Restriction ;
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#Pattern
 :Pattern rdf:type owl:Class ;
+         owl:equivalentClass _:genid31 ;
          owl:disjointWith :PatternView ;
          rdfs:comment "A Pattern is a sewing pattern that may or may not correspond to a taxon. Even a monophyletic pattern-taxon mapping is not fully 1:1; hacks, new versions, and corrections can always cause taxonomic change." ;
          rdfs:label "pattern" .
 
+_:genid31 rdf:type owl:Restriction ;
+           owl:onProperty :classifiedAs ;
+           owl:someValuesFrom :Taxon .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource :Pattern ;
+   owl:annotatedProperty owl:equivalentClass ;
+   owl:annotatedTarget _:genid31 ;
+   rdfs:comment "Conveys a taxon whose definition overlaps with that of 'garments made from this pattern'."@en
+ ] .
+
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#PatternView
 :PatternView rdf:type owl:Class ;
+             owl:equivalentClass [ rdf:type owl:Restriction ;
+                                   owl:onProperty :classifiedAs ;
+                                   owl:someValuesFrom :Taxon
+                                 ] ;
              rdfs:comment "A PatternView represents a view, version, or option in a sewing pattern that consists of multiple garments." ;
              rdfs:label "pattern view" .
 
@@ -788,8 +815,9 @@ _:genid20 rdf:type owl:Restriction ;
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#Person
 :Person rdf:type owl:Class ;
         rdfs:subClassOf :Agent ;
-        rdfs:comment "A Person is a specific natural person, or identity under which a natural person exists. Without being excessively philosophical, virtually all Persons in the Taxonomy identify as members of *Homo sapiens*, and inhabit human bodies." ;
-        rdfs:label "person" .
+        rdfs:comment "A Person is a specific natural person, or identity under which a natural person exists. Without being excessively philosophical, virtually all Persons in the Taxonomy identify as members of *Homo sapiens*, and inhabit human bodies."@en ;
+        rdfs:label "person"@en ;
+        owl:sameAs <https://schema.org/Person> .
 
 
 ###  https://lct01.lemuria.ph/rdf/lct01/lhs#PuddleOfReflectiveLiquid
