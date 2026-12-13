@@ -1,0 +1,542 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dctype: <http://purl.org/dc/dcmitype/> .
+@prefix foaf: <https://xmlns.com/foaf/0.1/> .
+@prefix lcdescev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/desc/> .
+@prefix lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/> .
+@prefix lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/> .
+@prefix lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/> .
+@prefix lcwearev: <https://lct01.lemuria.ph/rdf/lct01/lhs/event/wear/> .
+@prefix lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/> .
+@prefix lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#> .
+@prefix lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lcdescev:c316578f89a5354a2f34d7fe3ab84ab280fd37f71f08d857a2c636a2f3e8479b
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:db333b839e9bad124351ccb83c48557fb11368e6aae0e995267bf74c2c1f6f6d
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcdescev:ea26e6acc508e31de0bac38dd9983c8f0e5ee1f284553dc0b015cdcf56051f55
+	a lhs:DescriptionEvent ;
+	lhs:describer <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lcwearev:s2_wear_0281f5088e8a1ee81ae526c3a90f0aafb575013e88b376c8fb6c74eb81e8e463
+	a lhs:WearEvent ;
+	lhs:garmentStatus lhs:Complete ;
+	lhs:taxonWorn lctax:Liberashira_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_0293a986daae0015695e04637b9fda0768850dd8dc46b311d038644261ca0051
+	a lhs:WearEvent ;
+	lhs:garmentStatus lhs:Complete ;
+	lhs:taxonWorn lctax:Liberashira_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_12cfb06ee859d8fb994748440802a28b17d2ecebb6f55bded357b3dd2f0ccb4e
+	a lhs:VisibleGarmentEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_4fa92200b7c84259caea30c3a35f643cf9bed1adbb9380dd8d18cd589be9c8b6
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_79fc7715cf6b313675b83deee78ae8d08b4cd8bb6fbf333bf91f89fb863970dd
+	a lhs:GarmentHangingEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_812c197460f2dad44b85d9ab94912ee6bd5bac9b5013ed302c25cfe9c4319228
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_96a5de24f81a62c95920c3cb662daf438e0910f9f90ababd095ebf7bb715caab
+	a lhs:WearEvent ;
+	lhs:garmentStatus lhs:Complete ;
+	lhs:taxonWorn lctax:Liberashira_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_9cde5052d9dac646998ced7471b152506f92b36b7dd9751d874d6d051da20b96
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_df44d9439b658d1b5ca0d35ee72ad039cb3e6ffd4cb66ad993058c0d32fc580d
+	a lhs:WearEvent ;
+	lhs:garmentStatus lhs:Complete ;
+	lhs:taxonWorn lctax:Liberashira_evae ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lcwearev:s2_wear_ebea03d5d733fab6552adb55ac21ed281659c21a4c93c5f3d71690270e3a92a6
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_eeef2d1f111d8225f6d07b8408fbb0db7c30a90f5ae1630044a6abd0d57260d5
+	a lhs:FlatlayEvent ;
+	lhs:visibleTaxon lctax:Liberashira_evae ;
+	.
+
+lcwearev:s2_wear_fce733f05b63969b3221ede2ecdcdbbe6b9d81106364dcb1059266a747c3d3dd
+	a lhs:WearEvent ;
+	lhs:garmentStatus lhs:Complete ;
+	lhs:taxonWorn lctax:Liberashira_evae_f_umerostenta ;
+	lhs:wearerPose lhs:Ventral ;
+	lhs:wornBy lcperson:Kate_Eva ;
+	.
+
+lhimg:s2_0cdcea0c893e2f2985e9f09167fc8bb4a2119102620bc64a905f993cf9181e85
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155337/https://kateevadesigns.com/wp-content/uploads/2020/09/img_7894.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.7894 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_0f120c8bda79d458325d07e9d4142687de3ac14b3143cd6fb85ea969d62ee4f0
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155537/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8005.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8005 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_29882ed473db3aa7cc0efeaf151a425529830b96cae88cb81763d11589add75e
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8757.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8757 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_3c15b446f981932f5302a90593bbffc4831212d8545718ca59a486b601bac38d
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260910155438/https://kateevadesigns.com/wp-content/uploads/2020/09/img_7999.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.7999 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_49e681f5a34b6e2e0e58a4c5d90ef244dfa67203603f997939ed7e842712710e
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155406/https://kateevadesigns.com/wp-content/uploads/2020/09/img_7997.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.7997 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_6ca62860fd65181a801c5bb60f1cb6f0230b075272d84c4c8ac53c6394bce280
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_7860.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.7860 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_6ee2840ae8faf44c6035cba4fc8ef6138a1ca79f76529a0198a08b3f16b5e954
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155649/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8126.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8126 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_70db9cfaba87bbb550142dff6a2a91b8832772f2b1efd28a2cd855e673a88147
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8126.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8126 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_7345761dd72912e1b3ab9cae5cfa4b6b8390466cdf1a6972f2f0ff4e8006f7ce
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_7894.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.7894 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_8289a8397d523b9f50765e5cb6fbc1d28c8a868a63fc1d9a65ccaa6b537e3aef
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_4665.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.4665 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_82b943259d6bf91b78de7fe49d7b3ed8bb1693dc736c8e9171c616ed34260116
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8004.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8004 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_83399011f234baeb24269b8b593f292e052399c0b4b030f54619046f4edbb798
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8005.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8005 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_86c2d50c56e71c42f60b4af696e4925427564f3682a2858e6e6d3d6bc87bff1c
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8109.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8109 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_9affe8504ec1db027f2a416075921bb2619c5de51f86905f63ee78627b1b97eb
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_8758.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.8758 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_9b45330f53db6099cb67fc80659e00c1b2688c487dfaab10cdcb54de395c009f
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_7893.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.7893 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_9e51d94aa357359e9a4b90b8a1a14f238a84b4b11b82f4f964289b8c6e6130fc
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155207/https://kateevadesigns.com/wp-content/uploads/2020/09/img_7893.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.7893 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_a176fc76f78edd7736ebce619b7badb9addbb3a928f206f03e0b291475b50e52
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155508/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8004.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8004 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_b0c11ca9e3112f95f07c60092477a02f58dfe673b84187ba385c5aa730d370eb
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_7999.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.7999 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_c4d0fb714de38a38ffd5743d75da1c86f3f3b00c3f67ad2e7a1a8e552b058e5f
+	a lhs:Image ;
+	lhs:href "https://kateevadesigns.com/wp-content/uploads/2020/09/img_7997.jpg"^^xsd:string ;
+	lhs:imgFor lhtype:Eva_2020.48320.7997 ;
+	lhs:imgProvider "orig"^^xsd:string ;
+	.
+
+lhimg:s2_e3c4ff8d345d488c7129e51f4e1a99bbf11d20362d28f25fc38f3abcb090f27a
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155607/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8109.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8109 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_f3971e5f81598fcdd19c0fed2c0624f6da35c184d63ac9497a5ef4d4562d76e9
+	a lhs:Image ;
+	lhs:href "https://web.archive.org/web/20260910155851/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8758.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8758 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_f4abdd84dc76807512f8b751d29ad03c20ea6ee6727e5e18dee49347342cb618
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155105/https://kateevadesigns.com/wp-content/uploads/2020/09/img_4665.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.4665 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_fa78a874b2531329ce6e5e6dcd301d230464e1fd9f3daedf78511439e447c9a9
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155135/https://kateevadesigns.com/wp-content/uploads/2020/09/img_7860.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.7860 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lhimg:s2_fe922d5fff651825a31c13e31413a67fcab32bed768e6e400298d907655d1116
+	a lhs:Image ;
+	lhs:href "http://web.archive.org/web/20260910155719/https://kateevadesigns.com/wp-content/uploads/2020/09/img_8757.jpg"^^xsd:string ;
+	lhs:imageProviderParty lhs:ThirdParty ;
+	lhs:imgFor lhtype:Eva_2020.48320.8757 ;
+	lhs:imgProvider "ia"^^xsd:string ;
+	lhs:imgProviderTerm <https://lct01.lemuria.ph/rdf/lct01/lhs/imgProvider/archive.org> ;
+	.
+
+lctax:Liberashira
+	a lhs:Taxon ;
+	rdfs:label "Liberashira"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:ea26e6acc508e31de0bac38dd9983c8f0e5ee1f284553dc0b015cdcf56051f55 ;
+	lhs:parent lctax:null ;
+	lhs:rank lcrank:Genus ;
+	.
+
+lctax:Liberashira_evae
+	a lhs:Taxon ;
+	rdfs:label "Liberashira evae"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:db333b839e9bad124351ccb83c48557fb11368e6aae0e995267bf74c2c1f6f6d ;
+	lhs:holotype lhtype:Eva_2020.48320.8109 ;
+	lhs:parent lctax:Liberashira ;
+	lhs:rank lcrank:species ;
+	.
+
+lctax:Liberashira_evae_f_umerostenta
+	a lhs:Taxon ;
+	rdfs:label "Liberashira evae f. umerostenta"^^xsd:string ;
+	lhs:descriptionEvent lcdescev:c316578f89a5354a2f34d7fe3ab84ab280fd37f71f08d857a2c636a2f3e8479b ;
+	lhs:parent lctax:Liberashira_evae ;
+	lhs:rank lcrank:Form ;
+	.
+
+lhtype:Eva_2020.48320.4665
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.4665"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_df44d9439b658d1b5ca0d35ee72ad039cb3e6ffd4cb66ad993058c0d32fc580d ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:6b6adf207a1342d621baae96322b3bfc9d555aee73e473337fa6d5cda418a021"^^xsd:string ,
+		"sha256:8cb3633907be5c689d68c6b1c99fd01cc773d4b61f11648a4e05b7cc6c5925f4"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_8289a8397d523b9f50765e5cb6fbc1d28c8a868a63fc1d9a65ccaa6b537e3aef ,
+		lhimg:s2_f4abdd84dc76807512f8b751d29ad03c20ea6ee6727e5e18dee49347342cb618
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.7860
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.7860"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_eeef2d1f111d8225f6d07b8408fbb0db7c30a90f5ae1630044a6abd0d57260d5 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:e6255c4a802ffc857ba09dc23874f3415767dacdda092e2ce6eb131fe68c6400"^^xsd:string ,
+		"sha256:af1a07b79b6b45ed04fd42db87c16b79df68ec34cc401cc069de797a6a9617c5"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_6ca62860fd65181a801c5bb60f1cb6f0230b075272d84c4c8ac53c6394bce280 ,
+		lhimg:s2_fa78a874b2531329ce6e5e6dcd301d230464e1fd9f3daedf78511439e447c9a9
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.7893
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.7893"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_12cfb06ee859d8fb994748440802a28b17d2ecebb6f55bded357b3dd2f0ccb4e ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:253b9e82088e57a221ed5683b7e6dbf438590596aabc7af1bbafe508b07a6821"^^xsd:string ,
+		"sha256:29748f0f30c3b983ae91d77ad9c36381b3ce7021fca67d1107806e47ffd439de"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_9b45330f53db6099cb67fc80659e00c1b2688c487dfaab10cdcb54de395c009f ,
+		lhimg:s2_9e51d94aa357359e9a4b90b8a1a14f238a84b4b11b82f4f964289b8c6e6130fc
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.7894
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.7894"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_812c197460f2dad44b85d9ab94912ee6bd5bac9b5013ed302c25cfe9c4319228 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:d3e54f64431c5f40d692ee4c8738742004ed5958b6c3e57921c4cb8342d664a7"^^xsd:string ,
+		"sha256:532839c28bd257dd576662843fb29ff516c4c724a12f81a9f159c3b50182ab6b"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_0cdcea0c893e2f2985e9f09167fc8bb4a2119102620bc64a905f993cf9181e85 ,
+		lhimg:s2_7345761dd72912e1b3ab9cae5cfa4b6b8390466cdf1a6972f2f0ff4e8006f7ce
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.7997
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.7997"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_9cde5052d9dac646998ced7471b152506f92b36b7dd9751d874d6d051da20b96 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:333e5cd73567ccbfebd598348744a143a86f07413f5fcad4aaa72b74b9f44fce"^^xsd:string ,
+		"sha256:03291deeadbbb6b14c8b8590644ca3d0ad8c507a9fb7e921e5f62c571b889957"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_49e681f5a34b6e2e0e58a4c5d90ef244dfa67203603f997939ed7e842712710e ,
+		lhimg:s2_c4d0fb714de38a38ffd5743d75da1c86f3f3b00c3f67ad2e7a1a8e552b058e5f
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.7999
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.7999"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_ebea03d5d733fab6552adb55ac21ed281659c21a4c93c5f3d71690270e3a92a6 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:598250e3d3ef28c61bb47f01d416e360430f03a4a3dec1e6d02ad19343033acc"^^xsd:string ,
+		"sha256:0069b1f213437d202ac8ab9a5a6bb008e3abac330af984d7fb0230a06cc16b3d"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_3c15b446f981932f5302a90593bbffc4831212d8545718ca59a486b601bac38d ,
+		lhimg:s2_b0c11ca9e3112f95f07c60092477a02f58dfe673b84187ba385c5aa730d370eb
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8004
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8004"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_4fa92200b7c84259caea30c3a35f643cf9bed1adbb9380dd8d18cd589be9c8b6 ;
+	lhs:imgHeight "3515"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:6313b13640dbab3c5b5d50fc16d935d85318b7997e24cf2809db54d91ca92339"^^xsd:string ,
+		"sha256:3c8c38016b522497a3179c618a7b0cdd86fefd49f7f9b1d50151440ef0fcb61d"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_82b943259d6bf91b78de7fe49d7b3ed8bb1693dc736c8e9171c616ed34260116 ,
+		lhimg:s2_a176fc76f78edd7736ebce619b7badb9addbb3a928f206f03e0b291475b50e52
+		;
+	lhs:imgWidth "2636"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8005
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8005"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_79fc7715cf6b313675b83deee78ae8d08b4cd8bb6fbf333bf91f89fb863970dd ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:9d9c652e34592f1e496331fcd6432b40dd12cb25fb5c87530afa3cb5eb9d987c"^^xsd:string ,
+		"sha256:3ec635f769f0140ab4d0ee838da714d2a69c2d0e54aa1fdd08780fe35994feed"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_0f120c8bda79d458325d07e9d4142687de3ac14b3143cd6fb85ea969d62ee4f0 ,
+		lhimg:s2_83399011f234baeb24269b8b593f292e052399c0b4b030f54619046f4edbb798
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8109
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8109"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_0281f5088e8a1ee81ae526c3a90f0aafb575013e88b376c8fb6c74eb81e8e463 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:dab8b5873352199df625e7403179a8e75541bdd6618c49551691916532bfc91a"^^xsd:string ,
+		"sha256:17f77356380b00407bf593c27fc7ef89444c212594243061d0870f02d041af95"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_86c2d50c56e71c42f60b4af696e4925427564f3682a2858e6e6d3d6bc87bff1c ,
+		lhimg:s2_e3c4ff8d345d488c7129e51f4e1a99bbf11d20362d28f25fc38f3abcb090f27a
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8126
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8126"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:depictsEvent lcwearev:s2_wear_96a5de24f81a62c95920c3cb662daf438e0910f9f90ababd095ebf7bb715caab ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:7329d17f61be697b3940c0a610bc4ca46c9184657c09b42cb70d8a509372cfe5"^^xsd:string ,
+		"sha256:2b508fb9f3d5a1c841a97a2c513637e210bcb38b17439a0b49eebc0e0f58b328"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_6ee2840ae8faf44c6035cba4fc8ef6138a1ca79f76529a0198a08b3f16b5e954 ,
+		lhimg:s2_70db9cfaba87bbb550142dff6a2a91b8832772f2b1efd28a2cd855e673a88147
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8757
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8757"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:photographedIn lhs:Mirror ;
+	lhs:depictsEvent lcwearev:s2_wear_fce733f05b63969b3221ede2ecdcdbbe6b9d81106364dcb1059266a747c3d3dd ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:97a0dc5c633721a4f13698a97bd4c5ab45f2b27e33d0ffac66be37cd1d229cd4"^^xsd:string ,
+		"sha256:745abe84b587e5ea111065784b58a2e30909e539d15049c23a918b9cfb5eb6fb"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_29882ed473db3aa7cc0efeaf151a425529830b96cae88cb81763d11589add75e ,
+		lhimg:s2_fe922d5fff651825a31c13e31413a67fcab32bed768e6e400298d907655d1116
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
+lhtype:Eva_2020.48320.8758
+	a lhs:ImageType ;
+	rdfs:label "Eva 2020.48320.8758"^^xsd:string ;
+	dc:type dctype:StillImage ;
+	lhs:photographedIn lhs:Mirror ;
+	lhs:depictsEvent lcwearev:s2_wear_0293a986daae0015695e04637b9fda0768850dd8dc46b311d038644261ca0051 ;
+	lhs:imgHeight "4032"^^xsd:integer ;
+	lhs:imgIntegrity
+		"blake3:307a51e03b90322fdd617ea823bd2ebd3875acfb7cd2a862c1a78b9e78dcce00"^^xsd:string ,
+		"sha256:3df055f7b71c63914935393e16231f7b0dc72545a28b8b8fce0bedc47356fe35"^^xsd:string
+		;
+	lhs:imgLocation
+		lhimg:s2_9affe8504ec1db027f2a416075921bb2619c5de51f86905f63ee78627b1b97eb ,
+		lhimg:s2_f3971e5f81598fcdd19c0fed2c0624f6da35c184d63ac9497a5ef4d4562d76e9
+		;
+	lhs:imgWidth "3024"^^xsd:integer ;
+	lhs:typeCollector <https://lemuria.ph/rdf/lemuria> ;
+	.
+
