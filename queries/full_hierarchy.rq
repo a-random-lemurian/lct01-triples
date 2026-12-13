@@ -1,0 +1,24 @@
+# This query retrieves the full hierarchy of a taxon, all the
+# way to Vestimentia!
+
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX lhimg: <https://lct01.lemuria.ph/rdf/lct01/lhs/image/>
+PREFIX lhs: <https://lct01.lemuria.ph/rdf/lct01/lhs#>
+PREFIX lctax: <https://lct01.lemuria.ph/rdf/lct01/lhs/taxon/>
+PREFIX lcrank: <https://lct01.lemuria.ph/rdf/lct01/lhs/ranks/>
+PREFIX lcperson: <https://lct01.lemuria.ph/rdf/lct01/lhs/person/>
+PREFIX lhtype: <https://lct01.lemuria.ph/rdf/lct01/lhs/type/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xml: <http://www.w3.org/XML/1998/namespace>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX lh: <http://vocab.inf.ed.ac.uk/library/holdings#>
+
+SELECT *
+WHERE {
+  lctax:Magnolistola_circulandida lhs:parent* ?ancestor .
+  ?ancestor lhs:rank ?rank .
+  ?rank rdfs:label ?rankLabel .
+  ?rank lhs:numericTaxonRank ?numericalRank .
+}
+ORDER BY ?numericalRank
